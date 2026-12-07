@@ -4,6 +4,10 @@ Každý pátek nový export z originálu. Nejnovější nahoře.
 
 ## 2026-12-07
 
+- **upravené (1):** `routines/README.md`
+
+## 2026-12-07
+
 - **upravené (3):** `README.md`, `scripts/kontrola-odkazu.py`, `scripts/mapa.py`
 
 ## 2026-12-07
