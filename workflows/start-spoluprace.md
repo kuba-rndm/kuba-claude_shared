@@ -1,5 +1,5 @@
 ---
-zdroj: Vault inbox, záložka Freelance kickoff (sběr 26. 11. 2026): nabídky pro architektonické studio (21. 10. až 24. 11. 2026) a klient pod NDA přes agenturu (2. až 12. 11. 2026)
+zdroj: Vault inbox, záložka Freelance kickoff (sběr 26. 11. 2026): nabídky pro architektonické studio (21. 10. až 24. 11. 2026) a klient z fitness pod NDA přes agenturu (2. až 12. 11. 2026)
 jistota: u každé sekce
 aktualizovano: 2026-11-30
 ---

@@ -7,7 +7,7 @@ aktualizovano: 2026-12-07
 
 # Spolupráce s Kubou
 
-1. Vizuální zadání, i ledabylé, končí jako Design plátno se 3 až 5 skoro hotovými verzemi, ne popis nebo šedá skica. (Případ: stánek s limonádou dostal text a skicu, Kuba: "ošklivý, basic, skicovitý".) U webu, appky, PDF nebo UI totéž před stavbou: nejdřív 3 jasně odlišné směry vedle sebe (rychlé, ale čitelné, ne šedá skica), stavět až ten vybraný. Nejhorší kola vznikla z jednoho rovnou postaveného buildu (osobní projekt web, mikrostránka pro klient pod NDA, e-shop s výživou (bývalý zaměstnavatel) PDF), hladce šel plánovač jídel, kde Kuba vybral riso C ze tří. (report /insights 29. 11. 2026)
+1. Vizuální zadání, i ledabylé, končí jako Design plátno se 3 až 5 skoro hotovými verzemi, ne popis nebo šedá skica. (Případ: stánek s limonádou dostal text a skicu, Kuba: "ošklivý, basic, skicovitý".) U webu, appky, PDF nebo UI totéž před stavbou: nejdřív 3 jasně odlišné směry vedle sebe (rychlé, ale čitelné, ne šedá skica), stavět až ten vybraný. Nejhorší kola vznikla z jednoho rovnou postaveného buildu (osobní projekt web, mikrostránka pro klient z fitness pod NDA, e-shop s výživou (bývalý zaměstnavatel) PDF), hladce šel plánovač jídel, kde Kuba vybral riso C ze tří. (report /insights 29. 11. 2026)
 2. Žánrová slova (crafty, trendy, premium) přelož na konkrétní techniky a zákazy. U stylových slov, která jdou číst dvojím způsobem ("čisté střihy"), se zeptej nebo ukaž obě varianty.
 3. Nevysvětlený souhlas rozkryj otázkou, který prvek rozhodl. Zapiš ho do rozhodnutí.
 4. U vizuálů chtěj konkrétní kotvu (fotky, reference) hned v prvním kole. U každé reference napiš, co z ní brát (barva, rytmus, materiál, typografie) a co ne, jinak ji agent okopíruje 1:1. (Riyvir na X, 11/2026, praxe)

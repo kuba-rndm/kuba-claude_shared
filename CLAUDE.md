@@ -1,5 +1,9 @@
 # CLAUDE.md: a template for your own system
 
+**First session:** if `memory/ja.md` still contains the template text ("Vyplň sám"), greet the user in one line and run `ONBOARDING.md` with them before anything else, without waiting to be asked. A SessionStart hook says the same in Claude Code; this line covers chat and other clients without hooks.
+
+**Updates:** the original system is exported every Friday. `scripts/start-ctenare.py` checks on the user's rhythm (weekly by default, Monday after the export) and tells you when to offer `python3 scripts/start-ctenare.py stahni`; news are in `CHANGELOG.md`. Never pull without the user's yes.
+
 This is a generalized version of one designer's working rules. Rewrite the "Who you work with" section about yourself and delete anything that does not change Claude's behaviour for you. Instructions are in English on purpose (models follow them best); the knowledge notes are in Czech.
 
 ## Who you work with
@@ -43,14 +47,15 @@ This is a generalized version of one designer's working rules. Rewrite the "Who 
 - Structure changes (new repo, skill, scheduled task) go into the registry in the same session: `workflows/zmena-struktury.md`.
 - New know-how: a note in the right `knowledge/` folder plus a line in that folder's README. One topic per note. Prune instead of piling up.
 - Every write is processed, not just stored: fix it, place it on purpose, link it, and check it for a trap, a skill improvement or a task.
-- Autosync: a SessionEnd hook runs `scripts/autosync.sh` (secret scan, commit, push; rule changes on a branch with a PR).
+- Autosync (`scripts/autosync.sh`: secret scan, commit, push) is off in the shared copy; switch it on as a SessionEnd hook once this repo is your own (your fork or copy), never against the shared original.
 - Never store passwords, seed phrases or private keys anywhere.
 
 ## Map
-- `README.md` start here, `ONBOARDING.md` guided setup
+- `README.md` start here, `ONBOARDING.md` guided setup, `USE-CASES.md` what the system is used for, `CHANGELOG.md` weekly news
 - `knowledge/README.md` index of all knowledge folders
 - `.claude/skills/` skills (index in its README), `.claude/agents/` subagents, `routines/` scheduled task prompts
 - `standards/` working rules, facts and numbers, quality of work, client deliverables, decisions, project sources
 - `workflows/` kickoff, brand project phases, long agent loops, new client, work on a job, review by agents
 - `templates/` client repo skeleton, project start, proven prompts
 - `memory/` your memory (skeleton)
+- `scripts/mapa.py` builds `_mapa/`, a hub map of all your repos; open the git folder as an Obsidian vault and the map becomes a graph view (a window into git)

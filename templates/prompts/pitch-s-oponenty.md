@@ -1,5 +1,5 @@
 ---
-zdroj: Vault inbox, záložka Freelance kickoff (sběr 26. 11. 2026), pitch pro klient pod NDA přes agenturu 5. až 6. 11. 2026
+zdroj: Vault inbox, záložka Freelance kickoff (sběr 26. 11. 2026), pitch pro klient z fitness pod NDA přes agenturu 5. až 6. 11. 2026
 jistota: střední (plný původní text promptu zůstal v chatu, tohle je kostra ze shrnutí)
 aktualizovano: 2026-11-29
 ---

@@ -9,7 +9,7 @@ aktualizovano: 2026-11-30
 
 Čti, když úkol spadá sem (autosync a git, plánované úlohy, Claude Design plátno, prohlížeč a agenti, přepisy session). Obecné pasti jsou v `../pasti.md` (povinné). Formát řádku: co se pokazilo → pravidlo (zdroj, datum). Nové na konec.
 
-- Dvě souběžné session psaly do jednoho Design canvasu a přepisovaly si boardy → těsně před každým zápisem znovu načíst `canvas.json` a aktuální verzi, slučovat, nikdy nepřepisovat celý index. (klient pod NDA, 6. 11. 2026)
+- Dvě souběžné session psaly do jednoho Design canvasu a přepisovaly si boardy → těsně před každým zápisem znovu načíst `canvas.json` a aktuální verzi, slučovat, nikdy nepřepisovat celý index. (klient z fitness pod NDA, 6. 11. 2026)
 - Autosync běžel v klonu, který zůstal na staré PR větvi, a skončil konfliktem a zaparkovanou větví → před autosyncem a před prací v repu ověřit `git branch --show-current` = main. (kuba-claude, 26. 11. 2026)
 - 2026-11-29 · Nové repo založené na GitHubu pod jiným jménem, než měla lokální složka (hradni-hra vs game-basic_castles), a `scripts/presun.py` neumí přejmenovat celou složku repa v kořeni (padá na split cesty) → u nového projektu nejdřív domluvit jméno repa a lokální složku pojmenovat stejně; přejmenování repa zatím ručně `mv` + grep odkazů.
 - Za pět týdnů prošly projektem na nápady tři nápady, ale přehled nápadů zůstal prázdný; konverzace končily otevřenou otázkou Clauda místo zápisu → zápis do přehledu a návrh stavu nabídnout jako hotový obsah ještě před poslední otázkou, ne „na konci“. Když se to do měsíce nechytí, zdrojem pravdy zůstane jen Obsidian. (Dílna, 26. 11. 2026, jen návrh Clauda, jistota střední)

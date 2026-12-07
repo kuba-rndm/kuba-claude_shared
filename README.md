@@ -2,7 +2,9 @@
 
 Tohle je očištěná kopie živého systému pro práci s Claudem, který si postavil Kuba, designér a stratég na volné noze (značky, identita, komunikace). Ne hotový produkt, spíš dílna, ze které si vezmeš, co se ti hodí. Kopie se pravidelně přegenerovává z originálu, takže `git pull` stáhne novinky.
 
-**Nejdřív si otevři `ONBOARDING.md`** a řekni svému Claudovi: „Projdi se mnou ONBOARDING.md.“ Zeptá se tě na pár věcí a doporučí, čím začít.
+**Jak začít:** naklonuj repo z GitHubu (`git clone <adresa repa>`) a otevři složku v Claude Code (desktop app nebo terminál). Claude při první session sám spustí `ONBOARDING.md`: zeptá se na pár věcí s klikacími odpověďmi a doporučí, čím začít. Jde to i bez Claude Code: připoj repo z GitHubu k projektu na claude.ai, nebo nahraj složku jako archiv; Claude onboarding začne sám podle `CLAUDE.md`.
+
+Co se s tím dá dělat: `USE-CASES.md`.
 
 ## Co tu je a co ne
 - **Je:** skilly, pravidla spolupráce, knihovna know-how, postupy, šablony, rutiny a skripty, které systém udržují (úklid, sebevylepšování, zápisky a úkoly ze zmínek v konverzacích).
@@ -17,13 +19,22 @@ Tohle je očištěná kopie živého systému pro práci s Claudem, který si po
 - **knowledge/**: knihovna know-how (branding, řemeslo, práce s Claudem). Každá poznámka říká, odkud je a jak moc se jí dá věřit.
 - **workflows/** a **templates/**: postupy a kostry (fáze brand projektu, první schůzka, dlouhé smyčky agentů, kostra repa pro klienta).
 - **routines/**, **scripts/**, **.claude/settings.json**: automatika, která systém drží při životě: večerní správce (doplní log, uklidí, zapíše poučení, z konverzací vytáhne úkoly a připomínky), autosync do gitu, hlídač logu projektu, kontrola odkazů, mapa.
-- **memory/**: prázdná kostra, vyplň svým.
+- **memory/**: prázdná kostra, vyplní se při onboardingu.
+- **_mapa/** a `scripts/mapa.py`: mapa všech tvých rep; otevři složku s repy v Obsidianu a máš graf jako okno do gitu.
 - **ukazky/**: ukázky výstupů skillu na střechy FVE (izometrie, obrázky z prezentace), bez značky klienta.
+
+## Aktualizace každý týden
+Originál se každý pátek přegeneruje z toho, co jsme se za týden naučili; co je nového, je nahoře v `CHANGELOG.md`. Claude při startu session zkontroluje novou verzi podle tvého rytmu a nabídne ji stáhnout (nic nestáhne bez tvého ano):
+- týdně (výchozí, v pondělí uvidíš páteční export): `python3 scripts/start-ctenare.py nastav tydne`
+- měsíčně: `python3 scripts/start-ctenare.py nastav mesicne`
+- vůbec: `python3 scripts/start-ctenare.py nastav vypnout`
+
+Své úpravy dělej klidně přímo v souborech; při konfliktu se aktualizace zastaví a Claude ti pomůže je sloučit. Chceš vlastní repo s vlastní historií? Udělej si fork nebo kopii a originál přidej jako `upstream` (`git remote add upstream <adresa repa>`), aktualizace pak jdou odtud.
 
 ## Tři úrovně, jak začít
 **1. Jen claude.ai (10 minut).** Vyber 2 až 3 skilly, třeba `writing-copy`, `brand-studio`, `prompt-architect`. Složku skillu zabal do zipu (složka na vrcholu zipu) a nahraj v Claude: Customize, Skills, plus, Upload. Pak normálně piš.
 
-**2. Claude Code (desktop app nebo terminál).** Naklonuj repo a skilly, které chceš, nalinkuj do `~/.claude/skills/` (`ln -s <cesta>/.claude/skills/<skill> ~/.claude/skills/<skill>`). Po `git pull` máš nové verze. Chceš skill upravit po svém? Zkopíruj ho místo linku.
+**2. Claude Code (desktop app nebo terminál).** Naklonuj repo z GitHubu a skilly, které chceš, nalinkuj do `~/.claude/skills/` (`ln -s <cesta>/.claude/skills/<skill> ~/.claude/skills/<skill>`). Po `git pull` máš nové verze. Chceš skill upravit po svém? Zkopíruj ho místo linku.
 
 **3. Vlastní systém jako tenhle.** Jedno soukromé repo jako mozek: krátké `CLAUDE.md` (kdo jsi, jak má Claude mluvit, co nikdy nedělat), `memory/`, `knowledge/` a pár skillů. Klienty drž v oddělených repech (kostra `templates/client-repo/`), soukromé věci v dalším repu. Automatiku (rutiny, hooky) přidej až nakonec; skripty počítají se složkou `~/ja/git`, uprav si cesty.
 

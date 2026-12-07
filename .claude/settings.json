@@ -19,18 +19,16 @@
     ]
   },
   "hooks": {
-    "SessionEnd": [
+    "SessionStart": [
       {
         "hooks": [
           {
             "type": "command",
-            "command": "\"${CLAUDE_PROJECT_DIR}\"/scripts/autosync.sh",
-            "timeout": 60
+            "command": "f=\"${CLAUDE_PROJECT_DIR}/scripts/start-ctenare.py\"; [ -f \"$f\" ] && python3 \"$f\" --hook; true",
+            "timeout": 25
           }
         ]
-      }
-    ],
-    "SessionStart": [
+      },
       {
         "hooks": [
           {

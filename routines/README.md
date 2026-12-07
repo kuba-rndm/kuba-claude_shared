@@ -23,6 +23,7 @@ Každá úloha na konci zapíše lísteček `~/ja/git/.claude/routine-status/<id
 | denni-session-rano | denně 7:30 (spouští kolem 7:42) | ranní kontrola: připraví den, založí týdenní sekci v sidebaru a dá Kubovi prompt na hlavní session „[Den] DD/MM/YY - #1“ do ní (plánovaný běh nejde přesunout do sekce ani zakládat sessions), podle `templates/denni-session.md`; model z výchozího nastavení (Opus) |
 | kubova-herna-rano | denně 6:30 | fronta herny, karty z úkolů, novinky, učení; sync úkolů git a artefakt, Top 5 |
 | kubova-herna-sync | denně 12:30 a 18:30 | fronta herny a srovnání karet se stavem úkolů |
+| tydenni-export (neaktivní, čeká na ano ke sdílení) | pá odpoledne | sdílená kopie kuba-claude: novinky týdne, export, nezávislá kontrola, push; zadání `routines/tydenni-export.md` |
 | strycek-zalozky | čt 18:33 | záložky a lajky z X a IG vestavěným prohlížečem do `knowledge/vypisky/`; zadání `routines/strycek-zalozky.md` |
 | pripominka-zaloha-na-disk-2026-11-30 | jednorázově po 30. 11. 2026 20:00 | připomínka zálohy na externí disk (soubory z Koše, staré Stažené), nic nemaže ani nepřesouvá |
 | vecerni-spravce | denně 22:41 | log dne, souvislosti napříč repy, drobný úklid knowledge, logy projektů, v neděli jedna novinka k vyzkoušení; zadání `routines/vecerni-spravce.md` |
