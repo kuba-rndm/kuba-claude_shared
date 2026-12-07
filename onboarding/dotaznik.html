@@ -35,6 +35,13 @@
   .bars { display: grid; grid-template-columns: max-content 1fr max-content; gap: 7px 10px; align-items: center; font-size: 13px; margin-top: 12px; }
   .bars .tr { height: 10px; background: rgba(0,0,0,.07); }
   .bars .tr i { display: block; height: 100%; }
+  .own2 { position: absolute; inset: 0; padding: 12px 14px; display: flex; flex-direction: column; gap: 7px; font-size: 13px; background: #fafafa; }
+  .own2.rt { flex-direction: row; gap: 10px; align-items: center; justify-content: center; }
+  .own2 figure { margin: 0; flex: 1; display: flex; flex-direction: column; gap: 6px; }
+  .own2 figure div { height: 104px; border-radius: 6px; box-shadow: 0 0 0 1px #ddd; display: grid; place-items: center; font-size: 40px; }
+  .own2 figure p { margin: 0; display: grid; grid-template-columns: repeat(3,1fr); gap: 3px; }
+  .own2 figure p span { border: 1px solid #ddd; border-radius: 4px; text-align: center; padding: 2px 0; background: #fff; }
+  .own2 figure p span.on { background: #111; color: #fff; border-color: #111; }
   .own { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; font: 700 26px/1.15 Inter, sans-serif; background: repeating-linear-gradient(45deg, #f4f3ef 0 14px, #fff 14px 28px); }
 </style>
 </head>
@@ -64,23 +71,15 @@
     konec: "Tvoje odpovědi",
     dalsi: { url: "vlastni-vzhled.html", label: "Chceš vlastní vzhled? Dotazník na 10 minut" },
     karty: [
-      { id: "chat", kind: "Chat a dokumenty", kratce: "Co patří do chatu", nadpis: "Co chceš řešit přímo v chatu?",
-        co: "Shrnutí práce dostaneš vždycky v chatu i v dokumentu. Jde o to, kam patří delší věci.", tip: 1, typ: "volba",
+      { id: "chat", kind: "Chat a dokumenty", kratce: "Chat, nebo dokument", nadpis: "Kolik toho řešit v chatu a kolik v dokumentech?",
+        co: "Shrnutí po kusu práce dostaneš v chatu vždycky. Jde o to, kam patří delší věci.", tip: 1, typ: "volba",
         moznosti: [
-          { label: "Jen krátká shrnutí a otázky", popis: "Plány, texty a rozbory jdou do dokumentu, v chatu je odkaz.",
-            ukazka: `<div class="mk"><div class="bub"><b>Hotovo:</b> plán kampaně, 4 kroky. Otevřené: rozpočet.</div><div class="docm"><i></i>Plán kampaně (dokument)</div></div>` },
-          { label: "I delší věci, když se k nim nebudeme vracet", popis: "Rozbor nebo návrh přímo v chatu; dokument jen pro to, co budeš číst znovu.",
-            ukazka: `<div class="mk"><div class="bub"><b>Tři cesty, jak to udělat:</b><br>1. Rychle přes šablonu, 1 den…<br>2. Vlastní řešení, 3 dny…<br>3. Kombinace obojího…</div></div>` },
-          { label: "Klidně všechno v chatu", popis: "Dokument jen když o něj řekneš.",
-            ukazka: `<div class="mk"><div class="bub">Celý text nabídky, všechny varianty a poznámky tady v chatu, jedno pod druhým…</div></div>` } ] },
-      { id: "dokumenty", kind: "Chat a dokumenty", kratce: "Jak moc dokumenty", nadpis: "Jak moc mám používat dokumenty?", tip: 1, typ: "volba",
-        moznosti: [
-          { label: "Hodně", popis: "Každý výstup, ke kterému se vrátíme, dostane dokument; v chatu jen odkaz a 3 řádky.",
-            ukazka: `<div class="mk"><div class="docm"><i></i>Zápis ze schůzky</div><div class="docm"><i></i>Rešerše konkurence</div><div class="docm"><i></i>Plán na týden</div></div>` },
-          { label: "Jen u složitějších věcí", popis: "Víc částí, komentáře k jednotlivým místům, sdílení s někým dalším.",
-            ukazka: `<div class="mk"><div class="bub">Krátké věci tady. Nabídka má 5 částí a budeš ji komentovat, takže:</div><div class="docm"><i></i>Nabídka pro klienta</div></div>` },
-          { label: "Skoro vůbec", popis: "Všechno v chatu, soubory jen když je výslovně chceš.",
-            ukazka: `<div class="mk"><div class="bub">Tady je celý text, zkopíruj si ho, kam potřebuješ.</div></div>` } ] },
+          { label: "Hodně dokumentů", popis: "V chatu jen shrnutí, otázky a odkaz; všechno, k čemu se vrátíme, má svůj dokument.",
+            ukazka: `<div class="mk"><div class="bub"><b>Hotovo:</b> plán kampaně, 4 kroky. Otevřené: rozpočet.</div><div class="docm"><i></i>Plán kampaně (dokument)</div><div class="docm"><i></i>Zápis ze schůzky</div></div>` },
+          { label: "Dokument jen u složitějších věcí", popis: "Delší rozbor klidně v chatu; dokument, když má víc částí, budeš ho komentovat nebo sdílet.",
+            ukazka: `<div class="mk"><div class="bub"><b>Tři cesty:</b> 1. přes šablonu, 1 den · 2. vlastní řešení, 3 dny · 3. kombinace</div><div class="bub">Nabídka má 5 částí a budeš ji komentovat, takže:</div><div class="docm"><i></i>Nabídka pro klienta</div></div>` },
+          { label: "Maximum v chatu", popis: "Dokument jen když o něj řekneš nebo to jinak nejde (sdílení, komentáře, tisk).",
+            ukazka: `<div class="mk"><div class="bub">Celý text nabídky, varianty a poznámky tady v chatu, jedno pod druhým…</div></div>` } ] },
       { id: "formaty", kind: "Výstupy", kratce: "Formáty, které chci používat", nadpis: "V čem ti mám dávat výstupy?", typ: "vice",
         co: "Claude pak sám zvolí podle druhu práce.",
         moznosti: [
@@ -144,9 +143,9 @@
           kit("vykres", "Výkres", "Pauzák s tečkovou mřížkou, tužka, kóty u čísel, jedna červená."),
           kit("vychozi", "Výchozí", "Co Claude dělá sám: systémové písmo, šedé karty, modrý akcent."),
           { label: "Vlastní, teď v chatu", popis: "3 až 4 otázky (nálada, písmo, barva, reference) a první verze hned.", kod: "vlastni-ted",
-            ukazka: `<div class="own">tvoje nálada,<br>písmo a barva</div>` },
+            ukazka: `<div class="own2"><div class="bub">Jakou náladu? Hravou, klidnou, technickou?</div><div class="btns"><span>Klidná</span><span>Hravá</span><span>Technická</span></div><div class="bub">Písmo a barva? Klidně pošli web, který se ti líbí.</div><div class="docm"><i></i>Tvůj kit, první verze</div></div>` },
           { label: "Vlastní, dotazník na 10 minut", popis: "Hodnotíš ukázky nálad, písem a barev; Claude z toho složí 2 až 3 kity.", kod: "vlastni-dotaznik",
-            ukazka: `<div class="own" style="font-size:20px">× ♥ 🤷<br>nálady · písma · barvy</div>` } ] },
+            ukazka: `<div class="own2 rt">${[["#fff","#111","Georgia,serif"],["#0f1a2b","#e8eef8","ui-monospace,monospace"],["#f6e7d8","#5a2d1a","Inter,sans-serif"]].map((c,i) => `<figure><div style="background:${c[0]};color:${c[1]};font-family:${c[2]}">Aa</div><p><span${i==1?' class="on"':''}>×</span><span${i==0?' class="on"':''}>♥</span><span${i==2?' class="on"':''}>🤷</span></p></figure>`).join("")}</div>` } ] },
       { id: "dalsi", kind: "Na konec", kratce: "Ještě", nadpis: "Ještě něco, co mám vědět?", typ: "text",
         placeholder: "Co tě na AI štve, co chceš zkusit první, co mám vynechat…" }
     ]

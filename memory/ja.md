@@ -10,8 +10,7 @@ Nesenzitivní základ, který má Claude znát všude. Vyplň sám, krátce (5 a
 
 ## Jak spolu pracujeme
 Vyplní se z dotazníku v onboardingu (`onboarding/dotaznik.html`), měnit jde kdykoli komentářem v chatu.
-- **Chat:** jen krátká shrnutí a otázky / i delší věci / všechno v chatu
-- **Dokumenty:** hodně / jen u složitějších věcí / skoro vůbec
+- **Chat a dokumenty:** hodně dokumentů / dokument jen u složitějších věcí / maximum v chatu
 - **Formáty:** Claude Doc, stránka, malá appka, design plátno, soubory v gitu, chat (které)
 - **Otázky:** textem, klikací, dotazník, karta ke schválení (které)
 - **Priority:** pořadí (hotové napoprvé, rychlost, víc možností, kontrola, šetřit limity, nerušit)
