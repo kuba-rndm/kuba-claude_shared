@@ -4,6 +4,11 @@ Každý pátek nový export z originálu. Nejnovější nahoře.
 
 ## 2026-12-07
 
+- **upravené (4):** `CLAUDE.md`, `ONBOARDING.md`, `README.md`, `scripts/start-ctenare.py`
+- **nové (1):** `ZPETNA-VAZBA.md`
+
+## 2026-12-07
+
 - **upravené (1):** `scripts/start-ctenare.py`
 
 ## 2026-12-07

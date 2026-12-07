@@ -2,6 +2,8 @@
 
 **First session:** if `memory/ja.md` still contains the template text ("Vyplň sám"), greet the user in one line and run `ONBOARDING.md` with them before anything else, without waiting to be asked. A SessionStart hook says the same in Claude Code; this line covers chat and other clients without hooks.
 
+**Feedback:** about a week after onboarding ask the user for feedback as `ZPETNA-VAZBA.md` part A says (the hook tells you when; without hooks check `Začátek:` in `memory/ja.md`). When they want to give feedback or review the repo, follow the same file.
+
 **Updates:** the original system is exported every Friday. `scripts/start-ctenare.py` checks on the user's rhythm (weekly by default, Monday after the export) and tells you when to offer `python3 scripts/start-ctenare.py stahni`; news are in `CHANGELOG.md`. Never pull without the user's yes.
 
 This is a generalized version of one designer's working rules. Rewrite the "Who you work with" section about yourself and delete anything that does not change Claude's behaviour for you. Instructions are in English on purpose (models follow them best); the knowledge notes are in Czech.
@@ -52,7 +54,7 @@ This is a generalized version of one designer's working rules. Rewrite the "Who 
 - Never store passwords, seed phrases or private keys anywhere.
 
 ## Map
-- `README.md` start here, `ONBOARDING.md` guided setup (with `onboarding/`: the working-style questionnaire and the page kits in `onboarding/vzhled/`), `USE-CASES.md` what the system is used for, `CHANGELOG.md` weekly news
+- `README.md` start here, `ONBOARDING.md` guided setup (with `onboarding/`: the working-style questionnaire and the page kits in `onboarding/vzhled/`), `USE-CASES.md` what the system is used for, `CHANGELOG.md` weekly news, `ZPETNA-VAZBA.md` how to send feedback
 - `knowledge/README.md` index of all knowledge folders
 - `.claude/skills/` skills (index in its README), `.claude/agents/` subagents, `routines/` scheduled task prompts
 - `standards/` working rules, facts and numbers, quality of work, client deliverables, decisions, project sources

@@ -71,5 +71,6 @@ A step-by-step plan of at most 7 steps, each with the exact file or skill path f
 
 ### After the plan
 - Write `memory/ja.md` from Steps 1 to 3 (in the user's language): who they are (5 to 10 lines) and a section **Jak spolu pracujeme** with one line per questionnaire answer, including `Vzhled: <kit> (onboarding/vzhled/<id>.css)`. Follow it from now on. This replaces the template text, so onboarding will not start again.
+- Add `Začátek: <today>` to `memory/ja.md` and say in one line: in a week I will ask you for 2 minutes of feedback for the author; if you are further along with Claude than this repo, ask me any time to review it (`ZPETNA-VAZBA.md`).
 - Set the update rhythm from question 7 of Step 2: `python3 scripts/start-ctenare.py nastav tydne|mesicne|vypnout` (Claude Code), or tell the user the command (chat).
 Ask which step to start with. When the user wants their own CLAUDE.md, interview them in one round (who they are, tone, never-do list, tools) and write it short; every line must change Claude's behaviour.
