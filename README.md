@@ -4,7 +4,9 @@ Tohle je očištěná kopie živého systému pro práci s Claudem, který si po
 
 **Jak začít:** naklonuj repo z GitHubu (`git clone https://github.com/kuba-rndm/kuba-claude_shared`) a otevři složku v Claude Code (desktop app nebo terminál). Claude při první session sám spustí `ONBOARDING.md` ve třech krocích: shrne, jak tě chápe z toho, co o tobě ví, doptá se na pár věcí klikacími odpověďmi a dá ti 3minutový dotazník, jak spolu pracovat (shrnutí, formát výstupů, otázky, rytmus a vzhled stránek). Pak doporučí, čím začít. Jde to i bez Claude Code: připoj repo z GitHubu k projektu na claude.ai, nebo nahraj složku jako archiv; Claude onboarding začne sám podle `CLAUDE.md`.
 
-**Zpětná vazba, prosím.** Ať jsi s Claudem na začátku, nebo dál než já, napiš mi, co fungovalo a co ne. Po týdnu se tě Claude sám zeptá (2 minuty), kdo je dál, může repo nechat posoudit svým Claudem. Jak na to: `ZPETNA-VAZBA.md`.
+**Nic se neposílá ven.** Repo zpracovává jen tvůj Claude. Zpětnou vazbu na konci vybíráš a posíláš sám.
+
+**Zpětná vazba, prosím.** Ať jsi s Claudem na začátku, nebo dál než já, napiš mi, co fungovalo a co ne. Začátečníka se Claude zeptá po týdnu (2 minuty), kdo je dál, hned po onboardingu vybere, co chce sdílet (posudek, workflow, skilly, zápisky). Jak na to: `ZPETNA-VAZBA.md`.
 
 **Do sdíleného repa nepushuj.** Máš do něj zápis jen proto, že GitHub u soukromého repa jinak neumí čtení. Svoje úpravy dělej ve vlastní kopii nebo forku. Aktualizace stahuje `scripts/start-ctenare.py` a přijme jen pravidelné exporty; cizí commity ukáže a nestáhne.
 

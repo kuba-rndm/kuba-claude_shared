@@ -116,7 +116,8 @@ def hook():
         if not c.get("zacatek"):
             c["zacatek"] = today.isoformat()
             save(c)
-        elif not c.get("zpetna_vazba") and (today - dt.date.fromisoformat(c["zacatek"])).days >= 7:
+        elif (not c.get("zpetna_vazba") and "Úroveň: pokročilý" not in (ROOT / "memory" / "ja.md").read_text(encoding="utf-8")
+              and (today - dt.date.fromisoformat(c["zacatek"])).days >= 7):
             c["zpetna_vazba"] = "vyzva " + today.isoformat()
             save(c)
             msgs.append("ZPETNA VAZBA: the user started with this system a week ago. At a natural pause "

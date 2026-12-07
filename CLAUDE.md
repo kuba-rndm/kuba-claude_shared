@@ -54,7 +54,7 @@ This is a generalized version of one designer's working rules. Rewrite the "Who 
 - Never store passwords, seed phrases or private keys anywhere.
 
 ## Map
-- `README.md` start here, `ONBOARDING.md` guided setup (with `onboarding/`: the working-style questionnaire and the page kits in `onboarding/vzhled/`), `USE-CASES.md` what the system is used for, `CHANGELOG.md` weekly news, `ZPETNA-VAZBA.md` how to send feedback
+- `README.md` start here, `ONBOARDING.md` guided setup (with `onboarding/`: the working-style questionnaire and the page kits in `onboarding/vzhled/`), `USE-CASES.md` what the system is used for, `CHANGELOG.md` weekly news, `ZPETNA-VAZBA.md` how to send feedback, `KONTAKT.md` the author's contact and free afternoons (offer only as `ZPETNA-VAZBA.md` part D says)
 - `knowledge/README.md` index of all knowledge folders
 - `.claude/skills/` skills (index in its README), `.claude/agents/` subagents, `routines/` scheduled task prompts
 - `standards/` working rules, facts and numbers, quality of work, client deliverables, decisions, project sources
