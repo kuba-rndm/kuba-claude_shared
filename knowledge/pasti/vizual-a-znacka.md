@@ -1,0 +1,39 @@
+---
+tema: Pasti: Vizuál, značka, manuály, AI obrazy, UI
+zdroj: knowledge/pasti.md (rozděleno 30. 11. 2026 po testu knowledgebase), původní zdroje u řádků
+jistota: podle řádků
+aktualizovano: 2026-12-06
+---
+
+# Pasti: Vizuál, značka, manuály, AI obrazy, UI
+
+Čti, když úkol spadá sem (vizuály, identita, manuál, deck, AI obraz, UI appky, typografie). Obecné pasti jsou v `../pasti.md` (povinné). Formát řádku: co se pokazilo → pravidlo (zdroj, datum). Nové na konec.
+
+- Mockupy vznikaly podle živého webu, přitom v repu klienta už byl skill na přesně tu věc a mockupy porušily jeho pravidla → u klienta s kódem nebo design systémem nejdřív repo: DESIGN-SYSTEM, decisions, `.claude/skills`. Teprve pak navrhovat. (Branding, 19. 11. 2026, jen návrh Clauda)
+- Obrázky z typovaných artefaktů (Slides, Design) Claude ořezával ze screenshotů, plýtval drahým modelem → hned říct, že nejdou přečíst ani zkopírovat, a požádat o export. (Branding 12. 11., FVE klient 20. 11. 2026)
+- Manuál s prvním principem „fakta, ne přídavná jména“ nesl neověřená čísla a všech sedm kritiků to jmenovalo jako první problém → před stavbou manuálu nejdřív registr faktů; co nemá zdroj, z důkazních slidů smazat a dát na seznam k ověření s vlastníkem, ne jen označit. (food klient, 9. 11. 2026)
+- Dva paralelní decky jednoho manuálu (krátký a dlouhý) se rozcházely a každá oprava se dělala dvakrát → dlouhá verze = krátká + moduly podle role, nikdy paralelní deck. (food klient, 11. 11. 2026, Kuba zvolil)
+- Pracovní panel kritiků s personami dal 8 až 9, čerství kritici bez znalosti procesu o bod až dva míň → verdikt a skóre brát od čerstvých kritiků, pracovní panel jen na opravy. (food klient, 9. až 10. 11. 2026)
+- Manuál se točil ve verzích (z 1.2 na 1.7 za dva týdny), přitom obsah stál od konce října; doporučení „další verze až po 30 dnech používání“ nikdo nedodržel → verzi otevírat jen z reálného použití nebo nového rozhodnutí, ne protože noční běh je levný. (food klient, listopad 2026, jistota střední)
+- Interní poznámky (jména z týmu, pochybnosti, "ještě ne ven") skončily v poznámkách řečníka sdíleného decku → dvě vrstvy: v decku jen pro prezentujícího, interní věci mimo deck. (FVE klient, 5. a 20. 11. 2026)
+- Grafy v explainer videu byly hezké čáry bez dat a tempo moc rychlé ("random visual z čar") → každý graf z reálných dat se zdrojem, délku určuje hustota informací, ne pevná stopáž. (Branding, 16. 11. 2026)
+- Text na renderu obalu odporoval faktům na slidu → před použitím přečíst, co je na obrázku, a porovnat s fakty. (Branding, 10. 11. 2026)
+- Poznámky pod slidy platily pro starou verzi → kdo opraví slide, opraví i poznámku, poznámka má datum, před exportem výpis všech a kontrola proti logu. (Branding, 25. 11. 2026, jistota střední)
+- Srovnávací board ze zmenšených kopií nešel odečíst → skutečná velikost, skutečný grid, celá čísla. (Branding, 23. 11. 2026)
+- Čtyři AI směry identity vypadaly stejně (barevná plocha, obří symbol, bílý grotesk) → před generováním inventura 8 až 12 věcí, které má jen tahle značka (nejlépe čin), a jedna věta nápadu. První dvě kola s renderem a kontrolou před ukázáním. (FVE klient, 17. 10. 2026)
+- Krémová s terakotou (opsané "teplé plátno") je dnes nejrozpoznatelnější AI look → barvu podkladu a akcentu odvodit z materiálu klienta nebo reálné fotky. "Zahřát to" není oprava generické práce. (Branding, 17. 10. 2026)
+- Konkrétní reference přišly až ve třetím kole a schválení byla bez důvodu, úspěch nešel zopakovat → u vizuálů chtít kotvu hned v prvním kole; u schválení se zeptat, který prvek rozhodl, a zapsat ho do rozhodnutí. (FVE klient, 16. 10. 2026)
+- AI jídlo v reálném obalu na slidu „Real“, Kuba ho po 20 minutách vyhodil → na slidu, který tvrdí skutečnost, nic generovaného; zástupce jen mimo, nebo označený přímo v obraze. (Branding, 19. 11. 2026)
+- Manuál popisoval svou art direction („etiketa, velká“), ale sám byl obyčejný deck s pravidly v 16px poznámkách; hotové kusy byly ve velikosti známky → každé pravidlo ukázat na hotovém kusu ve skutečné velikosti, závazné pravidlo aspoň 24 px, manuál má dodržovat vlastní pravidla. (food klient, 10. a 11. 11. 2026)
+- Generované obrázky na slidu škály porušily vlastní pravidlo „AI nikdy na naše produkty“ a zůstaly v manuálu přes několik verzí → před exportem projít každý obrázek: skutečný, nebo AI; chybějící = placeholder „[photo]“. (food klient, 25. 11. 2026)
+- Skript přepnul proměnnou fontu a všechny řezy spadly na Regular → na proměnnou fontu skript nesahá, na začátku ověří, že čte písmo, které umí psát, jinak skončí. (Branding, 18. 11. 2026)
+- AI obraz s kavárnou nebo obchodem v námětu vymyslí nápis na ceduli i přes „no text“ → v promptu říct, že cedule a markýza jsou prázdné, nebo místo nepojmenovat (28. 11. 2026, `nano-banana-prompting`).
+- Fyzické gesto (úhel pantu jako ovladač minutky) Claude doporučil jako jádro appky, o den později z konceptu vypadlo: primární je ťuknutí → gesto jako hlavní ovládání prověř proti situaci použití (mokré ruce, telefon na lince) dřív, než na něm stavíš návrh; gesto je bonus, ne jediná cesta. (Dílna, 21. 10. 2026, jistota střední)
+- První návrhy UI appky vznikly bez designových skillů a v „vlastní“ teplé paletě, Kuba si musel říct o skilly i o bílou → u UI appky načíst `designing-visuals` (a frontend skill, když je) před prvním návrhem a začít nativním jazykem platformy na bílém základu; vlastní estetika až jako odvážná varianta vedle. (Dílna, 20. 10. 2026, vysoká)
+- AI obraz ve stylu známého filmu nebo studia (modelína jako slavný stop-motion) vrátí skoro jejich postavu → popsat techniku obecně a postavu vlastní (vlasy, oblečení, barvy), jméno díla do promptu nedávat (29. 11. 2026).
+- Směry art direction v dotazníku měly obaly kreslené v CSS a AI fotky jen jako náladu; Kuba: „klient si to na skice nepředstaví, je to moc basic“ → směr ukazovat v reálu: fotorealistický obal v prostředí a jedna aplikace (Figma `generate_image`, model gpt-image-2.5-sunburst zvládá krátké texty na obalu), texty pak zkontrolovat v plném rozlišení; v promptu vyjmenovat barvy kroužků (jinak duha jako Froot Loops) a zakázat misku s mlékem. Přehled pro rozhodnutí o vizuálu dělat jako design board, ne dashboard. (výrobce snacků, 1. 12. 2026)
+- Vizuální explorace skončily v obyčejném HTML artefaktu místo Claude Design plátna (polep studio interiérů, výrobce snacků, 2. 12. 2026); příčina: `designing-visuals` neříkal kam, brief pro subagenta řekl „publikuj artefakt“ → explorace vždy Design typ přes Artifact quickstart, v briefu pro subagenta výslovně; fotorealistické mockupy až po schválení layoutu.
+- V Claude Design plátně se na jednom artboardu vykreslilo jiné písmo než značkové a logo bylo „divné a divně velké“ (polep studio interiérů, kolo 4, 2. 12. 2026) → před ukázáním přiblížit každý artboard a ověřit, že se načetlo písmo z tokenů značky a logo je z assetu ve správných proporcích; logotyp na objektu decentně, ne billboard.
+- 2026-12-02 · výrobce snacků: koncept zamítnutý v komentáři (vystřihování u snídaně, Barevný svět v1, starší chat) zůstal na titulce decku, v osách a v dlaždicích dotazníku, Kuba to našel sám → po každém kole projít všechna místa, kde se obrázek konceptu používá (titulka, osy, jednohubky, dlaždice dotazníku), a zamítnuté verze nahradit nebo vyřadit ve stejném kroku.
+- 2026-12-03 · dashboardy: na „předělej a udělej trochu zábavnější“ jsem změnil celý vzhled (barevné pásy, velké kolo, jiné písmo) i u Peněz, které Kuba měl rád; „ošklivé, chci lepší hierarchii a UX, ne jinak vypadající“ → u věci, kterou má rád, držet vzhled a měnit informační design (pořadí, co nahoře, co na ťuknutí); hravost jen jako drobnost uvnitř kitu, a před stavbou ukázat varianty hierarchie v původním vzhledu.
+- 2026-12-03 · dashboardy: při redesignu zmizel pruh rezervy s barevnou kuličkou, Kubův oblíbený prvek („tak si mě naštval“) → před odebráním vizuálního prvku z věci, kterou Kuba má rád, vypsat seznam toho, co mizí, a oblíbené prvky zamknout.

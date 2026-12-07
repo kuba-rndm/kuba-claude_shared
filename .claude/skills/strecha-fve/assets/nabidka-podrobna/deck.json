@@ -1,0 +1,71 @@
+{
+  "v": 4,
+  "createdOnFiles": {
+    "v": 1,
+    "at": "{{NOW}}"
+  },
+  "lists": "css",
+  "title": "{{MISTO}}: FVE na {{PLOCHA}}",
+  "order": [
+    "cover",
+    "kdo",
+    "navrh",
+    "spotreba",
+    "strechy",
+    "rozmisteni",
+    "varianty",
+    "den",
+    "bilance",
+    "panely",
+    "konstrukce",
+    "cena",
+    "navratnost",
+    "nabijecka",
+    "financovani",
+    "prubeh",
+    "servis",
+    "rozhodnuti",
+    "dalsi"
+  ],
+  "sections": {
+    "s1": {
+      "description": "Kdo jsme a co navrhujeme",
+      "start": "cover"
+    },
+    "s2": {
+      "description": "Vaše spotřeba, střechy a rozmístění panelů",
+      "start": "spotreba"
+    },
+    "s3": {
+      "description": "Varianty, baterie a energetická bilance",
+      "start": "varianty"
+    },
+    "s4": {
+      "description": "Konstrukce, cena, návratnost a financování",
+      "start": "konstrukce"
+    },
+    "s5": {
+      "description": "Průběh, servis a další kroky",
+      "start": "prubeh"
+    }
+  },
+  "faces": {
+    "carlito": {
+      "family": "Carlito",
+      "href": "https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400&display=swap"
+    },
+    "ibm-plex-mono": {
+      "family": "IBM Plex Mono",
+      "href": "https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&display=swap"
+    }
+  },
+  "designSystems": [
+    {
+      "title": "klient z FVE",
+      "namespace": "fve-klient",
+      "artifact": "(soukromý artefakt)",
+      "version": null,
+      "copiedAt": "{{NOW}}"
+    }
+  ]
+}

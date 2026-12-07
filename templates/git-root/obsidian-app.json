@@ -1,0 +1,21 @@
+{
+  "attachmentFolderPath": "osobni/90 Systém/Přílohy",
+  "newFileLocation": "folder",
+  "showUnsupportedFiles": false,
+  "alwaysUpdateLinks": true,
+  "newFileFolderPath": "osobni/00 Inbox",
+  "userIgnoreFilters": [
+    "client-studio-interieru/web-v6/",
+    "client-studio-interieru/web-v7/",
+    "client-studio-interieru/fotky - Seznam/",
+    "client-studio-interieru/brandkit/komponenty/",
+    "client-fve-klient/vystupy/",
+    "client-fve-klient/skills/strecha-fve/scripts/",
+    "client-klient pod NDA/design/",
+    "prace/projekt/microsite/",
+    "prace/projekt/pdf/",
+    "osobni/Kuba von Git/",
+    "/node_modules\\//",
+    "game-basic_castles/dist/"
+  ]
+}

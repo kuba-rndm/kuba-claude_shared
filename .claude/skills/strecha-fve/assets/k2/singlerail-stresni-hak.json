@@ -1,0 +1,683 @@
+{
+ "system": "K2 SingleRail + střešní hák",
+ "krytina": "tasky",
+  "orientace_pravidla": {
+    "vysku": {"vrstvy": 1, "text": "jedna vrstva lišt na hácích", "zdroj": "SingleRail Roof Hooks EN V13 1026, postup na výšku od str. 15"},
+    "lezato": {"vrstvy": 2, "text": "dvě vrstvy lišt: spodní na hácích, horní křížem", "zdroj": "SingleRail Roof Hooks EN V13 1026, str. 20 až 22"},
+    "pozn": "Upínací oblast panelu podle návodu výrobce modulu (str. 4, 5). Montážní návod AIKO skill nemá: ověřit. Rozteče a počty háků určí K2 Base."
+  },
+ "krytiny": [
+  "tasky",
+  "pálené a betonové tašky",
+  "tašky podle DIN EN 490 (jen SingleHook 2)",
+  "břidlice (SingleHook Slate)"
+ ],
+ "zdroj": "K2 Assembly instructions: K2 SingleRail System with roof hooks, EN, SingleRail Roof Hooks Assembly EN V13 | 1026",
+ "verze": "EN V13 | 1026",
+ "popisky": {
+  "kotveni": "SingleHook na krokvi, lišta 16 Nm",
+  "lista": "SingleRail 36, 50 nebo 36 Light",
+  "svorka": "svorka modulu, 16 Nm",
+  "krytina": "pálená nebo betonová taška",
+  "odstup": "≥ 50 mm od konce lišty k rámu"
+ },
+ "pred_vyjezdem": [
+  [
+   "K2 Base report s sebou",
+   "Rozteč háků, poloha háků a lišt, kusovník a statika jsou v K2 Base (projekt, kusovník, statický posudek). Manuál rozteč neuvádí, bez reportu nemontovat (str. 5)."
+  ],
+  [
+   "Krytina a sklon",
+   "Sklon střechy 5 až 75°. Únosnost krytiny v místě podpory nebo podkladu ověřit na místě, střecha musí mít rezervu únosnosti pro FVE (str. 5). Nad rámec standardních podmínek kontaktovat K2 (str. 5)."
+  ],
+  [
+   "Správný hák podle tašky",
+   "Hák je projektově specifický podle krytiny, přehled na str. 10 až 14. SingleHook 2 jen na tašky podle DIN EN 490 (str. 13), na břidlici SingleHook Slate (str. 14, 27, 28)."
+  ],
+  [
+   "Vruty do dřeva",
+   "Dimenze a poloha vrutů podle platných předpisů a příručky K2 „Wood Screw Fixation of K2 Roof Hooks“ (k2-systems.com/en/handbook-roof-hooks), str. 5. Typ vrutu je projektově specifický: Solar wood screw nebo vrut s přírubovou hlavou (str. 7)."
+  ],
+  [
+   "Nadkrokevní izolace",
+   "Při nadkrokevní izolaci dodržet min. hloubku zašroubování DS ≥ ØS × 4, jinak speciální vruty pro nadkrokevní izolaci (str. 15). U měkké izolace (minerální vlna) distanční šroubový spoj kontralatě s krokví. Kontralať tlustší než 40 mm: háky lze kotvit jen do kontralatě, pokud je dostatečně pevná ve smyku a tlaku (str. 5)."
+  ],
+  [
+   "Plechové náhradní tašky",
+   "Kvůli vysokému sněhovému zatížení nahradit pod ramenem háku pálenou nebo betonovou tašku plechovou deskou nebo plechovou náhradní taškou (kromě SingleHook 2), str. 5. U SingleHook Alpin povinně plechová deska místo tašky (str. 12)."
+  ],
+  [
+   "Hromosvod a uzemnění",
+   "Dodržet místní předpisy ochrany před bleskem, doporučen koncept od specialisty (případně svorka hromosvodu). Pospojení a uzemnění podle národních norem (str. 4, 5)."
+  ],
+  [
+   "Bezpečnost",
+   "Montují jen proškolení montéři, na střeše aspoň dva lidé, helma, obuv, rukavice, zajištění proti pádu při výšce okapu nad 3 m. Na místě aspoň jeden výtisk návodu (str. 4)."
+  ],
+  [
+   "Nářadí",
+   "Aku vrtačka s bity TX25/40, SW 13 mm, imbus 6 mm, vrták 8,5 mm, T imbus 6 mm, momentový klíč 6 až 30 Nm s imbusem 6 mm, klíč 13 mm, metr ≥ 3,0 m, provázková šňůra ≥ 6,0 m, úhlová bruska (str. 3)."
+  ]
+ ],
+ "pravidla": [
+  {
+   "co": "Sklon střechy",
+   "hodnota": "5 až 75°",
+   "zdroj": "str. 5"
+  },
+  {
+   "co": "Rozteč háků, poloha háků a lišt",
+   "hodnota": "podle K2 Base",
+   "zdroj": "str. 5"
+  },
+  {
+   "co": "Max. vyložení lišty za posledním hákem",
+   "hodnota": "podle K2 Base (manuál neuvádí)",
+   "zdroj": "str. 5"
+  },
+  {
+   "co": "Vruty do krokve (dimenze, poloha, odstup od hrany krokve)",
+   "hodnota": "podle předpisů a příručky K2 Wood Screw Fixation (manuál neuvádí)",
+   "zdroj": "str. 5"
+  },
+  {
+   "co": "Min. hloubka zašroubování při nadkrokevní izolaci",
+   "hodnota": "DS ≥ ØS × 4 (např. vrut Ø 8 mm: 32 mm, kontralať 40 mm vyhovuje)",
+   "zdroj": "str. 15"
+  },
+  {
+   "co": "Kotvení jen do kontralatě",
+   "hodnota": "jen při tloušťce kontralatě nad 40 mm a dostatečné pevnosti ve smyku a tlaku",
+   "zdroj": "str. 5"
+  },
+  {
+   "co": "Mezera mezi hákem a taškou pod ním",
+   "hodnota": "a ≥ 5 mm (neplatí pro SingleHook 2)",
+   "zdroj": "str. 16"
+  },
+  {
+   "co": "Lišta k háku",
+   "hodnota": "16 Nm",
+   "zdroj": "str. 10 až 14, 17"
+  },
+  {
+   "co": "Výškové stavění háku (3S, 3S Long, 4S)",
+   "hodnota": "max. 16 Nm",
+   "zdroj": "str. 10, 11"
+  },
+  {
+   "co": "Boční šroub SingleHook 4S",
+   "hodnota": "16 Nm",
+   "zdroj": "str. 11"
+  },
+  {
+   "co": "L-Adapter k cizímu háku",
+   "hodnota": "35 Nm, lišta k adaptéru 16 Nm",
+   "zdroj": "str. 14"
+  },
+  {
+   "co": "SingleHook Slate",
+   "hodnota": "2× vrut se zápustnou hlavou 6 × 70/42 (1006398), oba šrouby háku 16 Nm",
+   "zdroj": "str. 14, 27, 28"
+  },
+  {
+   "co": "Spoj lišt (RailConnector i Connector Set)",
+   "hodnota": "vždy mezi dvěma háky, převis lišty se spojem za posledním hákem zakázaný",
+   "zdroj": "str. 5"
+  },
+  {
+   "co": "Connector Set",
+   "hodnota": "16 Nm",
+   "zdroj": "str. 18, 21"
+  },
+  {
+   "co": "Svorka modulu v oblasti pružiny RailConnectoru",
+   "hodnota": "zakázaná",
+   "zdroj": "str. 17, 21"
+  },
+  {
+   "co": "Min. délka řezu lišty SingleRail",
+   "hodnota": "≥ 700 mm (0,7 m)",
+   "zdroj": "str. 5, 17, 18"
+  },
+  {
+   "co": "Od konce lišty nebo spoje lišt k rámu modulu",
+   "hodnota": "≥ 50 mm",
+   "zdroj": "str. 5, 18"
+  },
+  {
+   "co": "Všechny svorky modulů",
+   "hodnota": "16 Nm",
+   "zdroj": "str. 5, 18, 19"
+  },
+  {
+   "co": "Upínací oblast modulu",
+   "hodnota": "podle datasheetu a návodu výrobce modulu",
+   "zdroj": "str. 4, 5"
+  },
+  {
+   "co": "Tepelná dilatace",
+   "hodnota": "doporučená nejpozději po 17,6 m pole",
+   "zdroj": "str. 5, 19"
+  },
+  {
+   "co": "Mezera mezi moduly na dilataci",
+   "hodnota": "≥ 130 mm",
+   "zdroj": "str. 19, 22"
+  },
+  {
+   "co": "Mezera mezi konci lišt na dilataci",
+   "hodnota": "≥ 30 mm",
+   "zdroj": "str. 19"
+  },
+  {
+   "co": "Dvouvrstvý rošt (na šířku)",
+   "hodnota": "dilatace po ≤ 17,6 m v obou směrech, mezera ≥ 130 mm",
+   "zdroj": "str. 22"
+  },
+  {
+   "co": "Sníh",
+   "hodnota": "pod ramenem háku plechová deska nebo plechová náhradní taška místo pálené či betonové (kromě SingleHook 2)",
+   "zdroj": "str. 5"
+  },
+  {
+   "co": "Distance Pad 2 mm",
+   "hodnota": "jen SingleHook 3S, 4S, 3S Long; při více podložkách delší šroub",
+   "zdroj": "str. 9, 25"
+  },
+  {
+   "co": "Roof Hook Height Compensator 4 mm",
+   "hodnota": "všechny háky na str. 9 (3S, 4S, 3S Long, 1.1, Vario, Alpin); lze skládat, hlídat hloubku zašroubování",
+   "zdroj": "str. 9, 25"
+  },
+  {
+   "co": "SingleBoard předvrtání",
+   "hodnota": "Ø 8,5 mm, ≥ 20 mm od hrany krokve, kóty 11 mm a 54 mm podle výkresu",
+   "zdroj": "str. 8"
+  },
+  {
+   "co": "BlackCover",
+   "hodnota": "≥ 150 mm (kóta ve výkresu)",
+   "zdroj": "str. 26"
+  },
+  {
+   "co": "Chůze po hácích a lištách",
+   "hodnota": "zakázaná, nejsou to stupně",
+   "zdroj": "str. 5"
+  }
+ ],
+ "kusovnik": [
+  {
+   "poz": 1,
+   "cislo": "podle projektu",
+   "nazev": "Střešní hák podle krytiny (přehled ve varianty, str. 10 až 14)",
+   "ks": "XY",
+   "krok": "2"
+  },
+  {
+   "poz": 2,
+   "cislo": "podle projektu",
+   "nazev": "Vrut do dřeva Solar wood screw nebo vrut s přírubovou hlavou",
+   "ks": "XY",
+   "krok": "2"
+  },
+  {
+   "poz": 3,
+   "cislo": "podle projektu",
+   "nazev": "Lišta SingleRail 36, 50 nebo 36 Light",
+   "ks": "XY",
+   "krok": "3"
+  },
+  {
+   "poz": 4,
+   "cislo": "podle projektu",
+   "nazev": "Krajní svorka modulu (K2 Clamp EC 25 až 40, XS Clamp EC 30/33/35)",
+   "ks": "XY",
+   "krok": "5"
+  },
+  {
+   "poz": 5,
+   "cislo": "podle projektu",
+   "nazev": "Středová svorka modulu (K2 Clamp MC 25 až 40, XS Clamp MC 30/33 až 35)",
+   "ks": "XY",
+   "krok": "6"
+  },
+  {
+   "poz": 6,
+   "cislo": "2003605/2001976",
+   "nazev": "Spojka lišt SingleRail 36/50 RailConnector / SingleRail 36/50 Connector Set",
+   "ks": "XY",
+   "krok": "4a, 4b"
+  },
+  {
+   "poz": 7,
+   "cislo": "1004767/2004911",
+   "nazev": "Koncovka EndCap SingleRail 36/50",
+   "ks": "XY",
+   "krok": "BlackCover 2"
+  },
+  {
+   "poz": 8,
+   "cislo": "2003523/2002907",
+   "nazev": "Kryt BlackCover SingleRail 36/50",
+   "ks": "XY",
+   "krok": "BlackCover 1"
+  },
+  {
+   "poz": 9,
+   "cislo": "1005394",
+   "nazev": "Kabelová spona Omega Cable Clip",
+   "ks": "XY",
+   "krok": "kabeláž"
+  },
+  {
+   "poz": 10,
+   "cislo": "2001972 / 2002935",
+   "nazev": "SingleBoard 3S/4S / SingleBoard (překážky, okraj střechy)",
+   "ks": "XY",
+   "krok": "1a, 1b"
+  },
+  {
+   "poz": 11,
+   "cislo": "2002927 / 2003152",
+   "nazev": "SingleBracket 4S / SingleBracket 1.1",
+   "ks": "XY",
+   "krok": "2a, 2b"
+  },
+  {
+   "poz": 12,
+   "cislo": "1002361",
+   "nazev": "Distanční podložka Distance Pad 2 mm (volitelně)",
+   "ks": "XY",
+   "krok": "A"
+  },
+  {
+   "poz": 13,
+   "cislo": "2002332",
+   "nazev": "Vyrovnávací podložka háku Roof Hook Height Compensator 4 mm (volitelně)",
+   "ks": "XY",
+   "krok": "B"
+  },
+  {
+   "poz": 14,
+   "cislo": "1006398",
+   "nazev": "Vrut se zápustnou hlavou 6 × 70/42 (jen SingleHook Slate)",
+   "ks": "XY",
+   "krok": "A1, A2"
+  }
+ ],
+ "kusovnik_poznamka": "Počty kusů jsou z K2 Base reportu, manuál je neuvádí. Čísla „podle projektu“ manuál tiskne jako „Item no. project specific“.",
+ "naradi": [
+  "Aku vrtačka s bity TX25/40",
+  "Nástavec SW 13 mm",
+  "Imbus 6 mm do vrtačky",
+  "Vrták 8,5 mm",
+  "T imbus 6 mm",
+  "Momentový klíč 6 až 30 Nm s imbusem 6 mm",
+  "Klíč 13 mm",
+  "Metr ≥ 3,0 m",
+  "Provázková šňůra ≥ 6,0 m",
+  "Úhlová bruska"
+ ],
+ "etapy": [
+  {
+   "etapa": "vytyceni",
+   "t": "Vytyčit pole podle K2 Base",
+   "lead": "Polohu háků a lišt bere montáž z K2 Base reportu.",
+   "items": [
+    "Rozměřit polohu háků podle K2 Base reportu (rozteč, řady)",
+    "Najít krokve pod místem háků, kotví se do krokve (u kontralatě nad 40 mm případně do ní, str. 5)",
+    "Vynést linii háků provázkovou šňůrou ≥ 6 m"
+   ],
+   "specs": [
+    [
+     "Rozteč háků",
+     "podle K2 Base"
+    ],
+    [
+     "Sklon",
+     "5 až 75°"
+    ]
+   ],
+   "zdroj": "str. 3, 5",
+   "detail": false
+  },
+  {
+   "etapa": "tasky",
+   "t": "Odkrýt a upravit tašky",
+   "lead": "K2 krok 1, na výšku. Místo pro hák.",
+   "items": [
+    "Odsunout tašky nad místem háku",
+    "Úhlovou bruskou vybrousit zářez v tašce pro rameno háku (vyznačeno červeně ve výkresu)",
+    "Při vysokém sněhovém zatížení nahradit tašku pod ramenem plechovou deskou nebo plechovou náhradní taškou (kromě SingleHook 2)"
+   ],
+   "specs": [
+    [
+     "Plechová náhrada",
+     "kvůli sněhu, kromě SingleHook 2"
+    ]
+   ],
+   "zdroj": "str. 5, 10 až 13, 16",
+   "detail": true
+  },
+  {
+   "etapa": "haky",
+   "t": "Přišroubovat háky",
+   "lead": "K2 krok 2. Hák na krokev, rameno nad taškou.",
+   "items": [
+    "Hák položit na krokev a dorazit směrem k okapu",
+    "Přišroubovat vruty do dřeva podle příručky K2 Wood Screw Fixation",
+    "Při nadkrokevní izolaci hlídat hloubku zašroubování DS ≥ ØS × 4",
+    "Vrátit tašky, mezi ramenem háku a taškou pod ním nechat a ≥ 5 mm (neplatí pro SingleHook 2)",
+    "Výšku háku 3S, 3S Long, 4S stavět momentem max. 16 Nm; dorovnat Distance Pad 2 mm nebo Height Compensator 4 mm",
+    "Dodržet specifika zvoleného háku ze str. 10 až 13"
+   ],
+   "specs": [
+    [
+     "Mezera hák a taška",
+     "a ≥ 5 mm"
+    ],
+    [
+     "Stavění výšky",
+     "max. 16 Nm"
+    ],
+    [
+     "Vruty",
+     "podle K2 handbook"
+    ]
+   ],
+   "zdroj": "str. 9 až 16, 25",
+   "detail": true
+  },
+  {
+   "etapa": "listy",
+   "t": "Nasadit lišty SingleRail",
+   "lead": "K2 krok 3. Lišta se zaklapne do háku.",
+   "items": [
+    "Lištu zaháknout do držáku háku a sklopit, zkontrolovat zaklapnutí v profilu",
+    "Šroub držáku utáhnout 16 Nm",
+    "Lištu řezat nejméně na 0,7 m",
+    "Převis lišty za krajním hákem podle K2 Base"
+   ],
+   "specs": [
+    [
+     "Lišta k háku",
+     "16 Nm"
+    ],
+    [
+     "Min. řez",
+     "0,7 m"
+    ]
+   ],
+   "zdroj": "str. 5, 17",
+   "detail": true
+  },
+  {
+   "etapa": "spoje",
+   "t": "Spojit lišty",
+   "lead": "K2 krok 4a nebo 4b. Spoj vždy mezi dvěma háky.",
+   "items": [
+    "4a RailConnector 2003605: nasunout do obou lišt (SingleRail 36 Light, 36 i 50)",
+    "4b Connector Set 2001976: přiložit, čtyři šrouby s maticemi utáhnout 16 Nm, zkontrolovat polohu šroubu v drážce",
+    "Spoj nikdy za posledním hákem (převis se spojem zakázaný)",
+    "V oblasti pružiny RailConnectoru žádná svorka modulu"
+   ],
+   "specs": [
+    [
+     "Connector Set",
+     "16 Nm"
+    ],
+    [
+     "Spoj",
+     "mezi dvěma háky"
+    ]
+   ],
+   "zdroj": "str. 5, 17, 18",
+   "detail": false
+  },
+  {
+   "etapa": "krajni_svorky",
+   "t": "Krajní svorky a první modul",
+   "lead": "K2 krok 5.",
+   "items": [
+    "Krajní svorku nasadit do lišty a otočit do polohy",
+    "Od konce lišty k rámu modulu nejméně 50 mm",
+    "Utáhnout 16 Nm, upínací oblast podle výrobce modulu"
+   ],
+   "specs": [
+    [
+     "Krajní svorka",
+     "16 Nm"
+    ],
+    [
+     "Od konce lišty",
+     "≥ 50 mm"
+    ]
+   ],
+   "zdroj": "str. 5, 18",
+   "detail": false
+  },
+  {
+   "etapa": "stredni_svorky",
+   "t": "Středové svorky a další moduly",
+   "lead": "K2 krok 6.",
+   "items": [
+    "Středovou svorku nasadit do lišty mezi moduly a otočit do polohy",
+    "Utáhnout 16 Nm",
+    "Od spoje lišt k rámu modulu nejméně 50 mm"
+   ],
+   "specs": [
+    [
+     "Středová svorka",
+     "16 Nm"
+    ]
+   ],
+   "zdroj": "str. 5, 19",
+   "detail": false
+  },
+  {
+   "etapa": "dilatace",
+   "t": "Tepelná dilatace",
+   "lead": "K2 krok 7. Nejpozději po 17,6 m.",
+   "items": [
+    "Pole delší než 17,6 m rozdělit dilatací",
+    "Lišty přerušit, mezera mezi konci lišt ≥ 30 mm",
+    "Mezera mezi moduly přes dilataci ≥ 130 mm, každá strana s vlastními krajními svorkami"
+   ],
+   "specs": [
+    [
+     "Dilatace",
+     "po ≤ 17,6 m"
+    ],
+    [
+     "Mezi moduly",
+     "≥ 130 mm"
+    ],
+    [
+     "Mezi lištami",
+     "≥ 30 mm"
+    ]
+   ],
+   "zdroj": "str. 5, 19",
+   "detail": false
+  },
+  {
+   "etapa": "kryty",
+   "t": "BlackCover a EndCap",
+   "lead": "Volitelně, kryt konce lišty.",
+   "items": [
+    "BlackCover nasadit na konec lišty a zaklapnout přes profil, kóta ≥ 150 mm podle výkresu",
+    "Na čelo nasadit EndCap"
+   ],
+   "specs": [
+    [
+     "BlackCover",
+     "≥ 150 mm"
+    ]
+   ],
+   "zdroj": "str. 26",
+   "detail": false
+  },
+  {
+   "etapa": "kontrola",
+   "t": "Kontrola",
+   "lead": "Hodnoty z manuálu, projít celé pole.",
+   "items": [
+    "Momenty: lišta k háku 16 Nm, Connector Set 16 Nm, svorky 16 Nm, L-Adapter 35 Nm",
+    "Mezera hák a taška a ≥ 5 mm, tašky leží rovně",
+    "≥ 50 mm od konce a spoje lišty k rámu, žádná svorka na pružině RailConnectoru",
+    "Spoje lišt mezi dvěma háky, dilatace po ≤ 17,6 m",
+    "Pospojení a uzemnění podle norem"
+   ],
+   "specs": [],
+   "zdroj": "str. 4, 5, 14 až 19",
+   "detail": false
+  }
+ ],
+ "varianty": [
+  {
+   "nazev": "SingleHook 3S (2003215)",
+   "kdy": "tašky, základní hák",
+   "rozdily": [
+    "Zářez v tašce bruskou",
+    "Lišta se zaklapne do držáku, 16 Nm",
+    "Stavění výšky max. 16 Nm",
+    "Distance Pad i Height Compensator kompatibilní"
+   ],
+   "zdroj": "str. 9, 10"
+  },
+  {
+   "nazev": "SingleHook 3S Light (2004795)",
+   "kdy": "tašky",
+   "rozdily": [
+    "Zářez v tašce bruskou",
+    "Lišta zaklapnout, 16 Nm"
+   ],
+   "zdroj": "str. 10"
+  },
+  {
+   "nazev": "SingleHook 3S Long (2004222)",
+   "kdy": "tašky",
+   "rozdily": [
+    "Zářez v tašce bruskou",
+    "Lišta 16 Nm, stavění výšky max. 16 Nm",
+    "Distance Pad i Height Compensator kompatibilní"
+   ],
+   "zdroj": "str. 9, 11"
+  },
+  {
+   "nazev": "SingleHook 4S (2003144)",
+   "kdy": "tašky",
+   "rozdily": [
+    "Navíc boční šroub 16 Nm",
+    "Lišta 16 Nm, stavění výšky max. 16 Nm",
+    "Distance Pad i Height Compensator kompatibilní"
+   ],
+   "zdroj": "str. 9, 11"
+  },
+  {
+   "nazev": "SingleHook 1.1 (2001928)",
+   "kdy": "tašky",
+   "rozdily": [
+    "Lišta se připojuje šroubem s maticí přes boční držák, 16 Nm, kontrola polohy šroubu v drážce",
+    "Jen Height Compensator, Distance Pad nekompatibilní"
+   ],
+   "zdroj": "str. 9, 12"
+  },
+  {
+   "nazev": "SingleHook Alpin (2003155)",
+   "kdy": "tašky",
+   "rozdily": [
+    "Místo pálené nebo betonové tašky plechová deska (např. Marzari)",
+    "Lišta šroubem s maticí 16 Nm",
+    "Jen Height Compensator"
+   ],
+   "zdroj": "str. 9, 12"
+  },
+  {
+   "nazev": "SingleHook 2 (2003175)",
+   "kdy": "jen tašky podle DIN EN 490",
+   "rozdily": [
+    "Základovou desku případně podložit trvale tlakuvzdorně",
+    "Lišta zaklapnout, 16 Nm",
+    "Neplatí mezera a ≥ 5 mm ani povinnost plechové náhrady"
+   ],
+   "zdroj": "str. 5, 13, 16"
+  },
+  {
+   "nazev": "SingleHook Vario (2002651)",
+   "kdy": "tašky",
+   "rozdily": [
+    "Zářez v tašce bruskou",
+    "Lišta šroubem s maticí 16 Nm",
+    "Jen Height Compensator"
+   ],
+   "zdroj": "str. 9, 13"
+  },
+  {
+   "nazev": "SingleHook Slate (2005241)",
+   "kdy": "břidlice na plném bednění nebo na latích",
+   "rozdily": [
+    "2× vrut se zápustnou hlavou 6 × 70/42 (1006398) jen v povolených polohách podle výkresů A1, A2",
+    "Na latích případně podložit dřevem",
+    "Oba šrouby háku 16 Nm",
+    "Náhradní břidlice a výřezy odborně podle místních předpisů",
+    "Dál postup od str. 15"
+   ],
+   "zdroj": "str. 14, 27, 28"
+  },
+  {
+   "nazev": "L-Adapter (2002683)",
+   "kdy": "jiné než uvedené střešní háky",
+   "rozdily": [
+    "Adaptér k háku 35 Nm",
+    "Lišta k adaptéru 16 Nm"
+   ],
+   "zdroj": "str. 14"
+  },
+  {
+   "nazev": "Na šířku, dvě vrstvy lišt",
+   "kdy": "moduly na šířku",
+   "rozdily": [
+    "Spodní vrstva lišt na hácích, horní vrstva křížem, křížový spoj 16 Nm",
+    "Orientace profilů horní vrstvy podle výkresu kroku 2",
+    "Spoje 3a RailConnector nebo 3b Connector Set 16 Nm, žádná svorka na pružině",
+    "Svorky 16 Nm",
+    "Dilatace po ≤ 17,6 m v obou směrech, mezera ≥ 130 mm"
+   ],
+   "zdroj": "str. 20 až 22"
+  },
+  {
+   "nazev": "Překážky a okraj střechy: SingleBoard",
+   "kdy": "hák nelze osadit přímo (překážka, okraj střechy)",
+   "rozdily": [
+    "SingleBoard 3S/4S nebo SingleBoard přišroubovat podle předvrtání ze str. 8 (Ø 8,5 mm, ≥ 20 mm od hrany krokve)",
+    "1a a 1b dvě varianty osazení desky podle výkresů",
+    "2a SingleBracket 4S do desky, 3× 16 Nm",
+    "2b SingleBracket 1.1, 16 Nm"
+   ],
+   "zdroj": "str. 8, 23, 24"
+  },
+  {
+   "nazev": "Vyrovnání výšky",
+   "kdy": "nerovná střecha, rozdíl výšek háků",
+   "rozdily": [
+    "A: Distance Pad 2 mm pod lištu (jen 3S, 4S, 3S Long), 16 Nm, více podložek = delší šroub",
+    "B: Height Compensator 4 mm pod základovou desku háku, lze skládat, hlídat hloubku zašroubování, 16 Nm"
+   ],
+   "zdroj": "str. 9, 25"
+  }
+ ],
+ "nejasnosti": [
+  "Rozteč háků, max. převis lišty a počty kusů manuál neuvádí, jen odkazuje na K2 Base (str. 5).",
+  "Dimenze vrutů, jejich počet na hák a odstup od hrany krokve manuál neuvádí, odkazuje na samostatnou příručku K2 „Wood Screw Fixation of K2 Roof Hooks“ (str. 5). Výkres str. 16 ukazuje dva vruty na hák, číslo ani rozměr ne.",
+  "Křížový spojovací díl pro dvouvrstvý rošt (str. 20, krok 1) nemá v manuálu číslo artiklu ani název.",
+  "Kóta ≥ 150 mm u BlackCover (str. 26): z výkresu není jednoznačné, mezi kterými body se měří (konec lišty a svorka nebo hák).",
+  "Předvrtání SingleBoard (str. 8): kóty 11 mm a 54 mm nemají popsaný vztažný bod; ≥ 20 mm je odečteno z výkresu jako odstup díry od hrany krokve.",
+  "Rozdíl mezi variantou 1a a 1b u SingleBoard (str. 23, 24) je jen ve výkresu, text ho nepopisuje.",
+  "Pořadí čísel 2003605/2001976 (RailConnector / Connector Set) odpovídá pořadí názvů na str. 7 a 2001976 jako Connector Set potvrzuje i manuál SpliceFoot; u dalších dvojích čísel (EndCap 1004767/2004911, BlackCover 2003523/2002907, SingleBoard 2001972/2002935, SingleBracket 2002927/2003152): manuál nepřiřazuje, které číslo patří ke které variantě.",
+  "Sklon 5 až 75° je obecná podmínka systému; minimální sklon pro konkrétní tašku manuál neřeší (řídí se krytinou)."
+ ],
+ "pdf": "SingleRail-roof-hook-assembly-en.pdf",
+ "online": "https://k2-systems.com/en/technical-information"
+}

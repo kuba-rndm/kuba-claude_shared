@@ -1,0 +1,72 @@
+{
+  "collapse-filter": false,
+  "search": "path:_mapa",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": true,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:client-fve-klient OR path:prace/fve-klient",
+      "color": {
+        "a": 1,
+        "rgb": 14721280
+      }
+    },
+    {
+      "query": "path:client-studio-interieru OR path:prace/studio-interieru",
+      "color": {
+        "a": 1,
+        "rgb": 8077252
+      }
+    },
+    {
+      "query": "path:client-eshop-vyziva OR path:prace/eshop-vyziva",
+      "color": {
+        "a": 1,
+        "rgb": 3055195
+      }
+    },
+    {
+      "query": "path:client-klient pod NDA OR path:prace/klient pod NDA",
+      "color": {
+        "a": 1,
+        "rgb": 13649211
+      }
+    },
+    {
+      "query": "path:prace",
+      "color": {
+        "a": 1,
+        "rgb": 9079434
+      }
+    },
+    {
+      "query": "path:osobni",
+      "color": {
+        "a": 1,
+        "rgb": 3898320
+      }
+    },
+    {
+      "query": "path:kuba-claude",
+      "color": {
+        "a": 1,
+        "rgb": 2236962
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": true,
+  "centerStrength": 0.518713248970312,
+  "repelStrength": 10,
+  "linkStrength": 1,
+  "linkDistance": 250,
+  "scale": 1.3347190089264953,
+  "close": true
+}

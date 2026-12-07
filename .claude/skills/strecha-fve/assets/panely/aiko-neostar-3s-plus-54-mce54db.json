@@ -1,0 +1,85 @@
+{
+ "vyrobce": "AIKO",
+ "rada": "Neostar 3S+54, dvě skla, celočerný",
+ "typ": "AIKO-A-MCE54Db",
+ "zdroj": "Datasheet AIKO Neostar 3S+54 AIKO-A-MCE54Db 460 až 490 W, V2.1_202502_DsDr_EN (od klient z FVE, 5. 11. 2026)",
+ "rozmer_mm": [
+  1762,
+  1134,
+  30
+ ],
+ "hmotnost_kg": 24.2,
+ "clanky": "108 (6 × 18), N-Type ABC, kontakty jen na zadní straně",
+ "sklo": "dvojité, 2,0 + 2,0 mm tvrzené s vrstvou",
+ "ram": "černý eloxovaný hliník",
+ "konektor": "MC4 original",
+ "kabel": "4 mm², 1 200 mm",
+ "krabice": "IP68, 3 bypass diody",
+ "vykony": {
+  "460": {
+   "ucinnost": 23.0,
+   "voc": 40.5,
+   "isc": 14.66,
+   "vmp": 34.1,
+   "imp": 13.5
+  },
+  "465": {
+   "ucinnost": 23.3
+  },
+  "470": {
+   "ucinnost": 23.5
+  },
+  "475": {
+   "ucinnost": 23.8
+  },
+  "480": {
+   "ucinnost": 24.0,
+   "voc": 40.9,
+   "isc": 14.8,
+   "vmp": 34.5,
+   "imp": 13.92
+  },
+  "485": {
+   "ucinnost": 24.3,
+   "voc": 41.0,
+   "isc": 14.84,
+   "vmp": 34.6,
+   "imp": 14.02
+  },
+  "490": {
+   "ucinnost": 24.5,
+   "voc": 41.1,
+   "isc": 14.88,
+   "vmp": 34.7,
+   "imp": 14.13
+  }
+ },
+ "tolerance_vykonu": "0 až +3 %",
+ "teplotni_koef": {
+  "pmax": -0.26,
+  "voc": -0.22,
+  "isc": 0.05
+ },
+ "zaruka": {
+  "produkt_let": 25,
+  "vykon_let": 30,
+  "degradace_1_rok_max": 1.0,
+  "degradace_rocne_max": 0.35,
+  "vykon_po_30_letech": "88,85 %"
+ },
+ "zatizeni_pa": {
+  "predni": 5400,
+  "zadni": 2400
+ },
+ "kroupy": "35 mm, 23 m/s",
+ "pozarni_trida": "IEC třída A",
+ "max_napeti_v": 1500,
+ "max_pojistka_a": 30,
+ "provozni_teplota": "−40 až +85 °C",
+ "montazni_otvory": "4 × φ9 × 14 a 8 × φ7 × 10 (rozteče 1 100 a 1 400 mm), uzemnění 4 × φ4,3",
+ "poznamky": [
+  "Cenové nabídky klient z FVE 5. 11. 2026 uvádějí u tohoto panelu 24,5 %, 22 kg a 1722 × 1154 mm: neodpovídá datasheetu (24,5 % má 490 W, 24,2 kg, 1762 × 1134 mm). Do zákaznických výstupů brát čísla z datasheetu.",
+  "Montážní návod panelu (upínací zóny) klient z FVE zatím nedodal. D-Dome a S-Dome upínají na kratší straně: dle K2 musí upínání na kratší straně schválit výrobce modulu."
+ ],
+ "pdf": "2_AikoSolar_Neostar_3S_54_MCE54Db_460-490W_Mono_Facial_Dual_Glass_Full_Black.pdf"
+}

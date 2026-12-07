@@ -1,0 +1,563 @@
+{
+ "system": "K2 svorky na stojatou drážku a plechové střešní systémy se SingleRail nebo SolidRail",
+ "krytina": "plech",
+ "krytiny": [
+  "plech",
+  "falcovaný plech (dvojitá stojatá drážka)",
+  "úhlová a zaklapávací drážka (snaplock)",
+  "oblá drážka (Bemo, Kalzip, Aluform, Rib-Roof Evolution)",
+  "Domitec, Lysaght Klip-Lok 406, Safintra Saflok 410 a 700",
+  "Zambelli Rib-Roof 465, Rib-Roof Speed 500, Rib-Roof Evolution",
+  "titanzinek / hliník (kratší dilatace)",
+  "měď (hliníkové svorky jen s nerezovou vložkou)"
+ ],
+ "zdroj": "K2 Standing seam clamps and clamps for metal roof systems with SingleRail or SolidRail, Assembly instructions, EN (patička: Standing Seam Clamps Assembly DE V5 | 0726)",
+ "verze": "V5 | 0726",
+ "popisky": {
+  "kotveni": "svorka na drážku, MC do drážky, MR k liště",
+  "lista": "SingleRail nebo SolidRail, napříč drážkami",
+  "svorka": "svorka modulu, 16 Nm",
+  "krytina": "plech se stojatou drážkou",
+  "odstup": "≥ 50 mm od konce lišty k rámu modulu"
+ },
+ "pred_vyjezdem": [
+  [
+   "Typ drážky a tloušťka plechu",
+   "Vybrat svorku podle typu drážky, tloušťky plechu a lišty z tabulek str. 8 až 10. Montážní firma musí nejdřív ověřit, že svorky pro střechu vyhovují (str. 5)."
+  ],
+  [
+   "Materiál krytiny",
+   "Měď: hliníkové svorky jen s nerezovou vložkou 2001640. Titanzinek a hliník: dilatace už po 3,3 m (str. 5, 7)."
+  ],
+  [
+   "Příponky krytiny",
+   "Zjistit polohu příponek (kotevních klipů) plechu: svorky od nich nejméně 50 mm u falcované drážky, 175 mm u oblé drážky a plechových systémů nebo hodnota výrobce krytiny (str. 5)."
+  ],
+  [
+   "Únosnost",
+   "Krytina a podkonstrukce musí unést síly ze svorky do drážky; dostatečná únosnost uchycení krytiny. Sklon 5 až 75° (str. 5)."
+  ],
+  [
+   "K2 Base report s sebou",
+   "Rozteč svorek, počty a statika jsou v K2 Base reportu (str. 5)."
+  ],
+  [
+   "Datasheet modulu",
+   "Upínací rozsah svorek modulu a montáž podle datasheetu výrobce modulu (str. 5)."
+  ],
+  [
+   "Nářadí",
+   "Aku šroubovák, bity 5 a 6 mm, hlavice 13 a 15 mm, momentový klíč 6 až 32 Nm, metr ≥ 3,0 m, značkovací šňůra ≥ 6,0 m (str. 3)."
+  ]
+ ],
+ "pravidla": [
+  {
+   "co": "Sklon střechy",
+   "hodnota": "5 až 75°",
+   "zdroj": "str. 5"
+  },
+  {
+   "co": "Odstup svorky od příponek krytiny",
+   "hodnota": "falcovaná drážka ≥ 50 mm; oblá drážka a plechové systémy ≥ 175 mm nebo hodnota výrobce krytiny",
+   "zdroj": "str. 5"
+  },
+  {
+   "co": "Zambelli Rib-Roof 465",
+   "hodnota": "vždy na přesahové žebro; od příponek 50 mm plus dilatace (cca 100 až 200 mm)",
+   "zdroj": "str. 10"
+  },
+  {
+   "co": "Tepelná dilatace",
+   "hodnota": "nejpozději po 6,6 m; titanzinek a hliník po 3,3 m; mezera mezi lištami ≥ 30 mm, mezi moduly ≥ 130 mm (kóty ve výkresu)",
+   "zdroj": "str. 5, 18, krok 6"
+  },
+  {
+   "co": "Utažení svorek na drážce",
+   "hodnota": "až po montáži lišt; předtím jen předsadit a lehce dotáhnout stavěcí šroub",
+   "zdroj": "str. 5, 12, krok 1"
+  },
+  {
+   "co": "První řada lišt",
+   "hodnota": "napříč drážkami, případně se ztužením",
+   "zdroj": "str. 5"
+  },
+  {
+   "co": "Spoj lišty se svorkou",
+   "hodnota": "nejdřív jen rukou, poloha se obvykle dolaďuje",
+   "zdroj": "str. 12, krok 2"
+  },
+  {
+   "co": "Přesah lišty za svorku",
+   "hodnota": "≥ 30 mm",
+   "zdroj": "str. 13, kroky 3a, 3b"
+  },
+  {
+   "co": "Spojka SingleRail 36/50",
+   "hodnota": "vždy mezi dvěma svorkami, převis za poslední svorkou zakázaný; v oblasti pružiny spojky žádná svorka modulu",
+   "zdroj": "str. 5, 14"
+  },
+  {
+   "co": "SingleRail 36/50 Connector Set",
+   "hodnota": "16 Nm",
+   "zdroj": "str. 14, krok 4a"
+  },
+  {
+   "co": "SolidRail Rail Connector Set",
+   "hodnota": "35 Nm",
+   "zdroj": "str. 14, krok 4b"
+  },
+  {
+   "co": "Svorky modulu",
+   "hodnota": "16 Nm",
+   "zdroj": "str. 5, 15 až 17"
+  },
+  {
+   "co": "Odstup modulu od konce lišty nebo spoje",
+   "hodnota": "≥ 50 mm k rámu modulu",
+   "zdroj": "str. 5, 15 až 17"
+  },
+  {
+   "co": "Nejkratší kus lišty",
+   "hodnota": "SingleRail / SolidRail ≥ 700 mm",
+   "zdroj": "str. 5"
+  },
+  {
+   "co": "Měděná krytina",
+   "hodnota": "hliníkové svorky jen s nerezovou vložkou 2001640",
+   "zdroj": "str. 5, 7"
+  },
+  {
+   "co": "Kontrola po mimořádné události",
+   "hodnota": "po bouři, přívalovém dešti, zemětřesení prohlídka odbornou firmou, poškozené díly vyměnit",
+   "zdroj": "str. 5"
+  },
+  {
+   "co": "BlackCover",
+   "hodnota": "≥ 150 mm (kóta ve výkresu)",
+   "zdroj": "str. 19"
+  }
+ ],
+ "svorky": {
+  "zdroj": "str. 8 až 10",
+  "poznamka": "MC = moment do drážky, MR = moment k liště, a = upínací šířka.",
+  "SingleRail": [
+   {
+    "cislo": "2003024",
+    "nazev": "Standing Seam Clamp CF:x SingleRail",
+    "material": "hliník",
+    "drazka": "dvojitá stojatá drážka",
+    "plech": "0,4 až 1,0 mm",
+    "MC": "18 Nm; pozinkovaná ocel > 0,7 mm 18 až 20 Nm",
+    "MR": "15 Nm",
+    "a": "7,0 mm"
+   },
+   {
+    "cislo": "2003083",
+    "nazev": "Snap Seam Clamp CF:x SingleRail",
+    "material": "hliník",
+    "drazka": "úhlová a zaklapávací drážka",
+    "plech": "0,4 až 1,0 mm (ocel ≤ 0,7 mm)",
+    "MC": "18 Nm; pozinkovaná ocel > 0,7 mm 18 až 20 Nm",
+    "MR": "15 Nm",
+    "a": "14,0 mm"
+   },
+   {
+    "cislo": "2002859",
+    "nazev": "Round Seam Clamp CF:x SingleRail",
+    "material": "hliník",
+    "drazka": "oblá drážka (Bemo, Kalzip, Aluform, Rib-Roof Evolution)",
+    "plech": "0,6 až 1,2 mm",
+    "MC": "18 Nm",
+    "MR": "15 Nm",
+    "a": "25,0 mm"
+   },
+   {
+    "cislo": "2005182",
+    "nazev": "SeamClamp CF:x SingleRail",
+    "material": "hliník",
+    "drazka": "Domitec, Lysaght Klip-Lok 406, Safintra Saflok 410, Safintra Saflok 700",
+    "plech": "0,75 až 1,0 mm",
+    "MC": "20 Nm",
+    "MR": "15 Nm",
+    "a": "15,0 mm"
+   }
+  ],
+  "SolidRail": [
+   {
+    "cislo": "2001712",
+    "nazev": "Double standing seam clamp SolidRail",
+    "material": "nerez",
+    "drazka": "stojatá drážka, výška min. 25 mm",
+    "plech": "0,7 mm",
+    "upinaci_rozsah": "3,5 mm",
+    "MC": "20 Nm",
+    "MR": "32 Nm",
+    "a": "3,5 mm"
+   },
+   {
+    "cislo": "2003082",
+    "nazev": "Snap Seam Clamp CF:x SolidRail",
+    "material": "hliník",
+    "drazka": "úhlová a zaklapávací drážka",
+    "plech": "0,4 až 1,0 mm (ocel ≤ 0,7 mm)",
+    "MC": "18 Nm; pozinkovaná ocel > 0,7 mm 18 až 20 Nm",
+    "MR": "32 Nm",
+    "a": "14,0 mm"
+   },
+   {
+    "cislo": "2001853",
+    "nazev": "Round SeamClamp SolidRail",
+    "material": "nerez",
+    "drazka": "oblá drážka",
+    "plech": "≥ 0,7 mm",
+    "MC": "20 Nm",
+    "MR": "32 Nm",
+    "a": "10,5 mm, Ø 19,0 mm"
+   },
+   {
+    "cislo": "1000888",
+    "nazev": "Round Seam Clamp S-5! SolidRail",
+    "material": "hliník",
+    "drazka": "oblá drážka, Ø profilu ≤ 23 mm",
+    "plech": "0,6 až 1,2 mm",
+    "MC": "15 až 17 Nm; pozinkovaná ocel > 0,7 mm 18 až 20 Nm",
+    "MR": "32 Nm",
+    "a": "11,5 mm"
+   },
+   {
+    "cislo": "1001052",
+    "nazev": "Standing SeamClamp S-5! SolidRail",
+    "material": "hliník",
+    "drazka": "dvojitá stojatá drážka",
+    "plech": "0,4 až 1,0 mm",
+    "MC": "15 až 17 Nm; pozinkovaná ocel > 0,7 mm 18 až 20 Nm",
+    "MR": "32 Nm",
+    "a": "7,0 mm"
+   },
+   {
+    "cislo": "2002118",
+    "nazev": "Metal roof system clamp Zambelli RibRoof465",
+    "material": "hliník",
+    "drazka": "Rib-Roof 465",
+    "MC": "20 Nm",
+    "MR": "32 Nm",
+    "a": "12,0 mm",
+    "pozn": "vždy na přesahové žebro, od příponek 50 mm plus dilatace (cca 100 až 200 mm)"
+   },
+   {
+    "cislo": "2002225",
+    "nazev": "Metal roof system clamp RibRoofSpeed500",
+    "material": "hliník",
+    "drazka": "Rib-Roof Speed 500 (od roku dodání 2005, starší na dotaz)",
+    "MC": "20 Nm",
+    "MR": "32 Nm",
+    "a": "17,0 mm"
+   },
+   {
+    "cislo": "2002226",
+    "nazev": "Metal roof system clamp RibRoofEvolution",
+    "material": "hliník",
+    "drazka": "Rib-Roof Evolution",
+    "MC": "20 Nm",
+    "MR": "32 Nm",
+    "a": "Ø 23,0 mm"
+   }
+  ]
+ },
+ "kusovnik": [
+  {
+   "poz": 1,
+   "cislo": "system-specific (tabulky str. 8 až 10)",
+   "nazev": "Svorka na drážku podle typu drážky a lišty",
+   "ks": "XY",
+   "krok": "1, 3a, 3b"
+  },
+  {
+   "poz": 2,
+   "cislo": "system-specific",
+   "nazev": "Lišta SingleRail nebo SolidRail",
+   "ks": "XY",
+   "krok": "2, 3"
+  },
+  {
+   "poz": 3,
+   "cislo": "system-specific",
+   "nazev": "Připojení SolidRail: T-šroub a pojistná matice",
+   "ks": "XY",
+   "krok": "2, 3b"
+  },
+  {
+   "poz": 4,
+   "cislo": "2003605/2001976",
+   "nazev": "SingleRail 36/50 RailConnector / SingleRail 36/50 Connector Set",
+   "ks": "XY",
+   "krok": "4a"
+  },
+  {
+   "poz": 5,
+   "cislo": "system-specific",
+   "nazev": "Rail connector set SolidRail",
+   "ks": "XY",
+   "krok": "4b"
+  },
+  {
+   "poz": 6,
+   "cislo": "system-specific",
+   "nazev": "Krajní svorky modulu (K2 Clamp EC 25 až 40 nebo XS Clamp EC 30 / 33 / 35)",
+   "ks": "XY",
+   "krok": "5a, 5b, 5c, 6b"
+  },
+  {
+   "poz": 7,
+   "cislo": "system-specific",
+   "nazev": "Středové svorky modulu (K2 Clamp MC 25 až 40 nebo XS Clamp MC 30 / 33 až 35)",
+   "ks": "XY",
+   "krok": "6a, 6b, 6c"
+  },
+  {
+   "poz": 8,
+   "cislo": "2003145",
+   "nazev": "Climber 36/50 set (volitelné, křížový rošt)",
+   "ks": "XY",
+   "krok": "5b",
+   "volitelne": true
+  },
+  {
+   "poz": 9,
+   "cislo": "2002544",
+   "nazev": "Adaptérová deska SolidRail (volitelné)",
+   "ks": "XY",
+   "krok": "neuvedeno",
+   "volitelne": true
+  },
+  {
+   "poz": 10,
+   "cislo": "2001640",
+   "nazev": "Nerezová vložka pro měděné střechy (povinná u mědi s hliníkovými svorkami)",
+   "ks": "XY",
+   "krok": "1",
+   "volitelne": true
+  },
+  {
+   "poz": 11,
+   "cislo": "1004767/2004911",
+   "nazev": "EndCap SingleRail 36/50",
+   "ks": "XY",
+   "krok": "volitelné (str. 19)",
+   "volitelne": true
+  },
+  {
+   "poz": 12,
+   "cislo": "2003523/2002907",
+   "nazev": "BlackCover SingleRail 36/50",
+   "ks": "XY",
+   "krok": "volitelné (str. 19)",
+   "volitelne": true
+  }
+ ],
+ "kusovnik_poznamka": "Počty kusů a rozteč svorek jsou z K2 Base reportu. Položky „system-specific“ mají číslo podle systému.",
+ "naradi": [
+  "aku šroubovák",
+  "bity šestihran 5 a 6 mm",
+  "nástrčné hlavice 13 a 15 mm",
+  "momentový klíč 6 až 32 Nm",
+  "imbus 5 a 6 mm",
+  "svinovací metr ≥ 3,0 m",
+  "značkovací šňůra ≥ 6,0 m"
+ ],
+ "etapy": [
+  {
+   "etapa": "svorky",
+   "t": "Předsadit svorky na drážky",
+   "lead": "K2 krok 1. Zatím jen lehce dotáhnout.",
+   "items": [
+    "Svorku vybrat podle typu drážky a tloušťky plechu (tabulky str. 8 až 10)",
+    "Svorku nasadit na drážku kolmo, ne našikmo (výkres: šikmá poloha přeškrtnutá)",
+    "Stavěcí šroub jen lehce dotáhnout",
+    "Od příponek krytiny držet odstup: falcovaná drážka ≥ 50 mm, oblá drážka a plechové systémy ≥ 175 mm",
+    "Měď: hliníkovou svorku jen s nerezovou vložkou 2001640"
+   ],
+   "specs": [
+    [
+     "Odstup od příponek",
+     "≥ 50 mm / ≥ 175 mm"
+    ]
+   ],
+   "zdroj": "str. 5, 12",
+   "detail": true
+  },
+  {
+   "etapa": "listy",
+   "t": "Lišty na svorky",
+   "lead": "K2 krok 2. Lišty napříč drážkami, spoj jen rukou.",
+   "items": [
+    "První řadu lišt vést napříč drážkami, případně se ztužením",
+    "SingleRail zaháknout do svorky a připevnit šroubem, zatím jen rukou",
+    "SolidRail připevnit T-šroubem a maticí, zatím jen rukou",
+    "Polohu lišt doladit"
+   ],
+   "specs": [],
+   "zdroj": "str. 5, 12",
+   "detail": false
+  },
+  {
+   "etapa": "dotazeni",
+   "t": "Dotáhnout svorky a lišty",
+   "lead": "K2 kroky 3a a 3b. Momenty MC a MR podle typu svorky.",
+   "items": [
+    "Utáhnout MC (do drážky) a MR (k liště) podle tabulky svorky",
+    "Lišta přesahuje za svorku nejméně 30 mm"
+   ],
+   "specs": [
+    [
+     "MC",
+     "15 až 20 Nm podle svorky"
+    ],
+    [
+     "MR",
+     "SingleRail 15 Nm, SolidRail 32 Nm"
+    ],
+    [
+     "Přesah lišty",
+     "≥ 30 mm"
+    ]
+   ],
+   "zdroj": "str. 8 až 10, 13",
+   "detail": true
+  },
+  {
+   "etapa": "spoj",
+   "t": "Spoj lišt",
+   "lead": "K2 kroky 4a a 4b.",
+   "items": [
+    "SingleRail 36/50 RailConnector: nasunout do obou lišt, vždy mezi dvěma svorkami",
+    "V oblasti pružiny spojky žádná svorka modulu",
+    "SingleRail 36/50 Connector Set: utáhnout 16 Nm",
+    "SolidRail Rail Connector Set: utáhnout 35 Nm"
+   ],
+   "specs": [
+    [
+     "Connector Set SingleRail",
+     "16 Nm"
+    ],
+    [
+     "SolidRail spojka",
+     "35 Nm"
+    ]
+   ],
+   "zdroj": "str. 5, 14",
+   "detail": false
+  },
+  {
+   "etapa": "panely",
+   "t": "Moduly na výšku, 1 vrstva",
+   "lead": "K2 kroky 5a a 6a. Hlavní cesta.",
+   "items": [
+    "Krajní svorky: od konce lišty k rámu modulu nejméně 50 mm, utáhnout 16 Nm",
+    "Středové svorky utáhnout 16 Nm",
+    "Upínací rozsah svorek ověřit v datasheetu modulu"
+   ],
+   "specs": [
+    [
+     "Svorky",
+     "16 Nm"
+    ],
+    [
+     "Konec lišty k rámu",
+     "≥ 50 mm"
+    ]
+   ],
+   "zdroj": "str. 5, 15",
+   "detail": false
+  },
+  {
+   "etapa": "dilatace",
+   "t": "Tepelná dilatace",
+   "lead": "K2 krok 6 (str. 18).",
+   "items": [
+    "Lišty přerušit nejpozději po 6,6 m, u titanzinku a hliníku po 3,3 m",
+    "Mezera mezi lištami nejméně 30 mm, mezi moduly přes dilataci nejméně 130 mm"
+   ],
+   "specs": [
+    [
+     "Dilatace",
+     "6,6 m / 3,3 m"
+    ],
+    [
+     "Mezery",
+     "lišty ≥ 30 mm, moduly ≥ 130 mm"
+    ]
+   ],
+   "zdroj": "str. 5, 18",
+   "detail": false
+  },
+  {
+   "etapa": "kontrola",
+   "t": "Kontrola a předání",
+   "lead": "Projít celé pole.",
+   "items": [
+    "Všechny svorky na drážkách dotažené na MC a MR",
+    "Svorky modulů 16 Nm, odstupy ≥ 50 mm",
+    "Žádná svorka modulu v oblasti pružiny spojky",
+    "Odstupy od příponek dodržené",
+    "Vyfotit pole a detail svorky"
+   ],
+   "specs": [],
+   "zdroj": "str. 5, 8 až 18",
+   "detail": false
+  }
+ ],
+ "varianty": [
+  {
+   "nazev": "Na šířku, 2 vrstvy, upnutí na delší straně",
+   "kdy": "moduly na šířku na křížovém roštu",
+   "rozdily": [
+    "Horní vrstva lišt přes Climber, 16 Nm",
+    "Krajní svorky ≥ 50 mm od konce lišty, svorky 16 Nm"
+   ],
+   "zdroj": "str. 16, kroky 5b a 6b"
+  },
+  {
+   "nazev": "Na šířku, 1 vrstva, upnutí na kratší straně",
+   "kdy": "moduly na šířku, lišty po spádu",
+   "rozdily": [
+    "Svorky modulu 16 Nm, ≥ 50 mm od konce lišty"
+   ],
+   "zdroj": "str. 17, kroky 5c a 6c"
+  },
+  {
+   "nazev": "Přestavba Climberu u SingleRail",
+   "kdy": "svorky 2003024 a 2003083, když lišta vychází na stranu označenou ve výkresu A jako chybná",
+   "rozdily": [
+    "Vyjmout šroub, Climber přestavit na druhou stranu svorky a znovu sešroubovat (krok B)"
+   ],
+   "zdroj": "str. 11"
+  },
+  {
+   "nazev": "Měděná střecha",
+   "kdy": "krytina z mědi",
+   "rozdily": [
+    "Hliníkové svorky jen s nerezovou vložkou 2001640"
+   ],
+   "zdroj": "str. 5, 7"
+  },
+  {
+   "nazev": "Titanzinek nebo hliník",
+   "kdy": "krytina z titanzinku nebo hliníku",
+   "rozdily": [
+    "Dilatace nejpozději po 3,3 m místo 6,6 m"
+   ],
+   "zdroj": "str. 5, 18"
+  }
+ ],
+ "nejasnosti": [
+  "Patička anglického návodu uvádí „Standing Seam Clamps Assembly DE V5 | 0726“. Ověřit, že jde o aktuální anglickou verzi.",
+  "Kritérium pro přestavbu Climberu (str. 11) je jen ve výkresu (strana drážky vůči liště), textový popis chybí.",
+  "Kóta ≥ 130 mm u dilatace (str. 18) je bez textu; výklad jako vzdálenost mezi moduly přes dilataci.",
+  "Rozteč svorek na drážkách návod neuvádí, je podle K2 Base.",
+  "U 2003082 je v tabulce překlep „alvanised“, výklad jako galvanised (pozinkovaná ocel).",
+  "Kde se použije volitelná adaptérová deska SolidRail 2002544, návod nepopisuje."
+ ],
+ "pdf": "Standing-seam-clamps-assembly-en.pdf",
+ "online": "https://k2-systems.com/en/technical-information"
+}

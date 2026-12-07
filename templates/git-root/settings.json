@@ -1,0 +1,101 @@
+{
+  "hooks": {
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd \"$CLAUDE_PROJECT_DIR\" && nohup bash -c 'python3 kuba-claude/scripts/mapa.py; for d in */; do [ -d \"$d.git\" ] && (cd \"$d\" && bash \"$CLAUDE_PROJECT_DIR/kuba-claude/scripts/autosync.sh\"); done' >/dev/null 2>&1 & true",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"$CLAUDE_PROJECT_DIR/kuba-claude/scripts/check-registry.sh\"",
+            "timeout": 20
+          },
+          {
+            "type": "command",
+            "command": "bash \"$CLAUDE_PROJECT_DIR/kuba-claude/scripts/kontext-start.sh\"",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "f=\"$CLAUDE_PROJECT_DIR/kuba-claude/scripts/projekt-log.py\"; [ -f \"$f\" ] && python3 \"$f\" --hook start; true",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "f=\"$CLAUDE_PROJECT_DIR/kuba-claude/scripts/projekt-log.py\"; [ -f \"$f\" ] && python3 \"$f\" --hook start; true",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "bash \"$CLAUDE_PROJECT_DIR/kuba-claude/scripts/kontext-start.sh\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "f=\"$CLAUDE_PROJECT_DIR/kuba-claude/scripts/projekt-log.py\"; [ -f \"$f\" ] && python3 \"$f\" --hook prompt; true",
+            "timeout": 5
+          },
+          {
+            "type": "command",
+            "command": "f=\"$CLAUDE_PROJECT_DIR/kuba-claude/scripts/pripominky.py\"; [ -f \"$f\" ] && python3 \"$f\" --hook prompt; true",
+            "timeout": 5
+          },
+          {
+            "type": "command",
+            "command": "f=\"$CLAUDE_PROJECT_DIR/kuba-claude/scripts/kontext-hlidac.py\"; [ -f \"$f\" ] && python3 \"$f\" --hook prompt; true",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "f=\"$CLAUDE_PROJECT_DIR/kuba-claude/scripts/projekt-log.py\"; [ -f \"$f\" ] && python3 \"$f\" --hook stop; true",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  },
+  "permissions": {
+    "deny": [
+      "Read(**/.env)",
+      "Read(**/.env.*)",
+      "Read(**/*credentials*.json)",
+      "Read(**/id_rsa*)",
+      "Read(**/.netrc)",
+      "Read(**/.npmrc)",
+      "Edit(**/.env)",
+      "Edit(**/.env.*)",
+      "Bash(git push --force *)",
+      "Bash(git push -f *)",
+      "Bash(git push --force-with-lease *)",
+      "Bash(git reset --hard *)",
+      "Bash(git clean -fdx *)",
+      "Bash(git clean -fd *)"
+    ]
+  }
+}

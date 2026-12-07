@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<title>Axonometrie s okolím</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 1200px; height: 760px; box-sizing: border-box; padding: 48px; background: #F6F3EC; color: #253A6E; font-family: Lato, 'Helvetica Neue', Arial, sans-serif; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 3px; color: #5B6788">RODINNÉ DOMY · {{MISTO_KAPITALKY}}</div>
+<h1 style="margin: 0; font-size: 36px; line-height: 42px; font-weight: 700">Vaše střecha s panely</h1>
+</div>
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 15px; line-height: 22px; text-align: right; color: #253A6E">{{N}} panelů na výšku<br>{{KWP}} kWp při {{WP}} Wp</div>
+</div>
+<img src="{{IMG_IZOMETRIE_PROSTREDI}}" alt="Axonometrie domu s panely, přístavkem s terasou, komíny, dveřmi a okny na štítu, ulicí s auty a lampami, stromy a sousední polovinou dvojdomu" style="width: 1104px; height: 532px; object-fit: contain; display: block">
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; line-height: 18px; color: #5B6788">Orientační pohled. Dům z náčrtu zákazníka, okolí podle satelitu (2023) a fotky z ulice, sklon odhadem.</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1200,"height":760}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
