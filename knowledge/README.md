@@ -9,6 +9,7 @@
 | `claude-workflow/` | report /insights 29. 11. 2026 a co z něj plyne, výpisky z Anthropicu 11/2026 (`Claude Code dokumentace, výpisky`, `Anthropic blog a engineering, výpisky`, `claude.ai nápověda a novinky, výpisky`), cíl systému a mezery (`Cíl systému.md`), popis celého nastavení ke sdílení (`Jak funguje naše nastavení.md`), git, designové studio konvence, prostředí, Claude setup, modely, lekce power userů (studie Anthropic), paměť agentů, skilly (přehled, poučení), doména, pošta a hosting webů (`domeny-a-hosting.md`) | git + vault 40 Nástroje/Claude |
 | `remeslo/` | knihovna řemesla: best practices po médiích (motion, 3D, malba a tradiční média) a kurátorované art directions v `smery/` | git (28. 11. 2026) |
 | `vypisky/` | výpisky z rešerší, profilů a záložek (knihovna příkladů a návodů, ne Vault inbox); každou neděli se ověřené třídí do stálých složek; rejstřík `vypisky/README.md` (řádek na soubor a kdy se hodí) | vault 00 Inbox, rešerše 11/2026 |
+| `reference/` | knihovna referencí z Kubových záložek a lajků: portfolia a profily, AI design nástroje a postupy, inspirace a zajímavosti, obecné poznatky; krabice s nářadím, ne default, plní ji Strýček | X, IG, Threads, YouTube (7. 12. 2026) |
 | `z-praxe-apple-notes/` | výběr nejlepšího know-how z Kubových Apple Notes 2015 až 2026 (vedení týmu, brief, nabídky, strategie, produkce, gastro); zatím neschválené návrhy, ne standardy | Apple Notes (4. 12. 2026) |
 | `pasti.md`, `napady.md` | pasti, nevyzkoušené nápady | git |
 

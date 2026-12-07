@@ -4,6 +4,11 @@ Každý pátek nový export z originálu. Nejnovější nahoře.
 
 ## 2026-12-07
 
+- **upravené (11):** `.claude/skills/writing-copy/references/anti-slop.md`, `knowledge/README.md`, `knowledge/branding/ai-v-brandingu.md`, `knowledge/branding/brand-soubory-pro-ai.md`, `knowledge/pasti/system-a-nastroje.md`, `knowledge/remeslo/README.md`, `knowledge/remeslo/motion.md`, `knowledge/remeslo/svycarsky-grid-fotokniha.md`, `knowledge/vypisky/README.md`, `routines/strycek-zalozky.md`, `templates/denni-session.md`
+- **nové (7):** `knowledge/reference/README.md`, `knowledge/reference/ai-design-nastroje-a-postupy.md`, `knowledge/reference/claude-design-videa.md`, `knowledge/reference/inspirace-a-zajimavosti.md`, `knowledge/reference/portfolia-a-profily.md`, `knowledge/reference/poznatky.md`, `knowledge/remeslo/ai-znaky-v-prispevcich.md`
+
+## 2026-12-07
+
 - **upravené (2):** `CLAUDE.md`, `scripts/start-ctenare.py`
 
 ## 2026-12-07

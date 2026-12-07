@@ -2,7 +2,7 @@
 tema: Motion ve značce (motion identita, animace loga, kinetická typografie, web, sociální sítě, AI video)
 zdroj: viz Zdroje na konci
 jistota: "tokeny a čísla ze systémů vysoká (čteno ze zdrojových balíčků); spring modely (Apple, Motion, React Spring, Material) vysoká; výpočty BPM a snímků vysoká; přístupnost vysoká; rytmus, stagger a mapování osobnost → pohyb a křivky střední až nízká (praxe a hypotéza); sociální sítě a AI video střední až nízká (sekundární a dodavatelské zdroje)"
-aktualizovano: 2026-11-30
+aktualizovano: 2026-12-07
 ---
 
 # Motion ve značce
@@ -412,3 +412,5 @@ Pravidla jsou v `designing-visuals` (sekce Motion): jeden podpisový moment, cho
 - Adobe help, Speed a Keyframe Velocity v After Effects; School of Motion, graph editor: https://www.schoolofmotion.com/tutorials/graph-editor-after-effects (přes vyhledávání)
 - Josh Comeau, A friendly introduction to spring physics: https://joshwcomeau.com/animation/a-friendly-introduction-to-spring-physics/ (nečteno, jen odkaz)
 - Kubova praxe: knowledge/branding/motion-explainer.md, designing-visuals SKILL.md
+
+- Reference z Kubových záložek (12/2026): Stageshow, skill na UI animace, který výsledek natočí a opraví (`../reference/ai-design-nastroje-a-postupy.md`); Simon Vergely, absurdní fyzika ve 2D (`../reference/inspirace-a-zajimavosti.md`); Scenario Kinetic Film, beat sheet před animací.

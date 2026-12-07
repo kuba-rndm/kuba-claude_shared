@@ -2,7 +2,7 @@
 tema: Jak předat značku AI (machine-readable brand guidelines) a struktura klientského repa
 zdroj: předávka manuálu food klienta z Figmy do repa (25. 11. 2026); Frontify (brand guidelines for AI), brand.md (thebrand.md, MIT), VOICE.md (efeoncepro), DESIGN.md (Google Labs), MindStudio (brand context folder), Claude Code docs (memory, skills), UX Planet (design project structure)
 jistota: střední (formáty jsou mladé, malé komunity, standard zatím nevyhrál)
-aktualizovano: 2026-11-26
+aktualizovano: 2026-12-07
 ---
 
 # Brand soubory pro AI
@@ -49,3 +49,6 @@ Když hotový manuál žije ve Figmě a AI s ním má dál pracovat:
 - Věty z manuálu nechat v původním jazyce, shrnutí česky. Lidi jen rolí. Interní čísla, plány a nepublikovaný výzkum nepřevádět, zůstávají v soukromých artefaktech.
 - Rozpory nalezené při čtení (verze na coveru, poznámky, které už neplatí, AI obrázek proti pravidlu) nepřepisovat potichu: do `open-questions.md` s vlastníkem.
 - Rozhodnutí z historie stavby zapsat do `docs/decisions/` i s tím, co čím bylo nahrazeno („osm bloků, nahrazeno čtyřmi kódy“).
+
+## V praxi jiných studií (reference, 12/2026)
+- Baked dává ke každé značce `DESIGN.md`, `BRAND.md` a jeden Claude skill vedle log a fontů („píšu guidelines dvakrát: pro lidi a pro AI“); AmirMušić staví z brandbooku paměť agenta a plánované rešerše obsahu. Položky a co z nich brát: `../reference/ai-design-nastroje-a-postupy.md`, vzorec 3 v `../reference/poznatky.md`.

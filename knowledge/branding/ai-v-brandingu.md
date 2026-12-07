@@ -2,7 +2,7 @@
 tema: Kde AI v brandingu pomáhá a kde škodí, právo
 zdroj: Dell'Acqua a kol. (BCG), Noy a Zhang (Science), Doshi a Hauser, De Rooij a Biskjaer 2026 (metaanalýza), Meincke, Mollick a Terwiesch, NIM 2026, Verasight, MS Praha 10 C 13/2023, AI Act čl. 50, Thaler v. Perlmutter (cert. denied 3/2026), US Copyright Office AI report část 2; rešerše claude/06
 jistota: vysoká až střední
-aktualizovano: 2026-12-04
+aktualizovano: 2026-12-07
 ---
 
 # AI v brandingu
@@ -33,3 +33,6 @@ Diagnóza, výběr, art direction, odpovědnost a poctivé měření. Rychlost v
 
 ## Co chybí
 Recenzovaná studie o AI v logo designu a identitě. Česká data o distinktivních aktivech.
+
+## Reference
+AI znaky v příspěvcích (Blažek, 12 znaků) a jejich test na Kubových textech: `../remeslo/ai-znaky-v-prispevcich.md`. Jak se o AI v designu mluví mezi praktiky (Gestalt, Hewar, Ridd a Geoco o portfoliích): `../reference/`.

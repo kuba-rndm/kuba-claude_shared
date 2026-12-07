@@ -37,6 +37,8 @@ aktualizovano: 2026-11-30
 
 Související jinde: `../branding/Ilustrace a motion, poučení z praxe.md`, `../branding/motion-explainer.md`, `../branding/naive-design.md`, `../nastroje/Motion/Remotion skills.md`, skilly `designing-visuals`, `nano-banana-prompting`, `ai-video-prompting`.
 
+- `ai-znaky-v-prispevcich.md`: 12 znaků AI vzhledu v postech a slidech (Blažek) mapovaných na naše pravidla, test na Kubových textech; rychlý screen před odesláním.
+
 ## Další média (doplnit, až budou potřeba nebo při volné kapacitě)
 piktogramy a ikonografie, data vizualizace pro web a dashboardy (tisková infografika už je), prostor a signage.
 

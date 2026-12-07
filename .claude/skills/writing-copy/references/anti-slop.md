@@ -93,6 +93,16 @@ Deleting tells leaves thin, polite text. Each removal needs a replacement that c
 
 A person can use any of these on purpose. Leave them inside quotes, titles, names, and text that discusses the phrase. Text from before late 2022 is not AI. Judging by feel is close to chance, so act on weak tells only in clusters. A deliberate rhetorical device in a campaign line (a real contrast, a planned triad, a personified product) is a craft call: keep it and say why in one line.
 
+## Page-level scan (Blažek checklist, tested on Kuba's texts 7. 12. 2026)
+
+
+- Run it on approach, values and vision passages and on column headings first, not evenly over the whole text.
+- **"Not X but Y" at most once per page.** Rewrite the rest as a positive claim with an example.
+- **A section or column heading says what is under it, not a slogan.** Three slogans side by side, or caps in the middle of a word ("SPOLUpráce"), read as AI.
+- **The same footer line or quote on every page is filler** (sign 5 at page scale).
+- **After every round with a second model or a critic,** re-check signs 8 and 12 in the sentences that model contributed.
+- Do not count quotes, the genre (a refrain in a children's story), Kuba's deadpan fragment that carries a fact, or functional labels.
+
 ## Final check (run before delivering)
 
 1. Any first sentence about "dnešní doba", "svět" or a run-up ("pojďme")? Start with the point.
@@ -102,7 +112,8 @@ A person can use any of these on purpose. Leave them inside quotes, titles, name
 5. Stock words: "klíčový", "zásadní", "jedinečný", "posunout na další úroveň", "nedílná součást"? Replace with the fact.
 6. Nominal chains ("v rámci", "za účelem", "dochází k")? Turn into verbs.
 7. Three sentences of one length or one opening in a row? Break one.
-8. Bold labels, emoji, arrows, English quotes, one-letter prepositions at line ends, leftover markdown or placeholders?
-9. Could a competitor sign each line? Is there at least one detail only this brand has?
-10. Facts, numbers and names unchanged against the source? Every number sourced or [verify]?
-11. Score 1 to 10: directness (statements, not announcements), rhythm (varied, not metronomic), trust (respects the reader), authenticity (sounds like a person), density (nothing cuttable). Under 35 of 50: revise before showing.
+8. Page level: more than one "not X but Y" on a page, slogan headings, the same footer on every page?
+9. Bold labels, emoji, arrows, English quotes, one-letter prepositions at line ends, leftover markdown or placeholders?
+10. Could a competitor sign each line? Is there at least one detail only this brand has?
+11. Facts, numbers and names unchanged against the source? Every number sourced or [verify]?
+12. Score 1 to 10: directness (statements, not announcements), rhythm (varied, not metronomic), trust (respects the reader), authenticity (sounds like a person), density (nothing cuttable). Under 35 of 50: revise before showing.

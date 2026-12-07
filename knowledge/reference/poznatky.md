@@ -1,0 +1,24 @@
+---
+tema: Obecné poznatky z knihovny referencí, vzorce, které se opakují napříč záložkami
+zdroj: "položky v této složce (X, IG, Threads, YouTube, 23. 10. až 7. 12. 2026) a starší výpisky v ../vypisky/"
+jistota: střední u vzorců s 3 a více nezávislými zdroji, jinak nízká (označeno)
+aktualizovano: 2026-12-07
+---
+
+# Poznatky z referencí
+
+Vzorec se sem dostane, až ho potvrdí víc nezávislých položek. U každého: co platí, odkud, kde už to u nás je, co z toho plyne. Když vzorec dozraje do pravidla, přesune se do skillu nebo standardu a tady zůstane odkaz.
+
+
+2. **Hodnota za komentářem je marketingový trychtýř, ne zdroj.** „Napiš SKILL / INSPO / HOME a pošlu ti to“: Blažek, design4me (2×), Cooper Simson, Kotryna Bass, Hairline, storytelling playlist, Kitchen Hacks, AI product photography guide; Emm (Scenario) dokonce popisuje, že po komentářích dostal jen landing page. Čísla: Blažek 523 lajků a 1 148 komentářů, design4me 12,7 tis. lajků a 1 877 komentářů. **Jistota: střední** (vzorec jasný, dosah neměřený). **Plyne:** (a) Strýček za Kubu nekomentuje, obsah hledá jinde nebo píše „za bránou“; (b) pro Kubův vlastní obsah je to doložený mechanismus dosahu, ale stojí důvěru; rozhodnutí je jeho (návrh, ne pravidlo).
+
+3. **Značka se předává dvakrát: pro lidi a pro AI.** Baked („DESIGN.md, BRAND.md a Claude skill, no more figma deliverables“), AmirMušić (brandbook jako paměť agenta a plánované rešerše obsahu), Riyvir (předávka jako živý systém), Elaya (vkus v jedné sekci skillu). **Jistota: střední.** U nás: `../branding/brand-soubory-pro-ai.md`, `../branding/design-md-principy.md`. **Plyne:** do nabídky jako standardní výstup identity, ne příplatek; věta „píšu manuál dvakrát“ je srozumitelná klientovi.
+
+4. **Agent má svůj výstup vidět, ne jen napsat.** Stageshow (agent natočí animaci a opraví, co najde), Scenario Kinetic Film (kontrola každého snímku), Lydia Hallie („definuj hotovo, ověřuj“). **Jistota: střední.** U nás: `standards/kvalita-prace.md` bod 3 (otevři render). **Plyne:** u motion a webu screenshot nebo záznam jako povinný krok smyčky, ne volitelný.
+
+5. **Mikronástroj na jednu zakázku je normální krok explorace.** Hewar (vlastní „engine“: posuvníky na typo, texturu, motion), Julián Leiss (stopa iterací), Kush Bothra (Experiments: loader, komponenta). **Jistota: nízká až střední.** **Plyne:** když Kuba chce vidět hodně variant jedné věci, postavit ovládací panel místo 20 statických verzí; nástroj nedokonalovat, většina se použije jednou.
+
+
+7. **AI účty jsou z velké části šum; designéři jsou signál.** Threads: asi 1 ze 6 uložených má obsah; IG AI účty převážně „comment X“; nejvíc přinesly posty konkrétních praktiků (Baked, Stageshow, Hewar, Kelman, Riyvir). **Jistota: střední.** **Plyne:** Strýček jde do hloubky u praktiků a jejich profilů, AI zpravodajské účty jen počítá.
+
+8. **Kontrast „X, ne Y“ roste s počtem kol přes modely.** Test Blažkova listu na Kubových textech: maily čisté, nejvíc znaků na straně, kterou přepisovaly dva modely. **Jistota: nízká** (jeden test). U nás: `../remeslo/ai-znaky-v-prispevcich.md`. **Plyne:** po každém kole s Gemini nebo kritikem projet znaky 8 a 12 zvlášť.

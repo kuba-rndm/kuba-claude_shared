@@ -9,6 +9,8 @@ aktualizovano: 2026-12-03
 
 Výpisky z rešerší, profilů a záložek. Celé se nečtou: tady je jeden řádek na soubor a **kdy se hodí**. Večerní správce a začátek projektu hledají tady a v `../napady.md`, celý soubor se otevře, až když spouštěč sedí. Co se osvědčí, přesune se do správné složky `knowledge/` a tady se smaže řádek. Třídí se každou neděli (večerní správce, krok 5d). Pozor: „inbox“ je jiná věc, sdílený dokument Vault inbox pro sběr z claude.ai projektů.
 
+Od 7. 12. 2026 jdou jednotlivé reference (portfolia, nástroje, inspirace) rovnou do knihovny `../reference/`; sem dál týdenní souhrny běhů a autoři do hloubky.
+
 | Soubor | Co v něm je | Kdy se hodí |
 |---|---|---|
 | `Cloudflare DMARC Management (2026-12-06).md` | zdarma DMARC záznam a reporty v Cloudflare, jen hlavní doména, nejspíš potřebuje DNS na Cloudflare | úkol doména a pošta (SPF, DKIM, DMARC) |

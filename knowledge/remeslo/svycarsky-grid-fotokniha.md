@@ -2,7 +2,7 @@
 tema: Švýcarský (mezinárodní) styl a modulární mřížka u fotoknihy
 zdroj: rešerše 4. 12. 2026 (Müller-Brockmann, Tschichold, Vignelli, Gerstner, Colberg a praktické zdroje; odkazy níže)
 jistota: střední (pravidla mřížky z knih autorů, párování fotek je praxe; empirické studie o účinku layoutu jsme nenašli)
-aktualizovano: 2026-12-04
+aktualizovano: 2026-12-07
 ---
 
 # Švýcarský grid u fotoknihy
@@ -43,3 +43,5 @@ Stejné okraje; stejná velikost a pozice na každé straně; plachá malá fotk
 Neověřeno: Ruder (Typographie) a Hofmann (Graphic Design Manual) bez použitelného primárního textu; čísla stran u Müller-Brockmanna před citací zkontrolovat.
 
 Související: [[kompozice-a-layout]], [[typografie]].
+
+Reference: Stephen Kelman, čtyři barevné layouty na jedné mřížce s mřížkou vidět pod nimi (X, 11/2026), v `../reference/portfolia-a-profily.md`; hodí se, když se klientovi vysvětluje systém.
