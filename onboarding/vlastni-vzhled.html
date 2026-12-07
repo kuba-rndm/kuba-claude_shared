@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tvůj vlastní vzhled</title>
+<link rel="stylesheet" href="dotaznik.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600&family=Space+Grotesk:wght@500;700&family=DM+Serif+Display&family=DM+Sans:wght@400;700&family=Instrument+Serif&family=Instrument+Sans:wght@400;600&family=Inter:wght@400;700;800&display=swap">
+<style>
+  .mk { display: flex; gap: 10px; flex-wrap: wrap; font-size: 14px; align-items: flex-start; }
+  .t { width: 104px; height: 64px; background: #fff; box-shadow: 0 0 0 1.5px #222; display: flex; flex-direction: column; justify-content: flex-end; padding: 8px; }
+  .t b { font-size: 20px; line-height: 1; }
+  .t small { font-size: 11px; color: #555; }
+  .rows { width: 100%; max-width: 420px; background: #fff; box-shadow: 0 0 0 1px #ddd; border-radius: 6px; }
+  .rows div { display: flex; justify-content: space-between; border-bottom: 1px solid #eee; }
+  .rows div:last-child { border-bottom: 0; }
+</style>
+</head>
+<body>
+<div class="app wide" id="app"></div>
+<script type="application/json" id="odpovedi"></script>
+<script>
+{
+  const nums = [["80 %", "hotovo"], ["12", "stránek"], ["5", "dní do spuštění"]];
+  // One sample page, the same content in every look. c = look, big = lightbox size.
+  const S = (c, big) => { const k = big ? 1 : .42, px = n => (n * k).toFixed(1) + "px";
+    return `<div style="${big ? "min-height:100%" : "position:absolute;inset:0;overflow:hidden"};background:${c.bg};color:${c.ink}">
+    <div style="${big ? "max-width:1000px" : ""};padding:${big ? "clamp(24px,5vw,60px)" : "14px 16px"};font-family:${c.body}">
+      <div style="font:${c.tw || 700} ${px(c.ts || 54)}/1 ${c.title};letter-spacing:${c.ls || "-.03em"}">Web spustíme v pátek${c.dot || ""}</div>
+      <p style="font-size:${px(19)};line-height:1.45;margin:${px(16)} 0 ${px(24)};opacity:.8;max-width:34em">Chybí ještě ${c.hl ? c.hl("3 texty") : "3 texty"}. Největší riziko je schválení na poslední chvíli.</p>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:${c.gap ?? 16}px;zoom:${k}">${nums.map((n, i) =>
+        `<div style="${c.tile(i)}"><div style="font:${c.nw || 700} 46px/1 ${c.num || c.title};letter-spacing:-.03em">${n[0]}</div><div style="font-size:13px;margin-top:8px;opacity:.75">${n[1]}</div></div>`).join("")}</div>
+      ${big ? `<p style="font-size:16px;line-height:1.6;max-width:36em;margin-top:28px;opacity:.85">Poslat texty ke schválení dnes; pak zbývají jen 2 dny práce. Fotky dorazí ve středu, testy na mobilu stihneme ve čtvrtek.</p>` : ""}
+    </div></div>`; };
+  const v = (label, popis, c) => ({ label, popis, ukazka: S(c, false), velka: S(c, true) });
+
+  const nalady = [
+    v("Redakční", "Klidný serif, papír, vlasové linky; jako dobré noviny.", { bg: "#fbfaf7", ink: "#141414", title: "Fraunces, serif", tw: 600, body: "Inter, sans-serif", num: "Fraunces, serif", nw: 600, dot: `<span style="color:#b3261e">.</span>`, tile: () => "border-top:1px solid #141414;padding-top:10px" }),
+    v("Technická", "Mono písmo, rámečky, mřížka; jako přístroj.", { bg: "#f2f3f5", ink: "#1b1f24", title: "'IBM Plex Mono', monospace", tw: 600, ls: "-.02em", body: "'IBM Plex Sans', sans-serif", gap: 0, hl: t => `<span style="border-bottom:2px solid #0f62fe">${t}</span>`, tile: i => `border:1px solid #1b1f24;${i ? "border-left:0;" : ""}padding:12px;background:#fff` }),
+    v("Hravá", "Barevné dlaždice, kulaté rohy, sebevědomé písmo.", { bg: "#fff4d6", ink: "#1d1d1d", title: "'Space Grotesk', sans-serif", body: "'Space Grotesk', sans-serif", tile: i => `background:${["#ff8fb1", "#8fd3ff", "#ffffff"][i]};border-radius:16px;padding:16px` }),
+    v("Noční", "Tmavý podklad, světlé písmo, jedna jemná barva.", { bg: "#15171c", ink: "#ecebe6", title: "Inter, sans-serif", body: "Inter, sans-serif", hl: t => `<span style="color:#9fe2bf">${t}</span>`, tile: i => `background:#1f2229;border-radius:8px;padding:16px;${i ? "" : "box-shadow:inset 0 0 0 1px #9fe2bf"}` }),
+    v("Plakátová", "Obří tučné písmo, silné čáry, jedna křiklavá plocha.", { bg: "#ffffff", ink: "#000", title: "Inter, sans-serif", tw: 800, ls: "-.05em", ts: 64, body: "Inter, sans-serif", nw: 800, gap: 0, tile: i => `border:3px solid #000;${i ? "border-left:0;" : "background:#ff3b1f;"}padding:14px` }),
+    v("Měkká", "Pastely, velké zaoblení, vzduch; přátelská.", { bg: "#f3eefb", ink: "#2b2540", title: "'DM Sans', sans-serif", body: "'DM Sans', sans-serif", tile: i => `background:${["#ffd6c2", "#ffffff", "#d9f2e6"][i]};border-radius:22px;padding:18px` })
+  ];
+  const pisma = [
+    ["Inter", "Neutrální a moderní, jedno písmo na všechno.", "Inter, sans-serif", "Inter, sans-serif", 700],
+    ["Fraunces + Inter", "Teplý redakční serif na titulky, čisté písmo na text.", "Fraunces, serif", "Inter, sans-serif", 600],
+    ["Space Grotesk + Inter", "Technicky hravé titulky s charakterem.", "'Space Grotesk', sans-serif", "Inter, sans-serif", 700],
+    ["DM Serif Display + DM Sans", "Elegantní kontrast tenké a silné čáry.", "'DM Serif Display', serif", "'DM Sans', sans-serif", 400],
+    ["IBM Plex Mono + Plex Sans", "Technické, jako dokumentace nebo terminál.", "'IBM Plex Mono', monospace", "'IBM Plex Sans', sans-serif", 600],
+    ["Instrument Serif + Sans", "Jemné, módní, hodně vzduchu.", "'Instrument Serif', serif", "'Instrument Sans', sans-serif", 400]
+  ].map(([l, p, t, b, w]) => v(l, p, { bg: "#fff", ink: "#111", title: t, tw: w, body: b, num: t, nw: w, tile: () => "border-top:1px solid #ddd;padding-top:10px" }));
+  const palety = [
+    ["Inkoust a žlutá", ["#ffffff", "#111111", "#f6c431", "#2753d8", "#e5402f"]],
+    ["Les", ["#f5f3ec", "#1f2a24", "#2f6b4f", "#c9a227", "#9fb8a3"]],
+    ["Moře", ["#f4f8fb", "#0f2233", "#1769aa", "#5ec2c6", "#ff7a59"]],
+    ["Terakota", ["#faf4ee", "#2a1e17", "#c4552d", "#e9b872", "#7a8b6f"]],
+    ["Noc", ["#121418", "#eceae4", "#8bd3c7", "#f2a65a", "#7f7cff"]],
+    ["Pastel", ["#fbf7ff", "#2b2540", "#c8b6ff", "#ffc9b5", "#b8e6d3"]]
+  ].map(([l, c]) => v(l, c.slice(2).join(" · "), { bg: c[0], ink: c[1], title: "Inter, sans-serif", body: "Inter, sans-serif",
+    hl: t => `<span style="background:${c[2]};color:${c[0] === "#121418" ? "#121418" : "inherit"};padding:0 .15em">${t}</span>`,
+    tile: i => `background:${c[2 + i]};color:${c[0] === "#121418" ? "#121418" : c[1]};border-radius:6px;padding:16px` }));
+
+  const tiles = (r, extra = "") => `<div class="mk">${nums.map(n => `<div class="t" style="border-radius:${r}px;${extra}"><b>${n[0]}</b><small>${n[1]}</small></div>`).join("")}</div>`;
+  const rows = pad => `<div class="rows">${["Texty 3", "Fotky 2", "Testy 2", "Opravy 1"].map(t => `<div style="padding:${pad}px 12px"><span>${t.split(" ")[0]}</span><b>${t.split(" ")[1]}</b></div>`).join("")}</div>`;
+  const hl = st => `<div class="mk" style="font-size:16px">Chybí ještě <span style="${st}">3 texty</span>.</div>`;
+
+  window.DOTAZNIK = {
+    id: "vlastni-vzhled", nazev: "Tvůj vlastní vzhled", uvod: "asi 10 minut, z odpovědí složí Claude 2 až 3 kity",
+    konec: "Tvoje odpovědi",
+    karty: [
+      { id: "nalada", kind: "Nálada", kratce: "Nálada", nadpis: "Která nálada ti sedí?", typ: "hodnoceni",
+        co: "Stejný obsah v šesti náladách.", moznosti: nalady },
+      { id: "pismo", kind: "Písmo", kratce: "Písmo", nadpis: "Které písmo by sis vybral?", typ: "hodnoceni",
+        co: "Titulek, text a čísla ve stejném rozložení.", moznosti: pisma },
+      { id: "barva", kind: "Barva", kratce: "Barva", nadpis: "Která paleta?", typ: "hodnoceni",
+        co: "Podklad, písmo a tři barvy na dlaždicích.", moznosti: palety },
+      { id: "rohy", kind: "Detaily", kratce: "Rohy", nadpis: "Jaké rohy?", typ: "volba", tip: 1,
+        moznosti: [
+          { label: "Ostré", popis: "Přesné, technické, redakční.", ukazka: tiles(0) },
+          { label: "Jemně zaoblené", popis: "Neutrální, nepřitahují pozornost.", ukazka: tiles(6) },
+          { label: "Kulaté", popis: "Měkké a přátelské, jako appka v telefonu.", ukazka: tiles(18) } ] },
+      { id: "struktura", kind: "Detaily", kratce: "Struktura", nadpis: "Čím oddělovat obsah?", typ: "volba", tip: 0,
+        moznosti: [
+          { label: "Linky", popis: "Jen tenká čára nad blokem, hodně vzduchu.", ukazka: tiles(0, "box-shadow:none;border-top:1.5px solid #222;background:transparent") },
+          { label: "Karty s rámečkem", popis: "Každý blok v rámečku.", ukazka: tiles(6) },
+          { label: "Barevné plochy", popis: "Bloky bez čar, oddělené barvou podkladu.", ukazka: tiles(6, "box-shadow:none;background:#f1ede4") } ] },
+      { id: "zvyrazneni", kind: "Detaily", kratce: "Zvýraznění", nadpis: "Jak zvýraznit to hlavní ve větě?", typ: "volba", tip: 0,
+        moznosti: [
+          { label: "Zvýrazňovač", popis: "Barevný pruh přes spodek slova.", ukazka: hl("font-weight:700;background:linear-gradient(transparent 55%,#f6c431 55%,#f6c431 92%,transparent 92%)") },
+          { label: "Šedý blok", popis: "Jako označený text.", ukazka: hl("font-weight:700;background:#ddd;padding:0 .12em") },
+          { label: "Podtržení", popis: "Silná linka pod slovem.", ukazka: hl("font-weight:600;border-bottom:3px solid #e5402f") },
+          { label: "Rámeček", popis: "Tenký rámeček kolem.", ukazka: hl("font-weight:600;box-shadow:0 0 0 1.5px #2753d8;padding:0 4px") },
+          { label: "Jen tučně", popis: "Bez barvy.", ukazka: hl("font-weight:800") } ] },
+      { id: "hustota", kind: "Detaily", kratce: "Hustota", nadpis: "Jak hustě?", typ: "volba", tip: 1,
+        moznosti: [
+          { label: "Vzdušně", popis: "Málo věcí na obrazovku, velké písmo.", ukazka: rows(16) },
+          { label: "Středně", popis: "Pohodlné čtení i přehled.", ukazka: rows(9) },
+          { label: "Hustě", popis: "Hodně informací naráz, jako tabulka.", ukazka: rows(3) } ] },
+      { id: "reference", kind: "Reference", kratce: "Reference", nadpis: "Máš web, značku nebo appku, která se ti líbí?", typ: "text",
+        co: "Odkaz nebo název a co z ní brát (barvu, písmo, rytmus, náladu) a co ne.",
+        placeholder: "Třeba: web X, líbí se mi velké písmo a hodně bílé, barvy ne." }
+    ]
+  };
+}
+</script>
+<script src="dotaznik.js"></script>
+</body>
+</html>

@@ -12,17 +12,10 @@
 ## Pro Clauda: jak kit použít
 - Volba je v `memory/ja.md` (řádek „Vzhled“). Každá stránka pro uživatele: vlož obsah kitu do `<style>` (nebo přilož soubor), na `<body>` dej `data-kit="<id>"` a stav ze tříd `k-title`, `k-mark` (zvýrazněné slovo titulku), `k-dot`, `k-lead`, `k-section`, `k-tiles`, `k-tile` (`main` pro hlavní číslo), `k-num`, `k-label`, `k-hl`, `k-card`. Barvy grafů z `--c2` až `--c5` a `--accent`.
 - Pravidla každého kitu jsou v komentáři na začátku souboru; drž je (jedno natočení, jeden stín, max tři zvýraznění na stránku, jen pod faktem).
-- Stránka začíná větou, která říká, co z obsahu plyne („Rezerva vydrží 4,2 měsíce“), ne nadpisem typu „Přehled financí“.
+- Stránka začíná větou, která říká, co z obsahu plyne („Web spustíme v pátek“), ne nadpisem typu „Stav projektu“.
 - Stránky pro klienty jsou v brandu klienta, ne v kitu.
 
 ## Vlastní vzhled
 **Teď v chatu (asi 3 minuty):** zeptej se klikacími otázkami na náladu (klidná, hravá, technická, redakční), písmo (ukaž 3 dvojice jako ukázku textu), barvu (3 palety jako proužky) a jednu referenci (web nebo značku, která se mu líbí: napiš, co z ní brát a co ne). Pak napiš `vzhled/vlastni.css` ve stejné struktuře jako ostatní kity a ukaž ukázkovou stránku ve všech čtyřech blocích (titulek, dlaždice, graf, karta).
 
-**10minutový dotazník:** postav stránku na jednu obrazovku ve stejné mechanice jako `dotaznik.html` (každá volba ukazuje, jak vypadá; velký náhled; vše jde změnit):
-1. Nálada: 6 hotových ukázkových stránek v různém duchu, hodnocení × ♥ 🤷 přímo pod každou.
-2. Písmo: 6 dvojic titulek + text na stejném obsahu.
-3. Barva: 6 palet jako proužky a jako dlaždice s číslem.
-4. Detaily: rohy (ostré, jemné, kulaté), linky vs karty, zvýraznění (podtržení, zvýrazňovač, rámeček, barva textu).
-5. Hustota: vzdušné, střední, husté na stejném dashboardu.
-6. Reference: pole na odkaz nebo screenshot a co se mu na něm líbí.
-Z odpovědí slož 2 až 3 kandidáty na kit, ukaž je vedle sebe na stejném obsahu a vítěze ulož jako `vzhled/vlastni.css`. Vybrané je jen výchozí bod: uživatel může cokoli komentovat normálně v chatu.
+**10minutový dotazník:** `onboarding/vlastni-vzhled.html`, stejná mechanika jako `dotaznik.html` (karta po kartě, každá volba ukazuje, jak vypadá, velký náhled). Hodnotí se × ♥ 🤷 šest nálad, šest dvojic písma a šest palet na stejném obsahu, pak rohy, oddělování obsahu, zvýraznění, hustota a jedna reference. Odpovědi přijdou Claudovi stejně jako u prvního dotazníku (`onboarding-vlastni-vzhled`). Z ♥ slož 2 až 3 kandidáty na kit (kombinace nálady, písma a palety, detaily podle voleb), ukaž je vedle sebe na stejném obsahu jako náhledy v dotazníku a vítěze ulož jako `vzhled/vlastni.css` ve struktuře ostatních kitů. Vybrané je jen výchozí bod: uživatel může cokoli komentovat normálně v chatu.

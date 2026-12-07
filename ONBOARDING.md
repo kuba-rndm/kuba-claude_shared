@@ -32,15 +32,17 @@ Fallback set (someone who just signed up and wrote nothing yet):
 7. **How often to check for updates of the shared system:** weekly (Monday, after the Friday export) / monthly / never
 
 ### Step 3: how you will work together (questionnaire, 3 minutes)
-Say in one line that questions can also look like this: a short questionnaire where every option shows what it looks like. Then open `onboarding/dotaznik.html` for them:
-- Claude Code with a browser pane: open it there (`file://` path). Otherwise publish it as an artifact if you can (with the `onboarding/vzhled/*.css` files), or tell them the one command: `open onboarding/dotaznik.html` (macOS), `start` (Windows), `xdg-open` (Linux).
+Say in one line that questions can also look like this: a short questionnaire, one card at a time, where every option shows what it looks like. Then give them `onboarding/dotaznik.html`; the answers come back to you, the user copies nothing:
+- **Artifact (best):** if you can publish artifacts, publish the whole `onboarding/` folder (`dotaznik.html` as `index.html`, plus `vlastni-vzhled.html`, `dotaznik.css`, `dotaznik.js`, `vzhled/*.css`), declare the capabilities `db` and `user`, and give the link. When they say they are done, read their answers with the database tools: document `data/users/<their id>/onboarding-jak-pracovat` (the id from the whoami tool), field `souhrn`.
+- **Browser pane:** open the file there; when they are done, read `#odpovedi` (JSON, field `souhrn`) from the page.
+- **Their own browser** (`open onboarding/dotaznik.html` on macOS, `start` on Windows, `xdg-open` on Linux): you cannot see it, so the final screen offers them to copy the answers into chat.
 - claude.ai chat without files: rebuild the same page as an artifact from the file content.
-- If nothing can render a page: ask the same seven questions as clickable choices, and for the look describe the four kits in one line each.
-The page covers: summaries in chat, in a document or both; outputs as chat text, a Claude Doc or artifact, or a custom interactive page; questions as text, buttons or questionnaires; big chunks vs step by step; answer length; one option vs several variants; and the look of pages (four kits from `onboarding/vzhled/`, or their own: now in chat, or a planned 10-minute questionnaire, both described in `onboarding/vzhled/README.md`). The user pastes the copied answers back into chat.
+- If nothing can render a page: ask the same questions as clickable choices, and for the look describe the four kits in one line each.
+The page covers: what belongs in chat (summaries always go to both chat and a document; the question is whether longer things live in chat), how much to use documents, which output formats they want (multiple choice: Claude Doc, page, small app, design canvas, files in git, chat), how to ask them (multiple choice: text, buttons, questionnaire, approval card), their priorities in order (done right the first time, speed, seeing options, control, saving limits, not being disturbed), rhythm, answer length, variants, and the look of pages (four kits from `onboarding/vzhled/`, or their own: now in chat, or the 10-minute questionnaire `onboarding/vlastni-vzhled.html`). Turn every answer into behaviour: e.g. formats ticked = the only formats you pick from; the first two priorities break ties.
 
 When the answers arrive:
 - Confirm them in 3 to 5 lines, in the form they chose (e.g. short chat, or a document).
-- Look "Vlastní, teď": run the short version from `onboarding/vzhled/README.md` right away. "Vlastní, naplánovat": offer a time or the next session, do not run it now.
+- Look "Vlastní, teď v chatu": run the short version from `onboarding/vzhled/README.md` right away. "Vlastní, dotazník na 10 minut": give them `onboarding/vlastni-vzhled.html` (the final screen of the first questionnaire links it; answers in `onboarding-vlastni-vzhled`), then build 2 to 3 candidate kits from the ratings as described in `onboarding/vzhled/README.md`.
 - Then the plan (below), and end with one line: everything can be changed any time, just comment normally in chat ("tohle chci kratší", "ptej se mě tlačítky", "přepni vzhled").
 
 ### Answer → recommendation
