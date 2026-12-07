@@ -42,7 +42,7 @@ The page covers: chat versus documents in one question (a summary always comes i
 
 When the answers arrive:
 - Confirm them in 3 to 5 lines, in the form they chose (e.g. short chat, or a document).
-- Look "Vlastní, teď v chatu": run the short version from `onboarding/vzhled/README.md` right away. "Vlastní, dotazník na 10 minut": give them `onboarding/vlastni-vzhled.html` (the final screen of the first questionnaire links it; answers in `onboarding-vlastni-vzhled`), and when its answers arrive, say in one line "Díky, mám to, generuju, jak by tvůj vizuál mohl vypadat" and make 3 explorations on a design canvas (Claude Design where available, else one page with three columns), as described in `onboarding/vzhled/README.md`.
+- Look "Vlastní, teď v chatu": run the short version from `onboarding/vzhled/README.md` right away. "Vlastní, dotazník na 10 minut": give them `onboarding/vlastni-vzhled.html` (the final screen of the first questionnaire links it; answers in `onboarding-vlastni-vzhled`), and when its answers arrive, say in one line "Díky, mám to, generuju, jak by tvůj vizuál mohl vypadat" and make 3 explorations on a design canvas (Claude Design where available, else one page with three columns), each one the same profile page about them (Step 1 summary, their first-questionnaire answers, which skills, workflows and routines of this repo they can use right away and why, first three steps) in a different look, as described in `onboarding/vzhled/README.md`.
 - Then the plan (below), and end with one line: everything can be changed any time, just comment normally in chat ("tohle chci kratší", "ptej se mě tlačítky", "přepni vzhled").
 
 ### Answer → recommendation
