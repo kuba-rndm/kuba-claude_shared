@@ -33,7 +33,7 @@ Fallback set (someone who just signed up and wrote nothing yet):
 
 ### Step 3: how you will work together (questionnaire, 3 minutes)
 Say in one line that questions can also look like this: a short questionnaire, one card at a time, where every option shows what it looks like. Then give them `onboarding/dotaznik.html`; the answers come back to you, the user copies nothing:
-- **Artifact (best):** if you can publish artifacts, publish the whole `onboarding/` folder (`dotaznik.html` as `index.html`, plus `vlastni-vzhled.html`, `dotaznik.css`, `dotaznik.js`, `vzhled/*.css`), declare the capabilities `db` and `user`, and give the link. When they say they are done, read their answers with the database tools: document `data/users/<their id>/onboarding-jak-pracovat` (the id from the whoami tool), field `souhrn`.
+- **Artifact (best):** if you can publish artifacts, publish the whole `onboarding/` folder (`dotaznik.html` as `index.html`, plus `vlastni-vzhled.html`, `dotaznik.css`, `dotaznik.js`, `vzhled/*.css`), declare the capabilities `db`, `user` and `comments` (full form `{}`), and give the link. On "Odeslat Claudovi" the page saves the answers and sends you a comment (sendToClaude) with the summary and what to do next, so you wake up without them typing anything: answer in chat at once, in one line ("Díky, mám to, …"), then do it. If no comment arrives (their own browser, no session), they say "hotovo" and you read their answers with the database tools: document `data/users/<their id>/onboarding-jak-pracovat` (the id from the whoami tool), field `souhrn`.
 - **Browser pane:** open the file there; when they are done, read `#odpovedi` (JSON, field `souhrn`) from the page.
 - **Their own browser** (`open onboarding/dotaznik.html` on macOS, `start` on Windows, `xdg-open` on Linux): you cannot see it, so the final screen offers them to copy the answers into chat.
 - claude.ai chat without files: rebuild the same page as an artifact from the file content.
@@ -42,7 +42,7 @@ The page covers: chat versus documents in one question (a summary always comes i
 
 When the answers arrive:
 - Confirm them in 3 to 5 lines, in the form they chose (e.g. short chat, or a document).
-- Look "Vlastní, teď v chatu": run the short version from `onboarding/vzhled/README.md` right away. "Vlastní, dotazník na 10 minut": give them `onboarding/vlastni-vzhled.html` (the final screen of the first questionnaire links it; answers in `onboarding-vlastni-vzhled`), then build 2 to 3 candidate kits from the ratings as described in `onboarding/vzhled/README.md`.
+- Look "Vlastní, teď v chatu": run the short version from `onboarding/vzhled/README.md` right away. "Vlastní, dotazník na 10 minut": give them `onboarding/vlastni-vzhled.html` (the final screen of the first questionnaire links it; answers in `onboarding-vlastni-vzhled`), and when its answers arrive, say in one line "Díky, mám to, generuju, jak by tvůj vizuál mohl vypadat" and make 3 explorations on a design canvas (Claude Design where available, else one page with three columns), as described in `onboarding/vzhled/README.md`.
 - Then the plan (below), and end with one line: everything can be changed any time, just comment normally in chat ("tohle chci kratší", "ptej se mě tlačítky", "přepni vzhled").
 
 ### Answer → recommendation

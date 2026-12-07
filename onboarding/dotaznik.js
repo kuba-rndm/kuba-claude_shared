@@ -88,7 +88,7 @@
       return `<li><span>${esc(k.kratce || k.nadpis)}<small>${esc(line)}</small></span><button data-go="${i}">Změnit</button></li>`;
     }).join("");
     $("#main").innerHTML = sentTo ? `<section class="card"><h1>Odesláno<span class="dot"></span></h1>
-        <p class="ok">Claude má odpovědi ${esc(sentTo)} a podle nich se zařídí. Napiš mu v chatu „hotovo“, ať naváže.</p>
+        <p class="ok">${sentTo === "probuzený" ? "Claude to dostal a hned navazuje. Odpověď přijde do chatu, kde s ním pracuješ, a do komentáře u stránky." : `Claude má odpovědi ${esc(sentTo)} a podle nich se zařídí. Napiš mu v chatu „hotovo“, ať naváže.`}</p>
         ${sentTo === LOCAL ? `<p class="co">Otevřené mimo Clauda? <button class="lnk" data-act="copy" style="background:none;border:0;padding:0;text-decoration:underline">Zkopíruj odpovědi</button> a vlož je do chatu.</p>` : ""}
         ${D.dalsi ? `<p class="ok"><a href="${esc(D.dalsi.url)}">${esc(D.dalsi.label)} →</a></p>` : ""}
         <ul class="list">${rows}</ul><div class="nav"><button class="lnk" data-act="reset">Začít znovu</button></div></section>`
@@ -110,6 +110,14 @@
       if (window.claude && claude.use) {
         const [db, user] = await Promise.all([claude.use("db"), claude.use("user")]);
         if (db && user) { const id = await user.id(); await db.collection(`data/users/${id}`).doc(`onboarding-${D.id}`).set(payload); where = "uložené u sebe"; }
+        // Wake Claude right away: a comment sent to Claude reaches the session watching this page.
+        const cm = await claude.use("comments");
+        if (cm && btn && (await cm.canSendToClaude()) === "available") {
+          const anchor = await cm.anchorFor(btn);
+          const text = `Odeslal(a) jsem dotazník „${D.nazev}“. Odpovědi:\n${summary()}\n\n${D.pokyn || "Navaž podle ONBOARDING.md."}`;
+          await cm.sendToClaude({ anchor, text: text.slice(0, 3900) });
+          where = "probuzený";
+        }
       }
     } catch (e) {}
     renderEnd(where);
