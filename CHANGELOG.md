@@ -4,6 +4,10 @@ Každý pátek nový export z originálu. Nejnovější nahoře.
 
 ## 2026-12-07
 
+- **upravené (2):** `CLAUDE.md`, `scripts/start-ctenare.py`
+
+## 2026-12-07
+
 - **upravené (1):** `routines/vecerni-spravce.md`
 
 ## 2026-12-07

@@ -98,6 +98,15 @@ def new_commits():
     return rem, branch, [l for l in out.splitlines() if l]
 
 
+def whats_new_msg(old):
+    """Instruction for Claude after an update: top 5 to 10 changes since commit `old`."""
+    return ("CO JE NOVEHO: the shared system was updated (onboarding stays done, do not rerun it). "
+            "Give the user a short log of the top 5 to 10 changes, most useful for their work first "
+            "(memory/ja.md), one line each with what it gives them and the file; source: "
+            f"`git diff {old} HEAD -- CHANGELOG.md` and `git diff --stat {old} HEAD`. Skip pure housekeeping. "
+            "Ask nothing unless a change needs their decision.")
+
+
 def onboarding_needed():
     ja = ROOT / "memory" / "ja.md"
     return ja.exists() and TEMPLATE_MARK in ja.read_text(encoding="utf-8")
@@ -112,6 +121,13 @@ def hook():
                     "onboarding/dotaznik.html). Do not wait to be asked.")
     c = load()
     if not onboarding_needed():
+        _, head, _ = git("rev-parse", "HEAD")
+        seen = c.get("videno")
+        if head and seen and seen != head and git("merge-base", "--is-ancestor", seen, head)[0] == 0:
+            msgs.append(whats_new_msg(seen))
+        if head and seen != head:
+            c["videno"] = head
+            save(c)
         today = dt.date.today()
         if not c.get("zacatek"):
             c["zacatek"] = today.isoformat()
@@ -178,6 +194,7 @@ def stahni(allow_foreign=False):
     if bad and not allow_foreign:
         sys.exit("Nestahuju: tyhle nové commity nejsou exporty sdíleného systému:\n  " + "\n  ".join(bad) +
                  f"\nPodívej se na ně (git log -p HEAD..{rem}/{branch}). Chceš je i tak: stahni --i-cizi.")
+    _, before, _ = git("rev-parse", "HEAD")
     code, out, err = git("merge", "--no-edit", f"{rem}/{branch}", timeout=60)
     if code:
         _, conflicts, _ = git("diff", "--name-only", "--diff-filter=U")
@@ -186,6 +203,11 @@ def stahni(allow_foreign=False):
                  + "\n  ".join(conflicts.splitlines() or [err]) +
                  "\nŘekni Claudovi: „slouč aktualizaci a zachovej moje úpravy“.")
     print(f"Staženo {len(commits)} exportů. Novinky: CHANGELOG.md")
+    if not onboarding_needed():
+        print(whats_new_msg(before))
+        c = load()
+        _, c["videno"], _ = git("rev-parse", "HEAD")
+        save(c)
 
 
 if __name__ == "__main__":

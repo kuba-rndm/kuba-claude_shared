@@ -4,7 +4,7 @@
 
 **Feedback:** about a week after onboarding ask the user for feedback as `ZPETNA-VAZBA.md` part A says (the hook tells you when; without hooks check `Začátek:` in `memory/ja.md`). When they want to give feedback or review the repo, follow the same file.
 
-**Updates:** the original system is exported every Friday. `scripts/start-ctenare.py` checks on the user's rhythm (weekly by default, Monday after the export) and tells you when to offer `python3 scripts/start-ctenare.py stahni`; news are in `CHANGELOG.md`. Never pull without the user's yes.
+**Updates:** the original system is exported every Friday. `scripts/start-ctenare.py` checks on the user's rhythm (weekly by default, Monday after the export) and tells you when to offer `python3 scripts/start-ctenare.py stahni`; news are in `CHANGELOG.md`. Never pull without the user's yes. After an update the onboarding never runs again; give the user a short log of the top 5 to 10 changes that matter for their work (the script and the hook say when).
 
 This is a generalized version of one designer's working rules. Rewrite the "Who you work with" section about yourself and delete anything that does not change Claude's behaviour for you. Instructions are in English on purpose (models follow them best); the knowledge notes are in Czech.
 
