@@ -18,7 +18,8 @@ silently: on a conflict the merge is aborted and the files are listed.
 
 Only exports are trusted: a new commit counts as an export when its subject is
 "Export YYYY-MM-DD" and its author is the same as the last export you already
-have. Anything else (someone with write access pushed by mistake) is flagged
+have (first-parent history: an export that overwrote foreign commits merges them away).
+Anything else (someone with write access pushed by mistake) is flagged
 and `stahni` refuses it unless you add `--i-cizi` after looking at it.
 """
 import datetime as dt
@@ -73,7 +74,7 @@ def export_author():
 def foreign(rem, branch):
     """New commits on the remote that are not exports: list of 'hash author: subject'."""
     trusted = export_author()
-    _, out, _ = git("log", "--format=%h%x09%ae%x09%s", f"HEAD..{rem}/{branch}")
+    _, out, _ = git("log", "--first-parent", "--format=%h%x09%ae%x09%s", f"HEAD..{rem}/{branch}")
     bad = []
     for line in out.splitlines():
         h, email, subj = (line.split("\t") + ["", ""])[:3]
@@ -91,7 +92,7 @@ def new_commits():
     if code:
         return None
     branch = "main"
-    code, out, _ = git("log", "--format=%s", f"HEAD..{rem}/{branch}")
+    code, out, _ = git("log", "--first-parent", "--format=%s", f"HEAD..{rem}/{branch}")
     if code:
         return None
     return rem, branch, [l for l in out.splitlines() if l]
