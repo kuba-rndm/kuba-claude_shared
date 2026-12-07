@@ -7,7 +7,7 @@ aktualizovano: 2026-12-04
 
 # Produkce a řemeslo
 
-Checklisty a pravidla z výroby. Média podrobněji v `../remeslo/`. Legenda v [README](README.md). Nic zatím neschváleno.
+Checklisty a pravidla z výroby. Média podrobněji v `../remeslo/`. Legenda v [README](README.md). Schválené jako nářadí jsou jen položky s „schváleno … jako nářadí“, zbytek je inspirace.
 
 ## Foto a video
 - **Brief fotografovi pro web.** Kompozice mimo střed (místo na text), dvě fotky na každý krok procesu, produkt bez pozadí z více úhlů, člověk za značkou vidět, žádné studiové fotky. U kampaně seznam situací, detailů a bonusových nápadů, typ světla a míra stylizace (jednoduché oblečení, „žádná high fashion“, ale ani karikatura).
@@ -21,11 +21,11 @@ Checklisty a pravidla z výroby. Média podrobněji v `../remeslo/`. Legenda v [
 
 ## Identita a design systém
 - **Zátěžový test identity.** U drsné značky ukázat logo po 14 dnech provozu (odřené, v blátě). Mockup, který prodá: logo na skutečné fotce klientovy budovy.
-  *A · [praxe] · 2022, 2023 · p1906, p1831 · neschváleno*
+  *A · [praxe] · 2022, 2023 · p1906, p1831 · schváleno 2026-12-07 jako nářadí*
 - **Vlastní font jako tichý kód značky.** Značku udrží i prostý nápis; údržbář vyrobí cedulku ve Wordu a je pořád on brand.
   *A · [praxe] · 2025 · p1822 · neschváleno*
 - **Design systém odspoda.** U velkého sortimentu narazí systém na realitu výroby a tisku; začít u rychlých věcí (content), vzít z produktu to nejlepší (typo, čistota) dřív než manuál, propsat nahoru. Kategorii obalů měnit najednou, legislativa je vstup.
-  *A · [praxe] · 2025 · p2068, p2091, p2202 · neschváleno*
+  *A · [praxe] · 2025 · p2068, p2091, p2202 · schváleno 2026-12-07 jako nářadí*
 - **Časté chyby v prezentaci identity.** Málo odvážné exekuce a moc slov, slabý kontrast a hierarchie, vysvětlení bez ukazování, nepoužitelné doplňkové prvky, neřešená cena výroby. Funguje: vytištěné mockupy, pravidla povoleno a zakázáno, skici jako důkaz postupu. (Z hodnocení studentských prací, platí i pro vlastní review.)
   *B · [praxe] · 2023, 2024 · p1936 · neschváleno*
 

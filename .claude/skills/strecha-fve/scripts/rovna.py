@@ -191,7 +191,7 @@ def blok(b, pan, sysm):
             "rozlozeni_varianty": var,
             "obrys": b["obrys"], "prekazky": b.get("prekazky", []),
             "zona": [list(p) for p in inner.exterior.coords] if not inner.is_empty else [],
-            **{k: b[k] for k in ("fasada", "nastavby", "strecha_prvky", "vyrazeno", "sklon_deg") if k in b}}
+            **{k: b[k] for k in ("fasada", "nastavby", "strecha_prvky", "vyrazeno", "sklon_deg", "atika_vyska", "stin_okoli") if k in b}}
 
 
 def kontroly(r, b, sysm):

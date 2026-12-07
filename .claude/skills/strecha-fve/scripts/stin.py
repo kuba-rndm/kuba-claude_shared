@@ -98,9 +98,8 @@ def _shaded(pt, sunvec, obst):
     return min(za, zb2) <= zt and max(za, zb2) >= zb
 
 
-def shading_minutes(roof, face, panels, obstacles, lat, lon, year):
-    """Minutes of shade per panel per period. A panel counts as shaded while
-    any of its sample points is in shade (conservative, matches the pilot)."""
+def cylinders(roof, obstacles):
+    """Roof obstacles that cast shade as (cx, cy, r, z_bottom, z_top) in the plan frame."""
     obs = []
     for o in obstacles:
         if o["typ"] not in ("komin", "stozar", "jimac", "antena") and "vyska" not in o \
@@ -115,6 +114,13 @@ def shading_minutes(roof, face, panels, obstacles, lat, lon, year):
         else:
             zt = zb + float(o.get("vyska", 1.0))
         obs.append((float(o["x"]), float(o["y"]), r, zb - 0.5, zt))
+    return obs
+
+
+def shading_minutes(roof, face, panels, obstacles, lat, lon, year):
+    """Minutes of shade per panel per period. A panel counts as shaded while
+    any of its sample points is in shade (conservative, matches the pilot)."""
+    obs = cylinders(roof, obstacles)
     if not obs:
         return {p["id"]: {name: 0 for name, _ in PERIODS} for p in panels}
     sunsets = {m: sun_samples(lat, lon, year, m) for _, ms in PERIODS for m in ms}

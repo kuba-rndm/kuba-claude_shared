@@ -78,7 +78,7 @@ PHASE 1: PLAN
 [ ] 5 Plan artifact with variants, manual editor and confirmation block, one URL
     GATE: user picks orientation, resolves K ověření, confirms panel + procedure in the plan
 PHASE 2: AFTER CONFIRMATION (read potvrzeni/plan first)
-[ ] 6 Drawings: axonometry, faces with kóty, stages, curve, detail
+[ ] 6 Drawings: axonometry, faces with kóty, stages, curve, detail; yield (vynos.py)
 [ ] 7 Installation card
 [ ] 8 Design canvas with the visuals
 [ ] 9 Offer deck: full if consumption data, else intro
@@ -117,7 +117,10 @@ A gable family house gets its cover and roof drawing from `scripts/kresba_rd.py`
    it build everything anyway and the card leaves the steps out (layout, rows and zones stay).
    Then drawings: `satelit.py` for the `prostredi` positions, `izometrie.py --prostredi
    --bez-popisku`, `koty.py` (plus `--etapa 0..5`), `vyroba.py`, `detail.py`; `png.py` for
-   transparent PNGs.
+   transparent PNGs. Yield: `scripts/vynos.py vysledek.json vynos.json [--okoli stin_okoli.json]`
+   (PVGIS per face, cached in `pvgis/` next to vynos.json, minus year-round shade; flat roofs the
+   same with `vysledek_rovna.json`). Its kWh feed the vyroba and mesice slides, `model_rd` and
+   `bilance` blocks feed those scripts. Neighbours and trees with estimated heights go to K ověření.
 7. **Installation card.** `scripts/montaz.py vysledek.json montaz.html postup.json detail.svg`.
    The K2 consent and the "návod od výrobce" block follow `potvrzeni` automatically.
 8. **Design canvas.** Four artboards from `assets/canvas/`. Every building drawing in two versions:
@@ -186,7 +189,7 @@ No recap of steps.
 ## Load only what you need
 | Task | Read |
 |---|---|
-| Accuracy levels, plan rules, zones, shading, pilot lessons | `references/pravidla.md` |
+| Accuracy levels, plan rules, zones, shading, yield (PVGIS, accuracy), pilot lessons | `references/pravidla.md` |
 | Writing `zakazka.json`, edge ids, panel catalogue | `references/zakazka.md` |
 | Plan, confirmation, graphics, card, canvas, customer wording | `references/vystupy.md` |
 | The twelve offer slides, slots, assets, the charging slide | `references/nabidka-slidy.md` |

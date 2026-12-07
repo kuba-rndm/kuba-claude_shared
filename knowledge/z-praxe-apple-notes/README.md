@@ -1,17 +1,18 @@
 ---
 tema: Know-how z Kubových starých Apple Notes (2015 až 2026), výběr toho nejlepšího
 zdroj: "Sklizeň 781 Apple Notes 4. 12. 2026 (surovina v soukromém osobni), výběr a ověření citací Claude"
-jistota: střední (vlastní praxe, Kubou zatím neschváleno)
-aktualizovano: 2026-12-04
+jistota: střední (vlastní praxe; 28 vybraných Kuba schválil 7. 12. 2026 jako nářadí, ne pravdu)
+aktualizovano: 2026-12-07
 ---
 
 # Z praxe: Apple Notes
 
 
-## Stav: návrhy, ne standardy
-- **Nic tady není schválené.** Každá položka nese `neschváleno`. Dokud ji Kuba neodškrtne v dokumentu Ke kontrole), je to návrh a inspirace, ne pravidlo. Nepoužívat jako argument „Kuba to tak chce“.
-- Po odškrtnutí se u položky přepíše `neschváleno` na `schváleno <datum>`; co Kuba zamítne, smazat.
-- Standardy a postupy mají přednost: `../../standards/`, `../../workflows/kickoff.md`, `../branding/`.
+## Stav: krabice s nářadím, ne pravda ani default
+- **Kuba, 7. 12. 2026:** „není to absolutní pravda, není to jediný ani defaultní přístup, ale je to krabice s nářadím, set of tools, jak řešit nějaký věci, nebo který si společně s ostatníma přinést na stůl, když řešíme podobnou tématiku“.
+- Jak používat: když řešíme podobné téma, vytáhni odsud nástroj a polož ho na stůl vedle jiných (knowledge, standardy, rešerše) jako jednu z možností, s odkazem. Nikdy jako „Kuba to tak chce“ ani jako jediný postup.
+- **28 položek z výběru v Ke kontrole) je schválených jako nářadí** (`schváleno 2026-12-07`); zbytek ze 103 zůstává `neschváleno`, tedy inspirace. Standardy a postupy mají dál přednost: `../../standards/`, `../../workflows/kickoff.md`, `../branding/`.
+- Vizuálně jako nástěnka „Krabice s nářadím“ v Design file o Kubovi ((soukromý artefakt)).
 
 ## Legenda u každé položky
 `kvalita · jistota · rok · id poznámky · schválení`

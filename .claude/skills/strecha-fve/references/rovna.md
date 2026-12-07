@@ -60,11 +60,12 @@ arrow. Jih tilt 15° and row spacing for a 15° sun are orientačně (`system.ji
 
 ## bilance.py
 `bilance.py bilance.json vysledek_bilance.json g/`. Put each block's `roviny` from rovna.py into
-its OM (`om.roviny`), so the day shape follows the real azimuths; the yearly yield stays the
-`vynos_kwh_kwp` estimate for every layout (say so: jih gives more per kWp in reality). Per OM: production, used on site (direct and
+its OM (`om.roviny`), so the day shape follows the real azimuths; `vynos_kwh_kwp` and `mesice`
+come from `vynos.py vysledek_rovna.json vynos.json` (its `bilance` block: PVGIS for the real planes,
+parapet, roof equipment and `stin_okoli` shade deducted). Per OM: production, used on site (direct and
 from battery), sold, benefit in Kč, battery cycles; monthly sums; a July day. Assumptions to
 state every time:
-- yield `vynos_kwh_kwp` (900 for east-west 10° in Prague is our estimate; PVGIS when reachable),
+- yield from `vynos.py` (PVGIS per plane, shade an estimate); 900 for east-west 10° only when offline,
 - the measured period repeated over the year, no seasonal load change,
 - price from the customer (say if it includes fixed parts), feed-in price an estimate,
 - no sharing between OM unless the customer wants it.

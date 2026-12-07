@@ -38,6 +38,7 @@ Get it from the cadastre (`ruian.py` prints the building axis) and the drone yaw
 | `mereni` | `{hrana, hodnota, zdroj, popis}`; `hrana` = `A.okap`, `A.vyska` (eave to ridge on the roof), `A|D` (edge between faces, true length) |
 | `k_overeni` | open items in Czech, shown in the plan and the card |
 | `dron` | `{soubor, body: [{plan: [x, y], px: [u, v]}, ...]}`: at least 4 roof corners for the overlay check |
+| `stin_okoli` | neighbours and trees that cast shade (vynos.py): `{nazev, obrys: [[x, y], ...]}` or `{nazev, x, y, r}` (tree crown), `vrchol_z` (top above the ground the roof heights use), `zdroj` (a zdroj with "odhad" goes to K ověření). Same plan frame as the roof; also allowed per block in rovna.json, with `atika_vyska` |
 | `okoli` | neighbouring buildings for the drawing only, each `{popis, sklon_deg, okap_z, obdelniky}` like `strecha`; grey, never counted |
 | `strecha.krytina` | `{odhad, zdroj}`; `odhad` one of `tasky`, `plech`, `vlnity_plech`, `trapez`, `plocha`, `atyp`. Estimate from the brief or photos, the plan offers it as "doporučeno" and the user confirms |
 | `prostredi` | drawing only (`izometrie.py --prostredi`), each item has `typ`; positions in plan m from `satelit.py`. See below |

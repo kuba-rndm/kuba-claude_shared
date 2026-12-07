@@ -7,19 +7,19 @@ aktualizovano: 2026-12-04
 
 # Strategie, komunikace a copy
 
-Zobecněno z konkrétních zakázek, bez klientů. Navazuje na `../branding/rust-znacek.md` a `../branding/ideace-a-kampane.md`. Legenda v [README](README.md). Nic zatím neschváleno.
+Zobecněno z konkrétních zakázek, bez klientů. Navazuje na `../branding/rust-znacek.md` a `../branding/ideace-a-kampane.md`. Legenda v [README](README.md). Schválené jako nářadí jsou jen položky s „schváleno … jako nářadí“, zbytek je inspirace.
 
 ## Kubovo krédo (silné formulace, doslova)
 - „všechno je zajímavý když o tom víš dost, naše práce je najít to a ukázat lidem rychle“ (p1834, 2022); „marketing neni o tom nutit lidem random věci, ale říct o nás lidem, kterejm naše věci vyřešej problém, nebo udělaj radost“ (p1834); „dobrý texty by měly vonět, dobrý brandy musej mít jasnej názor a věci co nikoho nenaserou nikoho nenadchnou“ (p1834); „Neděláme loga, děláme identity. Neděláme brand manuály do šuplíku, děláme funkční systémy aplikací a touchpointů.“ (p1874, 2023); „zakazníci a data sou víc než názory a ega“ (p2065, 2025); „firmy maj mít téma a názor“ (p1822, 2025); „máš tolik zodpovědnosti kolik si jí vezmeš“ (p1687, 2021).
-  *A · [praxe] · 2021 až 2025 · p1834, p1874, p2065, p1822, p1687 · neschváleno*
+  *A · [praxe] · 2021 až 2025 · p1834, p1874, p2065, p1822, p1687 · schváleno 2026-12-07 jako nářadí*
 
 ## Strategie a positioning
 - **Čtyři vrstvy toho, co značka dělá.** Obsah je to, co říkáme; kampaně to, co o sobě říkáme; projekty a akce to, co děláme; produkty to, co prodáváme. Když to děláme dobře, začnou o nás mluvit jiní.
-  *A · [praxe] · 2019 · p978 · neschváleno*
+  *A · [praxe] · 2019 · p978 · schváleno 2026-12-07 jako nářadí*
 - **Udělat věc místo reklamy („acts not ads“, opakuje se 2020 až 2025).** „Nevymýšlíme content, ale děláme věci a o nich mluvíme“: na začátku koncept, ne výroba postů. Kubův opakovaný tah je otočit zadání na čin: místo bannerové kampaně pro budovu navrhnout nejdřív bar na střeše a kavárnu v lobby, ať lidé přijdou dovnitř; místo kampaně o influencerech kampaň, která pomáhá mladým tvůrcům; místo spotu výzva, ve které značka pomůže splnit něčí „nemožný“ cíl. Obecná verze s doloženými případy: `../branding/ideace-a-kampane.md` (Činy, ne reklamy).
   *A · [praxe] · 2020, 2023, 2025 · p1040, p1910, p1822 · neschváleno*
 - **Kdy reklama dává smysl.** Interní měřítko: baví, je nesmyslně hezká, něco učí nebo připomíná, zkouší změnit svět, vypráví autentický příběh (skutečný i vymyšlený), ideálně pomáhá i někomu dalšímu, a je nabídkou relevantního produktu. Bez toho se reklama musí do lidí „cpát mediabudgetem“. Dobrý filtr na koncepty před prezentací.
-  *A · [praxe] · 2020, 2021 · p1040, p1648, p1687 · neschváleno*
+  *A · [praxe] · 2020, 2021 · p1040, p1648, p1687 · schváleno 2026-12-07 jako nářadí*
 - **Riziko v jednotkách klienta.** Hodina výpadku = konkrétní nevyrobené kusy. Případové studie stavět jako „co se stane když…“.
   *A · [praxe] · 2019 · p701 · neschváleno*
 - **Velké prázdné slovo naplnit konkrétnem.** Obecný pojem (typu „inovace“) bez příběhů z okolí nikoho nezajímá; lidé chtějí vidět, co udělala firma odvedle.
@@ -33,7 +33,7 @@ Zobecněno z konkrétních zakázek, bez klientů. Navazuje na `../branding/rust
 - **Mikromoment nejistoty.** Sdělení dát tam, kde zákazník problém právě cítí (zaplatil a neví, co je v krabici).
   *A · [praxe] · 2020 · p1217 · neschváleno*
 - **Hodnoty jako chování.** Hodnoty musí vzejít z firmy, nepřejmenovávat jim je; psát je jako chování („nehlídáme proces, ale výsledek“) a s tím, co firma ukazuje (čísla, neúspěchy).
-  *A · [praxe] · 2020, 2022 · p1169, p1760 · neschváleno*
+  *A · [praxe] · 2020, 2022 · p1169, p1760 · schváleno 2026-12-07 jako nářadí*
 
 - **Čtyři zakázky na výzkum značky.** Ujasnit, co od výzkumu chceme: insight ze segmentů („chceme nápad“), průzkum trhu pro novou značku („chceme stavět na datech“), znalost a vztah ke stávající značce („chceme měřit náš brand“), testování výstupů („chceme vybrat/ověřit“). Dodavatele se ptát na balíčky, podobu výstupů a „máte něco o čem jsem nemluvil ale hodí se to?“. Levná sólo varianta: `../branding/diagnostika-a-vyzkum.md`.
   *B · [praxe] · 2023 · p1952 · neschváleno*

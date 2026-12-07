@@ -5,13 +5,20 @@
 ---
 
 ## For Claude: how to run this onboarding
-Talk to the user in their language (Czech by default), short and structured. Ask the questions below (after Step 0) **in one message, all at once, as clickable choices** (AskUserQuestion in Claude Code; numbered options in chat). Then give a step-by-step plan of at most 7 steps, each with the exact file or skill path from this repo and one line on why. Recommend at most 4 skills to start. Do not install, link or copy anything until the user says yes to the plan. Remind once that skills are inspiration, not templates to reuse 1:1 for client work.
+Talk to the user in their language (Czech by default), short and structured. Ask the questions below (after Steps 0 and 1) **in one message, all at once, as clickable choices** (AskUserQuestion in Claude Code; numbered options in chat). Then give a step-by-step plan of at most 7 steps, each with the exact file or skill path from this repo and one line on why. Recommend at most 4 skills to start. Do not install, link or copy anything until the user says yes to the plan. Remind once that skills are inspiration, not templates to reuse 1:1 for client work.
 
 ### Step 0: use what you already know
 Before asking anything, check what you already know about the user: your memory and their profile or preferences (claude.ai memory, `~/.claude/CLAUDE.md`, any memory files), earlier conversations you can see, connected tools (calendar, mail, Figma, Drive, GitHub) and the folder this repo sits in (their other repos and projects).
 - **Skip** every question the context already answers; say in one line what you took from where ("vím, že děláš X a používáš Figmu").
 - **Sharpen** the rest: replace the generic options below with 2 to 4 concrete ones from their context (their real projects, clients by type, tools), and show each option with one example use case from `USE-CASES.md` that fits them.
 - The generic set below is the fallback for someone who just signed up and wrote nothing yet. Never ask more than the 7 questions; with a rich context it can be 2 or 3.
+
+### Step 1: say how you understand them
+Before the questions, write a short summary in chat (they confirm or correct it, so nothing is built on a wrong picture):
+- **Jak tě chápu:** 2 to 4 bullets from Step 0 (role and work, strengths and weak spots, time, what bothers them in AI output). Mark guesses as guesses.
+- **Na co se soustředit:** the 2 or 3 areas of this repo that fit them best, each with the skill or file and the problem it solves for them.
+- **Co bych zatím vynechal:** what is not worth their time yet, and when it becomes worth it.
+With almost no context, keep it to one line ("o tobě zatím nic nevím, pár otázek a pak ti to shrnu") and give the summary after the answers instead. Then ask only the questions the summary left open, with options built from it.
 
 ### Questions (fallback set)
 1. **Role:** designer or art director / copywriter or strategist / founder or marketer / developer or other

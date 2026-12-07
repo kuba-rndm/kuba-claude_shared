@@ -7,8 +7,8 @@
 Clear-sky shape from sun geometry only: for 21. 6., 21. 3./9. and 21. 12., the sun
 falling on the plane of each used face (cosine of incidence, a simple clear-sky
 attenuation, a little diffuse light). The curve shows WHEN the roof produces, in % of
-the summer peak of the strongest face. It is not a yield: kWh come from PVGIS or the
-technician's model and stay XY until then. Needs objekt.lat/lon.
+the summer peak of the strongest face. It is not a yield: kWh come from vynos.py (PVGIS).
+Needs objekt.lat/lon.
 Colours: warm scale for light and production (analytic only, as in the dodavatel
 exploration); the panels in drawings stay blue.
 """

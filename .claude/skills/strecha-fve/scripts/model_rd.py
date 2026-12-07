@@ -4,7 +4,7 @@ and payback. All inputs come from one JSON, every one with its source; nothing i
     python3 model_rd.py vstup.json vystup.json [mesice.html]
 
 vstup.json
-  vyroba    [{"nazev", "kwp", "mesice": [12 values kWh per kWp, PVGIS or the technician]}]
+  vyroba    [{"nazev", "kwp", "mesice": [12 values kWh per kWp]}]: `model_rd.vyroba` from vynos.py
   spotreba  yearly consumption, kWh (the customer's figure)
   nakup     [low, mid, high] Kč per kWh bought, with VAT
   vykup     [low, mid, high] Kč per kWh sold

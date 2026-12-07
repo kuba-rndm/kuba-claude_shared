@@ -5,8 +5,8 @@
 bilance.json:
 {"profil": "profil.csv",                 15-min CSV: column t (local time) + one column per EAN, kW
  "lat": 50.07, "lon": 14.46, "rok": 2025,
- "vynos_kwh_kwp": 900,                   ODHAD unless PVGIS or a supplier simulation gives it
- "mesice": [3,5,8,11.5,13,13,13.5,12,9,6,3.5,2.5],   % of the year per month, ODHAD
+ "vynos_kwh_kwp": 900,                   from vynos.py (`bilance` block); 900 only offline, ODHAD
+ "mesice": [3,5,8,11.5,13,13,13.5,12,9,6,3.5,2.5],   % of the year per month, vynos.py `bilance`
  "orientace": "vz10" | "jih30",          east-west 10° or south 30°, only the day shape
  "cena_nakup": 8.7, "cena_vykup": 1.0,   Kč/kWh, same VAT mode; vykup is an ODHAD unless given
  "baterie": {"ucinnost": 0.9, "c_rate": 0.5, "dod": 0.9},

@@ -47,6 +47,9 @@ Never redesign a fixed slide for one job. If a fixed slide is wrong, fix the tem
 | `{{N}}` | panels counted (no "+ navíc") |
 | `{{RADY}}` | "3 řady na výšku" from `varianty[orientace].rady` |
 | `{{KWP}}` | `souhrn.kwp` only with confirmed Wp, else `XY` |
+| `{{VYROBA_ROK}}` | `vynos.json` `celkem.rok` rounded to hundreds with a space ("8 700"); `XY` without coordinates |
+| `{{VYROBA_ZDROJ}}` | `vynos.json` `radek_slide` without the final full stop ("Odhad: PVGIS v5.3 (EU JRC), ztráty 14 %, stín odečten") |
+| `{{VYROBA_POZNAMKA}}` | presenter note: "Výroba z evropské databáze PVGIS pro tuhle polohu, sklon a směr; podle počasí se roky liší zhruba o ± N kWh (polovina `celkem.rozsah_mezi_roky`). Stín od <co bylo v modelu> je odečtený odhadem." Plus the curve: shape on a clear day, not a yield |
 | `{{WP}}`, `{{PANEL_TYP}}` | `panel.wp` and `panel.typ` of the confirmation (`potvrzeni/plan`), never a remembered default; the number in the type must match (AIKO-A485 → 485 Wp), otherwise stop and ask |
 | `{{ROZMER_PANELU}}`, `{{ORIENTACE_PANELU}}` | "1 762 × 1 134 mm" from `panel.d`, `panel.s`; "na výšku" / "naležato" from the plan |
 | `{{ORIENTACE_VOLBA}}` | "Na výšku 11 panelů (návrh). Naležato se vejde 13, …" from `varianty` of the plan, both counts real |
@@ -76,7 +79,7 @@ Never redesign a fixed slide for one job. If a fixed slide is wrong, fix the tem
    with orientation and covering.
 4. **strecha**: clean axonometry and the face drawing with kóty, two equal columns 808 × 540,
    each with a one-line mono caption.
-5. **vyroba**: production curve shape at 1200 × 560 (larger runs into the footer) (21. 6., 21. 3./9., 21. 12.); yearly kWh XY until PVGIS or technik klienta.
+5. **vyroba**: production curve shape at 1200 × 560 (larger runs into the footer) (21. 6., 21. 3./9., 21. 12.); yearly kWh from `vynos.py` (`celkem.rok`, rounded to hundreds, "odhad") with `radek_slide` as the source line; the range between years in the aside. XY only when the job has no coordinates.
 6. **konstrukce**: mounting detail plus three blocks from the procedure in customer words.
 7. **rozhodnuti**: five rows. 01 orientation (counts of both variants), 02 panel type, then fixed:
    battery, charging, financing. No subsidy rules without a verified source; a loan is never a discount.

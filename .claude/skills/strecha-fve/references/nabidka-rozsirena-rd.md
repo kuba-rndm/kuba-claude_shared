@@ -17,7 +17,7 @@ backup question.
 | zadani | after kdo | every requirement of the inquiry as one table row: what they asked / what we have now / what we add (XY with who). Their numbering. Point to the slide that answers it. One line under it on roof safety and statics. |
 | zamereni | after strecha | what we already know: value, which attachment it came from, what the visit verifies. Shows we read everything. |
 | zapojeni | after konstrukce | simple flow: strings (panels per string from the layout) → inverter → switchboard with the real main breaker → priority order (house, the appliance they asked to control, car and grid), three cards on the open points. Label it zjednodušené schéma, the string split is a proposal. |
-| mesice | after vyroba | monthly production as bars against average monthly consumption (`model_rd.py`). Say where production comes from and whether shading is deducted. The consumption line is an average: say so. |
+| mesice | after vyroba | monthly production as bars against average monthly consumption (`model_rd.py`, its `vyroba` = `model_rd.vyroba` from `vynos.py`). Source line from `vynos.json` (PVGIS, shade deducted as an estimate, what was modelled). The consumption line is an average: say so. |
 | cena | replaces the intro cena | see Price below |
 | uspory | after cena | three scenarios with yearly benefit and payback, see Savings below |
 | nabijecka | after uspory | the standard charging slide (`assets/nabidka/slides/nabijecka.html`). A customer who already has a wallbox gets the headline about when and from what it charges. |
@@ -35,7 +35,7 @@ rozhodnuti, prubeh, servis and dalsi stay. Renumber footers and rewrite `deck.js
 ## Savings and payback
 Only when the user asks for a model example. Run
 `python3 scripts/model_rd.py vstup.json vystup.json mesice.html`; the file lists its inputs, every
-one with a source (production from PVGIS or the technician, consumption from the customer, buy and
+one with a source (production from `vynos.py` or the technician, consumption from the customer, buy and
 sell price as low, mid and high with a dated source).
 - Three scenarios, for example today, car charged by day, with a battery. Shares of production
   used at home are a chosen example: the slide says so.

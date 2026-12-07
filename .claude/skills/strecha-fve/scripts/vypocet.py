@@ -16,7 +16,7 @@ from datetime import date
 
 from roof import Roof
 from panely import layout, lightning_edges, _plan_coords
-from stin import shading_minutes
+from stin import shading_minutes, cylinders
 
 DEV_OK = 4.0          # % : measured vs model within this = agrees (brief: 4 %)
 HYP_MATCH = 3.0       # % : a partial length this close explains a bad measurement
@@ -81,6 +81,12 @@ def main(src, dst):
             if hand is not None:
                 lay[item["orientace"]] = hand_layout(f, lay[item["orientace"]], hand)
             item["varianty"] = lay
+            for l in lay.values():             # 3D corners for the year-round shading (vynos.py)
+                for p in l["panely"]:
+                    p["roh3d"] = [[_r(x), _r(y), _r(f.zp(x, y) + 0.1)] for x, y in
+                                  (f.from_uv(u, v) for u, v in
+                                   ((p["u"], p["v"]), (p["u"] + p["w"], p["v"]),
+                                    (p["u"] + p["w"], p["v"] + p["h"]), (p["u"], p["v"] + p["h"])))]
             item["po_odstupech_m2"] = round(lay[auto]["volna_m2"], 1)
             if lat is not None and lon is not None:
                 for o, l in lay.items():
@@ -113,6 +119,12 @@ def main(src, dst):
         "souhrn": {"panely": n, "kwp": round(n * wp / 1000, 2)},
         "k_overeni": cfg.get("k_overeni", []) + auto_check,
         "stin_spocitan": lat is not None and lon is not None,
+        # for vynos.py: obstacles as prisms in the plan frame, drawing rotation, surroundings
+        "stin_prekazky": [{"nazev": "", "obrys": [[_r(cx + r * math.cos(k * math.pi / 8)),
+                                                   _r(cy + r * math.sin(k * math.pi / 8))] for k in range(16)],
+                           "z": _r(zt)} for cx, cy, r, _, zt in cylinders(roof, cfg["prekazky"])],
+        "rot": roof.rot,
+        "stin_okoli": cfg.get("stin_okoli", []),
         "dron": cfg.get("dron"),
         "okoli": cfg.get("okoli", []),
         "prostredi": cfg.get("prostredi", []),

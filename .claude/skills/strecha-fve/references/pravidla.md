@@ -110,7 +110,32 @@ Chimneys, masts, air terminals and antennas as vertical cylinders. Window 9:00 t
 minutes per panel rounded to 10. Heights are usually estimates from the photo: then
 they go into `k_overeni`. A panel in the drawing gets a red frame above 60 minutes in
 December. Long shade on a row: recommend optimizers or a separate MPPT, as advice in
-the plan, not as a price item.
+the plan, not as a price item. These minutes are for the plan; the loss in kWh over the whole
+year comes from `vynos.py` (Yield below).
+
+## Yield (vynos.py)
+
+kWh per year and month replace XY on the offer, always labelled odhad with its source line.
+- **PVGIS v5.3** (EU JRC, `PVcalc`) per plane: tilt, azimuth, 1 kWp, losses 14 %, terrain horizon
+  from PVGIS's elevation model (hills, not buildings or trees), SARAH3 radiation 2005 to 2023.
+  Times kWp of the panels on that plane. Responses cached in the job folder with their date, so a
+  deck rebuilt later shows the same numbers. Checked 7. 12. 2026: south 35°, Prague, 6,9 kWp gives
+  7 541 kWh, the value PVGIS returned that day.
+- **Shade, year-round** (`stin_rok.py`): sun every 15 minutes on the 6th, 15th and 24th of each
+  month, 3 × 3 points per panel, obstacles as vertical prisms (chimneys, vents, parapet, neighbours,
+  tree crowns). Per panel and month the share of beam light taken, weighted by clear-sky beam on
+  the panel; times the plane's beam share from PVGIS (`seriescalc` 2014 to 2023) = energy lost.
+  Cross-checked against the December minutes of `stin.py` on the pilot: within 5 minutes.
+- **Not in the model**, name it when the reader asks: diffuse light taken by near obstacles,
+  rows shading each other, the electrical effect of a partly shaded panel in a string (one shaded
+  cell can cost more than its area without optimizers), panel ageing. A panel losing over 5 % a year
+  goes to K ověření with the optimizer advice.
+- **Range**: the year-to-year spread from PVGIS (SD_y). Real systems also differ from PVGIS by the
+  inverter, soiling and snow: until klient z FVE's own production data are compared, say "odhad".
+- **Heights** of neighbours and trees are usually estimates (floors from the cadastre × about 3 m,
+  photos): `stin_okoli` with `zdroj`, and a zdroj with "odhad" goes to K ověření automatically.
+  Flat roofs: parapet height above the roof `atika_vyska` (default 0,3 m, odhad), panel low edge
+  0,15 m above the roof (orientačně).
 
 ## Lessons from the pilot
 

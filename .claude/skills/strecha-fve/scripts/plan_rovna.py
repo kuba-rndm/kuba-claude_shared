@@ -8,7 +8,7 @@ extra.json:
 {"nazev": "SVJ ...", "presnost": "výkresy DSP + satelit", "hypoteza": "text of the stop alert or ''",
  "rozmisteni": {"III": 20, "I": 40, "IV": 42},       panels per block in the proposed layout (even = E-W pairs)
  "doporuceni": "v2",                                  id of the recommended variant in bilance
- "vynos_kwh_kwp": 900,                               only without bilance: yield estimate per kWp (say odhad)
+ "vynos_kwh_kwp": 900,                               only without bilance: `bilance.vynos_kwh_kwp` from vynos.py (900 = offline odhad)
  "k_overeni": ["...", "..."]}
 
 Same look and confirmation mechanism as plan.py: publish with capabilities {"db": {}}, the
