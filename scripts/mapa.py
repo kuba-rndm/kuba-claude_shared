@@ -66,7 +66,7 @@ OWN_TOPICS = [
 # automatically with a prettified name under the center, so every repo has a cluster.
 OWN_REPOS = {}  # your own repos: {"folder": ("Name", "center")}
 CORE = {"kuba-claude", "osobni", "prace"}
-GENERATED = {"kuba-claude-sdilene"}  # built by export-sdileni.py, not a project of its own
+GENERATED = {"kuba-claude_shared"}  # built by export-sdileni.py, not a project of its own
 SKILL_HUBS = []  # (hub path, label, owner) filled by build(), written into Skilly.md
 SKILLY = os.path.join("kuba-claude", "_mapa", "Skilly")
 # Summary nodes: the same kind of information across repos. Topic name -> (summary node, one-line purpose).

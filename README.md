@@ -2,7 +2,7 @@
 
 Tohle je očištěná kopie živého systému pro práci s Claudem, který si postavil Kuba, designér a stratég na volné noze (značky, identita, komunikace). Ne hotový produkt, spíš dílna, ze které si vezmeš, co se ti hodí. Kopie se pravidelně přegenerovává z originálu, takže `git pull` stáhne novinky.
 
-**Jak začít:** naklonuj repo z GitHubu (`git clone <adresa repa>`) a otevři složku v Claude Code (desktop app nebo terminál). Claude při první session sám spustí `ONBOARDING.md`: zeptá se na pár věcí s klikacími odpověďmi a doporučí, čím začít. Jde to i bez Claude Code: připoj repo z GitHubu k projektu na claude.ai, nebo nahraj složku jako archiv; Claude onboarding začne sám podle `CLAUDE.md`.
+**Jak začít:** naklonuj repo z GitHubu (`git clone https://github.com/kuba-rndm/kuba-claude_shared`) a otevři složku v Claude Code (desktop app nebo terminál). Claude při první session sám spustí `ONBOARDING.md`: zeptá se na pár věcí s klikacími odpověďmi a doporučí, čím začít. Jde to i bez Claude Code: připoj repo z GitHubu k projektu na claude.ai, nebo nahraj složku jako archiv; Claude onboarding začne sám podle `CLAUDE.md`.
 
 Co se s tím dá dělat: `USE-CASES.md`.
 
@@ -29,7 +29,7 @@ Originál se každý pátek přegeneruje z toho, co jsme se za týden naučili; 
 - měsíčně: `python3 scripts/start-ctenare.py nastav mesicne`
 - vůbec: `python3 scripts/start-ctenare.py nastav vypnout`
 
-Své úpravy dělej klidně přímo v souborech; při konfliktu se aktualizace zastaví a Claude ti pomůže je sloučit. Chceš vlastní repo s vlastní historií? Udělej si fork nebo kopii a originál přidej jako `upstream` (`git remote add upstream <adresa repa>`), aktualizace pak jdou odtud.
+Své úpravy dělej klidně přímo v souborech; při konfliktu se aktualizace zastaví a Claude ti pomůže je sloučit. Chceš vlastní repo s vlastní historií? Udělej si fork nebo kopii a originál přidej jako `upstream` (`git remote add upstream https://github.com/kuba-rndm/kuba-claude_shared`), aktualizace pak jdou odtud.
 
 ## Tři úrovně, jak začít
 **1. Jen claude.ai (10 minut).** Vyber 2 až 3 skilly, třeba `writing-copy`, `brand-studio`, `prompt-architect`. Složku skillu zabal do zipu (složka na vrcholu zipu) a nahraj v Claude: Customize, Skills, plus, Upload. Pak normálně piš.

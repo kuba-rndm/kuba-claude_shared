@@ -11,7 +11,7 @@ Writes the result to ~/ja/git/.claude/broken-links.txt for the evening steward.
 import os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-SKIP_DIRS = {".git", "node_modules", "_mapa", "kuba-claude-sdilene", ".obsidian", "public", "Kuba von Git", "puvodni", "99 Archiv"}
+SKIP_DIRS = {".git", "node_modules", "_mapa", "kuba-claude_shared", ".obsidian", "public", "Kuba von Git", "puvodni", "99 Archiv"}
 SKIP_FILES = ("templates/", "claude-inventar.md", "/podklady/", "LOG.md", "04 Log/")  # templates use placeholders; snapshots and logs are history
 MD_LINK = re.compile(r"\[[^\]]*\]\(([^)\s]+)\)")
 WIKI = re.compile(r"\[\[([^\]|#]+)")

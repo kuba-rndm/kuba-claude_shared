@@ -4,6 +4,10 @@ Každý pátek nový export z originálu. Nejnovější nahoře.
 
 ## 2026-12-07
 
+- **upravené (3):** `README.md`, `scripts/kontrola-odkazu.py`, `scripts/mapa.py`
+
+## 2026-12-07
+
 - **upravené (29):** `.claude/skills/strecha-fve/SKILL.md`, `.claude/skills/strecha-fve/assets/canvas/Vyroba.dc.html`, `.claude/skills/strecha-fve/assets/nabidka/slides/navrh.html`, `.claude/skills/strecha-fve/assets/nabidka/slides/vyroba.html`, `.claude/skills/strecha-fve/references/nabidka-rozsirena-rd.md`, `.claude/skills/strecha-fve/references/nabidka-slidy.md`, `.claude/skills/strecha-fve/references/pravidla.md`, `.claude/skills/strecha-fve/references/rovna.md`, `.claude/skills/strecha-fve/references/zakazka.md`, `.claude/skills/strecha-fve/scripts/bilance.py`, `.claude/skills/strecha-fve/scripts/model_rd.py`, `.claude/skills/strecha-fve/scripts/plan_rovna.py` a dalších 17
 - **nové (3):** `.claude/skills/strecha-fve/scripts/pvgis.py`, `.claude/skills/strecha-fve/scripts/stin_rok.py`, `.claude/skills/strecha-fve/scripts/vynos.py`
 
