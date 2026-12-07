@@ -76,7 +76,8 @@ def hook():
     if onboarding_needed():
         msgs.append("ONBOARDING: this is the user's first session in this system (memory/ja.md is still "
                     "the template). Before anything else, greet them in one line and run ONBOARDING.md "
-                    "with them (all questions at once, clickable). Do not wait to be asked.")
+                    "with them (three steps: how you understand them, clickable questions, the questionnaire "
+                    "onboarding/dotaznik.html). Do not wait to be asked.")
     c = load()
     every = DAYS.get(c.get("rytmus"))
     last = c.get("posledni_kontrola")

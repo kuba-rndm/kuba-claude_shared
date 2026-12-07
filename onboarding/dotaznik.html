@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jak spolu budeme pracovat</title>
+<link rel="stylesheet" href="vzhled/zvyraznovac.css">
+<link rel="stylesheet" href="vzhled/cisty.css">
+<link rel="stylesheet" href="vzhled/vykres.css">
+<link rel="stylesheet" href="vzhled/vychozi.css">
+<style>
+  :root { --ink: #16171b; --ink-2: #5d626b; --line: #e3e1da; --bg: #f5f4f0; --sel: #16171b; --pick: #f6c431; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 400 13px/1.4 Inter, system-ui, -apple-system, sans-serif; }
+  .wrap { max-width: 1320px; margin: 0 auto; padding: 14px 20px 16px; }
+  header { display: flex; align-items: baseline; gap: 16px; margin-bottom: 10px; }
+  h1 { font-size: 22px; letter-spacing: -.02em; margin: 0; }
+  header p { margin: 0; color: var(--ink-2); }
+  header .prog { margin-left: auto; font-variant-numeric: tabular-nums; color: var(--ink-2); }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px 12px; }
+  .q { background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px 10px; }
+  .q h2 { font-size: 13.5px; margin: 0 0 6px; display: flex; gap: 8px; align-items: baseline; }
+  .q h2 small { font-weight: 400; color: var(--ink-2); font-size: 12px; }
+  .opts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+  .opt { min-width: 0; position: relative; border: 1px solid var(--line); border-radius: 5px; padding: 6px; cursor: pointer; background: #fff; text-align: left; font: inherit; color: inherit; }
+  .opt:hover { border-color: #b9b6ad; }
+  .opt[aria-pressed="true"] { border: 2px solid var(--sel); padding: 5px; }
+  .opt[aria-pressed="true"]::after { content: "✓"; position: absolute; top: 4px; right: 6px; font-weight: 700; }
+  .opt b { display: block; font-size: 12px; line-height: 1.2; }
+  .opt span.d { display: block; color: var(--ink-2); font-size: 11px; line-height: 1.25; margin-top: 2px; }
+  .pv { height: 58px; border-radius: 3px; background: #f3f2ee; margin-bottom: 5px; padding: 6px; overflow: hidden; font-size: 8.5px; line-height: 1.25; color: #333; }
+  /* mini mockups */
+  .bub { background: #fff; border: 1px solid #ddd; border-radius: 8px 8px 8px 2px; padding: 4px 6px; max-width: 95%; }
+  .bub + .bub { margin-top: 4px; }
+  .doc { background: #fff; border: 1px solid #ddd; width: 62%; height: 100%; margin: 0 auto; padding: 4px 6px; position: relative; }
+  .doc i, .ln { display: block; height: 3px; background: #ccc; border-radius: 2px; margin: 3px 0; }
+  .doc i.h, .ln.h { height: 5px; width: 55%; background: #555; }
+  .cm { position: absolute; right: -16px; top: 14px; background: var(--pick); border-radius: 6px 6px 6px 0; font-size: 8px; padding: 1px 4px; }
+  .btns { display: flex; gap: 4px; margin-top: 4px; }
+  .btns em { font-style: normal; border: 1px solid #999; border-radius: 3px; padding: 1px 5px; background: #fff; }
+  .btns em:first-child { background: #16171b; color: #fff; border-color: #16171b; }
+  .tl { display: flex; align-items: center; gap: 3px; height: 100%; }
+  .tl .s { width: 10px; height: 10px; border-radius: 50%; background: #16171b; flex: none; }
+  .tl .s.o { background: #fff; border: 1.5px solid #16171b; }
+  .tl .bar { flex: 1; height: 2px; background: #16171b; }
+  .tl .ck { font-size: 9px; }
+  .tiles3 { display: flex; gap: 3px; height: 100%; }
+  .tiles3 div { flex: 1; background: #fff; border: 1px solid #ddd; padding: 3px; }
+  .tiles3 div.on { border: 1.5px solid #16171b; }
+  /* kits */
+  .kits { margin-top: 10px; background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px 10px; }
+  .kits .opts { grid-template-columns: repeat(5, 1fr); }
+  .kitpv { height: 104px; overflow: hidden; contain: inline-size; border-radius: 3px; border: 1px solid #eee; margin-bottom: 5px; position: relative; }
+  .kitpv .scale { zoom: .36; padding: 22px 26px; width: 900px; min-height: 340px; }
+  .zoom { position: absolute; right: 4px; bottom: 4px; z-index: 2; font: 600 10.5px/1 Inter, sans-serif; background: #fff; border: 1px solid #bbb; border-radius: 3px; padding: 3px 6px; cursor: zoom-in; }
+  .own { display: none; gap: 6px; margin-top: 8px; align-items: center; }
+  .own.show { display: flex; }
+  .own .opt { padding: 5px 8px; flex: 1; }
+  .own .opt[aria-pressed="true"] { padding: 4px 7px; }
+  footer { display: flex; gap: 12px; align-items: stretch; margin-top: 10px; }
+  footer textarea { flex: 1; min-height: 38px; height: 38px; border: 1px solid var(--line); border-radius: 5px; padding: 6px 8px; font: inherit; resize: vertical; }
+  footer button { font: 700 13px Inter, sans-serif; background: var(--ink); color: #fff; border: 0; border-radius: 5px; padding: 0 18px; cursor: pointer; }
+  footer button:disabled { background: #aaa; cursor: default; }
+  #out { display: none; margin-top: 8px; background: #fff; border: 1px dashed #999; border-radius: 5px; padding: 8px 10px; white-space: pre-wrap; font: 12px/1.45 ui-monospace, Menlo, monospace; }
+  #out.show { display: block; }
+  /* lightbox */
+  .lb { position: fixed; inset: 0; background: rgba(20,20,20,.7); display: none; align-items: center; justify-content: center; z-index: 10; }
+  .lb.show { display: flex; }
+  .lb .box { width: min(980px, 94vw); max-height: 92vh; overflow: auto; background: #fff; border-radius: 6px; }
+  .lb .bar2 { display: flex; gap: 10px; align-items: center; padding: 8px 12px; border-bottom: 1px solid #ddd; font-weight: 700; position: sticky; top: 0; background: #fff; z-index: 1; }
+  .lb .bar2 button { font: 600 12px Inter, sans-serif; border: 1px solid #bbb; background: #fff; border-radius: 4px; padding: 4px 10px; cursor: pointer; }
+  .lb .bar2 .pick { background: var(--ink); color: #fff; border-color: var(--ink); margin-left: auto; }
+  .lb .full { padding: 36px 44px 44px; }
+  .demo { display: grid; gap: 22px; }
+  .demo .row2 { display: grid; grid-template-columns: 1.3fr 1fr; gap: 22px; }
+  .bars { display: grid; grid-template-columns: max-content 1fr max-content; gap: 6px 10px; align-items: center; font-size: 13px; }
+  .bars .tr { height: 10px; background: rgba(0,0,0,.07); }
+  .bars .tr i { display: block; height: 100%; }
+  @media (max-width: 1180px) { .grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 760px) { .grid { grid-template-columns: 1fr; } .kits .opts { grid-template-columns: repeat(2, 1fr); } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Jak spolu budeme pracovat</h1>
+    <p>Klikni na to, co ti sedí. Každá volba ukazuje, jak to pak vypadá. Asi 3 minuty, cokoli jde později změnit.</p>
+    <span class="prog" id="prog">0 / 7</span>
+  </header>
+
+  <div class="grid" id="qs"></div>
+
+  <section class="kits">
+    <div class="q" style="border:0;padding:0">
+      <h2>7. Vzhled stránek, které ti Claude dělá <small>dashboardy, přehledy, dokumenty; „Náhled“ ukáže celou stránku</small></h2>
+    </div>
+    <div class="opts" id="kits"></div>
+    <div class="own" id="own">
+      <span style="color:var(--ink-2);white-space:nowrap">Vlastní vzhled:</span>
+      <button class="opt" data-own="ted"><b>Teď v chatu</b><span class="d">3 až 4 otázky (nálada, písmo, barva, jedna reference), první kit hned</span></button>
+      <button class="opt" data-own="pozdeji"><b>Naplánovat na 10 minut</b><span class="d">obrázkový dotazník s rozhodováním mezi ukázkami, z něj tvůj kit</span></button>
+    </div>
+  </section>
+
+  <footer>
+    <textarea id="note" placeholder="Cokoli dalšího: co tě na AI štve, co chceš zkusit první, co mám vynechat…"></textarea>
+    <button id="done" disabled>Hotovo, zkopírovat odpovědi</button>
+  </footer>
+  <div id="out"></div>
+</div>
+
+<div class="lb" id="lb">
+  <div class="box">
+    <div class="bar2"><button id="prev">←</button><span id="lbname"></span><button id="next">→</button><button class="pick" id="lbpick">Vybrat tenhle</button><button id="close">Zavřít</button></div>
+    <div id="lbbody"></div>
+  </div>
+</div>
+
+<script>
+const Q = [
+  { id: "shrnuti", t: "1. Shrnutí po kusu práce", s: "kde chceš vidět, co se udělalo", o: [
+    { k: "Krátce v chatu", d: "tři řádky: co je hotovo, co je otevřené", pv: `<div class="bub"><b>Hotovo:</b> nabídka v2.</div><div class="bub"><b>Otevřené:</b> logo. Poslat?</div>` },
+    { k: "Do dokumentu", d: "v chatu jen odkaz, detail v dokumentu", pv: `<div class="doc"><i class="h"></i><i></i><i></i><i style="width:70%"></i><i></i></div>` },
+    { k: "Obojí", d: "chat na rychlý přehled, dokument na detail a historii", pv: `<div class="bub">Hotovo: nabídka v2. Detail ↓</div><div class="bub" style="display:flex;gap:4px;align-items:center"><span style="width:14px;height:17px;border:1px solid #999;background:#fff;display:inline-block"></span> Shrnutí týdne.doc</div>` } ] },
+  { id: "vystupy", t: "2. Kde mají být výstupy", s: "nabídka, plán, rešerše, přehled", o: [
+    { k: "Text v chatu", d: "nejrychlejší, ale zapadne mezi zprávami", pv: `<div class="bub"><b>## Plán</b><br>- krok 1: brief<br>- krok 2: 3 směry</div>` },
+    { k: "Claude Doc nebo artefakt", d: "stránka, kterou komentuješ, sdílíš a vracíš se k ní", pv: `<div class="doc"><i class="h"></i><i></i><i></i><i style="width:60%"></i><span class="cm">komentář</span></div>` },
+    { k: "Vlastní interaktivní stránka", d: "malá appka: dlaždice, filtry, klikání; jen kde se vyplatí", pv: `<div class="tiles3"><div class="on"><b style="font-size:13px">12</b><br>úkolů</div><div><b style="font-size:13px">3</b><br>čeká</div><div><b style="font-size:13px">85 %</b><br>hotovo</div></div>` } ] },
+  { id: "otazky", t: "3. Jak se tě mám ptát", s: "když potřebuju rozhodnutí", o: [
+    { k: "Textem", d: "otázka a doporučení, odpovíš vlastními slovy", pv: `<div class="bub">Nabídka na 2, nebo 3 varianty? Doporučuju 3, protože…</div>` },
+    { k: "Klikací tlačítka", d: "otázka s volbami, moje doporučení první", pv: `<div class="bub">Kolik variant nabídky?<div class="btns"><em>3 (doporučuju)</em><em>2</em><em>jinak</em></div></div>` },
+    { k: "Dotazník na víc věcí", d: "jako tenhle: víc rozhodnutí naráz, s ukázkami", pv: `<div class="tiles3"><div class="on"><i class="ln h"></i><i class="ln"></i></div><div><i class="ln h"></i><i class="ln"></i></div><div><i class="ln h"></i><i class="ln"></i></div></div>` } ] },
+  { id: "rytmus", t: "4. Rytmus práce", s: "jak často chceš do práce vstupovat", o: [
+    { k: "Velké kusy", d: "zadáš, já udělám celé a zkontroluju, ukážu hotové", pv: `<div class="tl"><span class="s"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span><span class="s"></span><span class="ck">✓</span></div>` },
+    { k: "Po krocích", d: "po každém kroku krátká kontrola, než jedu dál", pv: `<div class="tl"><span class="s"></span><span class="bar"></span><span class="ck">✓</span><span class="s o"></span><span class="bar"></span><span class="ck">✓</span><span class="s o"></span><span class="bar"></span><span class="ck">✓</span><span class="s"></span></div>` },
+    { k: "Podle rizika", d: "drobnosti sám, u věcí ven a velkých rozhodnutí se zastavím", pv: `<div class="tl"><span class="s"></span><span class="bar"></span><span class="bar"></span><span class="s o" style="border-color:#e5402f"></span><span class="ck" style="color:#e5402f">?</span><span class="bar"></span><span class="s"></span></div>` } ] },
+  { id: "delka", t: "5. Délka odpovědí", s: "v chatu", o: [
+    { k: "Telegraficky", d: "pár řádků, výsledek první", pv: `<div class="bub">Hotovo. 3 směry v plátně. Vyber jeden.</div>` },
+    { k: "Krátce se strukturou", d: "kolem 5 řádků, odrážky, rozhodnutí jako otázka", pv: `<div class="bub"><b>Hotovo:</b> 3 směry<br>• A klidný • B odvážný<br><b>Tip:</b> B. Který?</div>` },
+    { k: "Podrobně", d: "s důvody a souvislostmi, víc čtení", pv: `<div class="bub">Připravil jsem tři směry. První stojí na klidné typografii, protože…</div>` } ] },
+  { id: "varianty", t: "6. Návrhy a nápady", s: "texty, vizuály, řešení", o: [
+    { k: "Jedna nejlepší", d: "vyberu za tebe a řeknu proč", pv: `<div class="tiles3"><div class="on" style="flex:none;width:45%;margin:0 auto">A<br><small>můj tip</small></div></div>` },
+    { k: "3 až 5 vedle sebe", d: "skoro hotové varianty, vybíráš ty", pv: `<div class="tiles3"><div>A</div><div class="on">B<br><small>tip</small></div><div>C</div><div>D</div></div>` },
+    { k: "Podle fáze", d: "při hledání víc a syrově, při dodání jedna doladěná", pv: `<div class="tiles3"><div>a</div><div>b</div><div>c</div><span style="align-self:center">→</span><div class="on">B</div></div>` } ] },
+];
+const KITS = [
+  { id: "zvyraznovac", k: "Zvýrazňovač", d: "krémový papír, serif titulky, žlutý zvýrazňovač pod fakty, jedna barevná dlaždice" },
+  { id: "cisty", k: "Čistý", d: "bílá, jedno tučné písmo, vlasové linky, šedé zvýraznění; podle původního systému, zjednodušený" },
+  { id: "vykres", k: "Výkres", d: "technický výkres: mřížka, kóty u čísel, mono popisky, jedna signální oranžová" },
+  { id: "vychozi", k: "Výchozí", d: "co Claude dělá sám: systémové písmo, šedé karty, modrý akcent" },
+  { id: "vlastni", k: "Vlastní", d: "postavíme ti vlastní kit: hned v chatu, nebo 10minutovým dotazníkem" },
+];
+const ans = {}; let own = null;
+
+function demo(full) {
+  return `<div class="demo">
+    <div><h1 class="k-title"><span class="k-mark">Rezerva</span> vydrží 4,2 měsíce<span class="k-dot"></span></h1></div>
+    <p class="k-lead">Do šesti měsíců chybí <span class="k-hl">180 tisíc</span>. Největší položka je nájem ateliéru.</p>
+    <div class="k-tiles">
+      <div class="k-tile main"><span class="k-num">4,2</span><span class="k-label">měsíce rezervy</span></div>
+      <div class="k-tile"><span class="k-num">62k</span><span class="k-label">výdaje měsíčně</span></div>
+      <div class="k-tile"><span class="k-num">3</span><span class="k-label">otevřené faktury</span></div>
+    </div>
+    ${full ? `<div class="row2"><div class="k-card"><h2 class="k-section">Kam peníze jdou</h2>
+      <div class="bars" style="margin-top:12px">
+        <span>Nájem</span><span class="tr"><i style="width:80%;background:var(--accent, var(--c1))"></i></span><b>24k</b>
+        <span>Software</span><span class="tr"><i style="width:35%;background:var(--c2)"></i></span><b>9k</b>
+        <span>Jídlo</span><span class="tr"><i style="width:55%;background:var(--c3)"></i></span><b>15k</b>
+        <span>Ostatní</span><span class="tr"><i style="width:45%;background:var(--c5)"></i></span><b>14k</b></div></div>
+      <div class="k-card"><h2 class="k-section">Další krok</h2><p style="margin:10px 0 0">Poslat dvě faktury tento týden; rezerva pak vzroste na <span class="k-hl">4,9 měsíce</span>.</p></div></div>` : ``}
+  </div>`;
+}
+function ownPreview() {
+  return `<div style="height:100%;display:grid;place-items:center;text-align:center;font:600 30px/1.2 Inter,sans-serif;color:#444;background:repeating-linear-gradient(45deg,#f4f3ef 0 14px,#fff 14px 28px)">tvoje nálada,<br>písmo a barva</div>`;
+}
+function render() {
+  const qs = document.getElementById("qs");
+  qs.innerHTML = Q.map(q => `<div class="q"><h2>${q.t} <small>${q.s}</small></h2><div class="opts">${
+    q.o.map((o, i) => `<button class="opt" data-q="${q.id}" data-i="${i}" aria-pressed="false"><div class="pv">${o.pv}</div><b>${o.k}</b><span class="d">${o.d}</span></button>`).join("")
+  }</div></div>`).join("");
+  document.getElementById("kits").innerHTML = KITS.map((k, i) => `<button class="opt" data-q="vzhled" data-i="${i}" aria-pressed="false">
+    <div class="kitpv">${k.id === "vlastni" ? ownPreview() : `<div class="scale" data-kit="${k.id}">${demo(false)}</div>`}
+    ${k.id === "vlastni" ? "" : `<span class="zoom" data-zoom="${i}">Náhled</span>`}</div>
+    <b>${k.k}</b><span class="d">${k.d}</span></button>`).join("");
+}
+render();
+
+function choose(q, i) {
+  ans[q] = i;
+  document.querySelectorAll(`.opt[data-q="${q}"]`).forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.i === i)));
+  if (q === "vzhled") document.getElementById("own").classList.toggle("show", KITS[i].id === "vlastni");
+  update();
+}
+function update() {
+  const n = Object.keys(ans).length;
+  document.getElementById("prog").textContent = `${n} / 7`;
+  const ownOk = ans.vzhled === undefined || KITS[ans.vzhled].id !== "vlastni" || own;
+  document.getElementById("done").disabled = !(n === 7 && ownOk);
+}
+document.addEventListener("click", e => {
+  const z = e.target.closest("[data-zoom]");
+  if (z) { e.stopPropagation(); openLb(+z.dataset.zoom); return; }
+  const o = e.target.closest("[data-own]");
+  if (o) { own = o.dataset.own; document.querySelectorAll("[data-own]").forEach(b => b.setAttribute("aria-pressed", String(b === o))); update(); return; }
+  const b = e.target.closest(".opt[data-q]");
+  if (b) choose(b.dataset.q, +b.dataset.i);
+});
+
+// Lightbox with the full page in the chosen kit; arrows move between kits, Enter picks.
+const real = KITS.map((k, i) => i).filter(i => KITS[i].id !== "vlastni");
+let cur = 0;
+function openLb(i) { cur = real.indexOf(i); showLb(); document.getElementById("lb").classList.add("show"); }
+function showLb() {
+  const k = KITS[real[cur]];
+  document.getElementById("lbname").textContent = `${k.k}: ${k.d}`;
+  document.getElementById("lbbody").innerHTML = `<div class="full" data-kit="${k.id}">${demo(true)}</div>`;
+}
+function closeLb() { document.getElementById("lb").classList.remove("show"); }
+document.getElementById("prev").onclick = () => { cur = (cur + real.length - 1) % real.length; showLb(); };
+document.getElementById("next").onclick = () => { cur = (cur + 1) % real.length; showLb(); };
+document.getElementById("close").onclick = closeLb;
+document.getElementById("lbpick").onclick = () => { choose("vzhled", real[cur]); closeLb(); };
+document.getElementById("lb").onclick = e => { if (e.target.id === "lb") closeLb(); };
+document.addEventListener("keydown", e => {
+  if (!document.getElementById("lb").classList.contains("show")) return;
+  if (e.key === "Escape") closeLb();
+  if (e.key === "ArrowLeft") document.getElementById("prev").click();
+  if (e.key === "ArrowRight") document.getElementById("next").click();
+  if (e.key === "Enter") document.getElementById("lbpick").click();
+});
+
+document.getElementById("done").onclick = async () => {
+  const lines = ["Onboarding, krok 3 (dotazník):"];
+  Q.forEach(q => { const o = q.o[ans[q.id]]; lines.push(`- ${q.t.replace(/^\d+\. /, "")}: ${o.k} (${o.d})`); });
+  const k = KITS[ans.vzhled];
+  lines.push(`- Vzhled: ${k.k}` + (k.id === "vlastni" ? (own === "ted" ? ", postavit teď v chatu" : ", naplánovat 10minutový dotazník") : ` (onboarding/vzhled/${k.id}.css)`));
+  const note = document.getElementById("note").value.trim();
+  if (note) lines.push(`- Poznámka: ${note}`);
+  const text = lines.join("\n");
+  const out = document.getElementById("out");
+  let copied = false;
+  try { await navigator.clipboard.writeText(text); copied = true; } catch (e) {}
+  out.textContent = (copied ? "Zkopírováno. Vlož to do chatu s Claudem:\n\n" : "Zkopíruj tenhle text a vlož ho do chatu s Claudem:\n\n") + text;
+  out.classList.add("show");
+};
+</script>
+</body>
+</html>

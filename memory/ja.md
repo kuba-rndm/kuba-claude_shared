@@ -7,3 +7,13 @@ Nesenzitivní základ, který má Claude znát všude. Vyplň sám, krátce (5 a
 - **Život:** kolik máš času, co tě omezuje (děti, druhá práce).
 - **Jak přemýšlíš:** silné a slabé stránky; co musí systém vydržet (třeba špatný týden).
 - **Cíle (6 měsíců):** 2 až 4 věci, ke kterým má systém pomáhat.
+
+## Jak spolu pracujeme
+Vyplní se z dotazníku v onboardingu (`onboarding/dotaznik.html`), měnit jde kdykoli komentářem v chatu.
+- **Shrnutí po práci:** v chatu / v dokumentu / obojí
+- **Výstupy:** text v chatu / Claude Doc nebo artefakt / vlastní interaktivní stránka
+- **Otázky:** textem / klikací tlačítka / dotazník
+- **Rytmus:** velké kusy / po krocích / podle rizika
+- **Délka odpovědí:** telegraficky / krátce se strukturou / podrobně
+- **Návrhy:** jedna nejlepší / 3 až 5 variant / podle fáze
+- **Vzhled:** Zvýrazňovač / Čistý / Výkres / Výchozí / vlastní (`onboarding/vzhled/`)

@@ -4,6 +4,11 @@ Každý pátek nový export z originálu. Nejnovější nahoře.
 
 ## 2026-12-07
 
+- **upravené (5):** `CLAUDE.md`, `ONBOARDING.md`, `README.md`, `memory/ja.md`, `scripts/start-ctenare.py`
+- **nové (6):** `onboarding/dotaznik.html`, `onboarding/vzhled/README.md`, `onboarding/vzhled/cisty.css`, `onboarding/vzhled/vychozi.css`, `onboarding/vzhled/vykres.css`, `onboarding/vzhled/zvyraznovac.css`
+
+## 2026-12-07
+
 - **upravené (1):** `routines/README.md`
 
 ## 2026-12-07

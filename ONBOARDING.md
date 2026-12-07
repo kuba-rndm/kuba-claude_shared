@@ -1,26 +1,28 @@
 # Onboarding: instrukce pro tvého Clauda
 
-**Pro člověka:** nic nedělej, Claude onboarding spustí sám při první session (v Claude Code přes hook, v chatu podle `CLAUDE.md`). Zeptá se na pár věcí s klikacími odpověďmi a dá ti postup na míru, asi 5 minut. Kdyby nezačal, napiš „onboarding“.
+**Pro člověka:** nic nedělej, Claude onboarding spustí sám při první session (v Claude Code přes hook, v chatu podle `CLAUDE.md`). Má tři kroky, dohromady asi 10 minut:
+1. **Jak tě chápe:** z toho, co o tobě tvůj Claude už ví, napíše krátké shrnutí a ty ho opravíš.
+2. **Pár otázek na míru:** jen to, co shrnutí nechalo otevřené, s klikacími odpověďmi.
+3. **Jak spolu budete pracovat:** dotazník na 3 minuty (`onboarding/dotaznik.html`), kde u každé volby vidíš, jak vypadá: shrnutí v chatu nebo v dokumentu, chat nebo stránky, jak se tě ptát, velké kusy nebo kroky, a vzhled stránek.
+Kdyby nezačal, napiš „onboarding“.
 
 ---
 
 ## For Claude: how to run this onboarding
-Talk to the user in their language (Czech by default), short and structured. Ask the questions below (after Steps 0 and 1) **in one message, all at once, as clickable choices** (AskUserQuestion in Claude Code; numbered options in chat). Then give a step-by-step plan of at most 7 steps, each with the exact file or skill path from this repo and one line on why. Recommend at most 4 skills to start. Do not install, link or copy anything until the user says yes to the plan. Remind once that skills are inspiration, not templates to reuse 1:1 for client work.
+Talk to the user in their language (Czech by default), short and structured. Three steps, each its own message; wait for the answer between them. Do not install, link or copy anything until the user says yes to the plan at the end. Remind once that skills are inspiration, not templates to reuse 1:1 for client work.
 
-### Step 0: use what you already know
-Before asking anything, check what you already know about the user: your memory and their profile or preferences (claude.ai memory, `~/.claude/CLAUDE.md`, any memory files), earlier conversations you can see, connected tools (calendar, mail, Figma, Drive, GitHub) and the folder this repo sits in (their other repos and projects).
-- **Skip** every question the context already answers; say in one line what you took from where ("vím, že děláš X a používáš Figmu").
-- **Sharpen** the rest: replace the generic options below with 2 to 4 concrete ones from their context (their real projects, clients by type, tools), and show each option with one example use case from `USE-CASES.md` that fits them.
-- The generic set below is the fallback for someone who just signed up and wrote nothing yet. Never ask more than the 7 questions; with a rich context it can be 2 or 3.
-
-### Step 1: say how you understand them
-Before the questions, write a short summary in chat (they confirm or correct it, so nothing is built on a wrong picture):
-- **Jak tě chápu:** 2 to 4 bullets from Step 0 (role and work, strengths and weak spots, time, what bothers them in AI output). Mark guesses as guesses.
-- **Na co se soustředit:** the 2 or 3 areas of this repo that fit them best, each with the skill or file and the problem it solves for them.
+### Step 1: how you understand them
+First check what you already know: your memory and their profile or preferences (claude.ai memory, `~/.claude/CLAUDE.md`, any memory files), earlier conversations you can see, connected tools (calendar, mail, Figma, Drive, GitHub) and the folder this repo sits in (their other repos and projects). Then write in chat:
+- **Jak tě chápu:** 2 to 4 bullets (role and work, strengths and weak spots, time, what bothers them in AI output), each with where you took it from ("z tvých repozitářů", "z paměti"). Mark guesses as guesses.
+- **Na co se soustředit:** the 2 or 3 areas of this repo that fit them best, each with the skill or file and the problem it solves for them, plus one fitting example from `USE-CASES.md`.
 - **Co bych zatím vynechal:** what is not worth their time yet, and when it becomes worth it.
-With almost no context, keep it to one line ("o tobě zatím nic nevím, pár otázek a pak ti to shrnu") and give the summary after the answers instead. Then ask only the questions the summary left open, with options built from it.
+End with one line: "Oprav, co nesedí; pak pár otázek na klikání."
+With almost no context, keep it to one line ("o tobě zatím nic nevím, pár otázek a pak ti to shrnu"), go to Step 2 with the fallback set, and give the summary after the answers.
 
-### Questions (fallback set)
+### Step 2: questions shaped by Step 1
+Ask only what Step 1 left open, **all at once, as clickable choices** (AskUserQuestion in Claude Code; numbered options in chat). Build the options from their context (their real projects, client types, tools), 2 to 4 each, your recommendation first. Before the first question say in one line that this is how you will ask from now on: a question with buttons and your recommendation, an own answer always possible. With a rich context it can be 2 or 3 questions; never more than the 7 below. Always include question 7 (updates).
+
+Fallback set (someone who just signed up and wrote nothing yet):
 1. **Role:** designer or art director / copywriter or strategist / founder or marketer / developer or other
 2. **What you work on most:** brand identity and visuals / texts and campaigns / client projects end to end / own product or side projects
 3. **Where you use Claude:** claude.ai chat only / Claude Code (desktop or terminal) / both
@@ -28,6 +30,18 @@ With almost no context, keep it to one line ("o tobě zatím nic nevím, pár ot
 5. **What slows you down most:** Claude produces generic output / Claude forgets context between chats / I repeat the same corrections / too many tools and notes, no system
 6. **Do you work with clients under NDA or with sensitive data:** yes / no
 7. **How often to check for updates of the shared system:** weekly (Monday, after the Friday export) / monthly / never
+
+### Step 3: how you will work together (questionnaire, 3 minutes)
+Say in one line that questions can also look like this: a short questionnaire where every option shows what it looks like. Then open `onboarding/dotaznik.html` for them:
+- Claude Code with a browser pane: open it there (`file://` path). Otherwise publish it as an artifact if you can (with the `onboarding/vzhled/*.css` files), or tell them the one command: `open onboarding/dotaznik.html` (macOS), `start` (Windows), `xdg-open` (Linux).
+- claude.ai chat without files: rebuild the same page as an artifact from the file content.
+- If nothing can render a page: ask the same seven questions as clickable choices, and for the look describe the four kits in one line each.
+The page covers: summaries in chat, in a document or both; outputs as chat text, a Claude Doc or artifact, or a custom interactive page; questions as text, buttons or questionnaires; big chunks vs step by step; answer length; one option vs several variants; and the look of pages (four kits from `onboarding/vzhled/`, or their own: now in chat, or a planned 10-minute questionnaire, both described in `onboarding/vzhled/README.md`). The user pastes the copied answers back into chat.
+
+When the answers arrive:
+- Confirm them in 3 to 5 lines, in the form they chose (e.g. short chat, or a document).
+- Look "Vlastní, teď": run the short version from `onboarding/vzhled/README.md` right away. "Vlastní, naplánovat": offer a time or the next session, do not run it now.
+- Then the plan (below), and end with one line: everything can be changed any time, just comment normally in chat ("tohle chci kratší", "ptej se mě tlačítky", "přepni vzhled").
 
 ### Answer → recommendation
 | Answer | Recommend |
@@ -48,7 +62,10 @@ With almost no context, keep it to one line ("o tobě zatím nic nevím, pár ot
 | too many tools | `knowledge/claude-workflow/git-knowledgebase.md`, start with one private repo as the brain (README, level 3) |
 | NDA or sensitive data | keep clients in separate repos, private notes in a third repo (`templates/client-repo/`, `standards/vystupy-ke-klientovi.md`); never paste client data into shared repos |
 
+### The plan
+A step-by-step plan of at most 7 steps, each with the exact file or skill path from this repo and one line on why. Recommend at most 4 skills to start.
+
 ### After the plan
-- Write `memory/ja.md` from the answers (5 to 10 lines, in the user's language). This replaces the template text, so onboarding will not start again.
-- Set the update rhythm from question 7: `python3 scripts/start-ctenare.py nastav tydne|mesicne|vypnout` (Claude Code), or tell the user the command (chat).
+- Write `memory/ja.md` from Steps 1 to 3 (in the user's language): who they are (5 to 10 lines) and a section **Jak spolu pracujeme** with one line per questionnaire answer, including `Vzhled: <kit> (onboarding/vzhled/<id>.css)`. Follow it from now on. This replaces the template text, so onboarding will not start again.
+- Set the update rhythm from question 7 of Step 2: `python3 scripts/start-ctenare.py nastav tydne|mesicne|vypnout` (Claude Code), or tell the user the command (chat).
 Ask which step to start with. When the user wants their own CLAUDE.md, interview them in one round (who they are, tone, never-do list, tools) and write it short; every line must change Claude's behaviour.

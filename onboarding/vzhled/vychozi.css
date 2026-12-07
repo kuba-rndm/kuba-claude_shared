@@ -1,0 +1,18 @@
+/* Kit Výchozí: what Claude makes when nobody asks for a look. Neutral system font, soft grey
+   cards, rounded corners, one blue accent. Choose it if you do not care yet; you can switch later.
+   Use: <body data-kit="vychozi"> and the k-* classes. */
+[data-kit="vychozi"] {
+  --paper: #fafafa; --card: #fff; --ink: #1f2328; --ink-2: #636c76; --line: #e5e7eb; --accent: #2563eb;
+  --c2: #2563eb; --c3: #16a34a; --c4: #f59e0b; --c5: #9333ea;
+  background: var(--paper); color: var(--ink); font: 400 15px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+[data-kit="vychozi"] .k-title { font-size: 36px; font-weight: 700; line-height: 1.15; letter-spacing: -.01em; margin: 0; }
+[data-kit="vychozi"] .k-lead { font-size: 17px; color: var(--ink-2); margin: 0; }
+[data-kit="vychozi"] .k-section { font-size: 18px; font-weight: 600; margin: 0; }
+[data-kit="vychozi"] .k-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; }
+[data-kit="vychozi"] .k-tile { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; box-shadow: 0 1px 2px rgba(0,0,0,.05); }
+[data-kit="vychozi"] .k-tile.main { border-color: var(--accent); }
+[data-kit="vychozi"] .k-num { display: block; font-size: 32px; font-weight: 700; line-height: 1.1; }
+[data-kit="vychozi"] .k-label { font-size: 13px; color: var(--ink-2); }
+[data-kit="vychozi"] .k-hl { color: var(--accent); font-weight: 600; }
+[data-kit="vychozi"] .k-card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; }

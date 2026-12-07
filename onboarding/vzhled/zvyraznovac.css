@@ -1,0 +1,26 @@
+/* Kit Zvýrazňovač: warm paper, black ink, yellow highlighter, one coloured tile.
+   Playful in details, not in surfaces. Use: <body data-kit="zvyraznovac"> and the k-* classes.
+   Rules: max 3 highlights per page, only under a fact; one tilt (the word mark); one shadow (main tile). */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;650;700&family=Source+Serif+4:opsz,wght@8..60,700&display=swap");
+[data-kit="zvyraznovac"] {
+  --paper: #f7f4ec; --white: #fff; --ink: #15161a; --ink-2: #565a62; --line: #e9e4d8;
+  --accent: #f6c431; --alarm: #ee4b3b; --c2: #2753d8; --c3: #1fa463; --c4: #ff8a3d; --c5: #8b5cf6;
+  --serif: "Source Serif 4", Georgia, serif; --sans: Inter, system-ui, sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, monospace;
+  background: var(--paper); color: var(--ink); font: 400 15px/1.55 var(--sans);
+  font-variant-numeric: tabular-nums;
+}
+[data-kit="zvyraznovac"] .k-title { font: 700 52px/.95 var(--serif); letter-spacing: -.035em; margin: 0; }
+[data-kit="zvyraznovac"] .k-mark { display: inline-block; background: var(--accent); padding: 0 .12em .05em; border-radius: 2px; transform: rotate(-1.5deg); }
+[data-kit="zvyraznovac"] .k-dot::after { content: "."; color: var(--alarm); }
+[data-kit="zvyraznovac"] .k-lead { font: 500 19px/1.45 var(--sans); max-width: 60ch; margin: 0; }
+[data-kit="zvyraznovac"] .k-section { display: flex; align-items: center; gap: 10px; font: 700 12px/1.3 var(--mono); letter-spacing: .08em; text-transform: uppercase; margin: 0; }
+[data-kit="zvyraznovac"] .k-section::before { content: ""; width: 11px; height: 11px; background: var(--accent); }
+[data-kit="zvyraznovac"] .k-section::after { content: ""; flex: 1; height: 1px; background: var(--ink); }
+[data-kit="zvyraznovac"] .k-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 14px; }
+[data-kit="zvyraznovac"] .k-tile { padding: 12px 14px; background: var(--white); border-radius: 6px; border: 1px solid var(--line); }
+[data-kit="zvyraznovac"] .k-tile.main { border: 2px solid var(--ink); background: color-mix(in srgb, var(--accent) 14%, var(--white)); box-shadow: 4px 4px 0 var(--accent); }
+[data-kit="zvyraznovac"] .k-num { display: block; font: 700 40px/1 var(--mono); letter-spacing: -.04em; }
+[data-kit="zvyraznovac"] .k-label { font: 600 10.5px/1.3 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-2); }
+[data-kit="zvyraznovac"] .k-hl { font-weight: 700; background: linear-gradient(transparent 55%, var(--accent) 55%, var(--accent) 92%, transparent 92%); padding: 0 2px; }
+[data-kit="zvyraznovac"] .k-card { background: var(--white); border: 1px solid var(--line); border-radius: 6px; padding: 18px 20px; }

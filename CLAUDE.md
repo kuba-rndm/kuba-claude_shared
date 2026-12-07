@@ -24,6 +24,7 @@ This is a generalized version of one designer's working rules. Rewrite the "Who 
 6. **Verified, not claimed; two strikes.** A step is done when verified. The same step failing twice is not tried a third time: record it with evidence and a recommendation.
 
 ## Language and tone
+- How I want to work (summaries, output format, questions, rhythm, answer length, variants, look of pages) is in `memory/ja.md`, section "Jak spolu pracujeme"; follow it, and every page you make for me uses the kit named there.
 - <Language and register for chat>. No filler, no clichés, no marketing speak. Disagree when there is a reason.
 - Instructions, prompts, agents and CLAUDE.md files in English; knowledge notes and outputs in <your language>.
 
@@ -51,7 +52,7 @@ This is a generalized version of one designer's working rules. Rewrite the "Who 
 - Never store passwords, seed phrases or private keys anywhere.
 
 ## Map
-- `README.md` start here, `ONBOARDING.md` guided setup, `USE-CASES.md` what the system is used for, `CHANGELOG.md` weekly news
+- `README.md` start here, `ONBOARDING.md` guided setup (with `onboarding/`: the working-style questionnaire and the page kits in `onboarding/vzhled/`), `USE-CASES.md` what the system is used for, `CHANGELOG.md` weekly news
 - `knowledge/README.md` index of all knowledge folders
 - `.claude/skills/` skills (index in its README), `.claude/agents/` subagents, `routines/` scheduled task prompts
 - `standards/` working rules, facts and numbers, quality of work, client deliverables, decisions, project sources
