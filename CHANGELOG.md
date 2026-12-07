@@ -4,6 +4,10 @@ Každý pátek nový export z originálu. Nejnovější nahoře.
 
 ## 2026-12-07
 
+- **upravené (3):** `ONBOARDING.md`, `onboarding/dotaznik.html`, `onboarding/vzhled/README.md`
+
+## 2026-12-07
+
 - **upravené (3):** `ONBOARDING.md`, `onboarding/vlastni-vzhled.html`, `onboarding/vzhled/README.md`
 
 ## 2026-12-07

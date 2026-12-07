@@ -143,6 +143,8 @@
           kit("cisty", "Čistý", "Bílá, jedno tučné písmo, vlasové linky, šedé zvýraznění."),
           kit("vykres", "Výkres", "Pauzák s tečkovou mřížkou, tužka, kóty u čísel, jedna červená."),
           kit("vychozi", "Výchozí", "Co Claude dělá sám: systémové písmo, šedé karty, modrý akcent."),
+          { label: "Mám vlastní kit", popis: "Design systém nebo brand manuál, který už používáš; Claude se zeptá, kde je.", kod: "existujici",
+            ukazka: `<div class="own2"><div class="bub">Kde máš svůj kit? Odkaz na design systém, Figmu nebo složku s manuálem.</div><div class="docm"><i></i>Tvůj design systém</div><div class="bub">Použiju ho na všechny stránky, výběr vzhledu přeskočíme.</div></div>` },
           { label: "Vlastní, teď v chatu", popis: "3 až 4 otázky (nálada, písmo, barva, reference) a první verze hned.", kod: "vlastni-ted",
             ukazka: `<div class="own2"><div class="bub">Jakou náladu? Hravou, klidnou, technickou?</div><div class="btns"><span>Klidná</span><span>Hravá</span><span>Technická</span></div><div class="bub">Písmo a barva? Klidně pošli web, který se ti líbí.</div><div class="docm"><i></i>Tvůj kit, první verze</div></div>` },
           { label: "Vlastní, dotazník na 10 minut", popis: "Hodnotíš ukázky nálad, písem a barev; Claude z toho složí 2 až 3 kity.", kod: "vlastni-dotaznik",
