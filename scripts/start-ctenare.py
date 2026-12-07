@@ -15,8 +15,14 @@ The original is exported every Friday; a weekly rhythm picks it up on Monday.
 Updates come from the remote `upstream` if you added it (your own fork or copy),
 otherwise from `origin` (a plain clone). Your own files are never overwritten
 silently: on a conflict the merge is aborted and the files are listed.
+
+Only exports are trusted: a new commit counts as an export when its subject is
+"Export YYYY-MM-DD" and its author is the same as the last export you already
+have. Anything else (someone with write access pushed by mistake) is flagged
+and `stahni` refuses it unless you add `--i-cizi` after looking at it.
 """
 import datetime as dt
+import re
 import json
 import subprocess
 import sys
@@ -49,6 +55,31 @@ def remote():
     _, out, _ = git("remote")
     names = out.split()
     return "upstream" if "upstream" in names else ("origin" if "origin" in names else None)
+
+
+EXPORT_RE = re.compile(r"^Export \d{4}-\d{2}-\d{2}$")
+
+
+def export_author():
+    """Author email of the newest export already in HEAD (trust on first use)."""
+    _, out, _ = git("log", "--format=%ae%x09%s", "-200", "HEAD")
+    for line in out.splitlines():
+        email, _, subj = line.partition("\t")
+        if EXPORT_RE.match(subj):
+            return email
+    return None
+
+
+def foreign(rem, branch):
+    """New commits on the remote that are not exports: list of 'hash author: subject'."""
+    trusted = export_author()
+    _, out, _ = git("log", "--format=%h%x09%ae%x09%s", f"HEAD..{rem}/{branch}")
+    bad = []
+    for line in out.splitlines():
+        h, email, subj = (line.split("\t") + ["", ""])[:3]
+        if not (EXPORT_RE.match(subj) and (trusted is None or email == trusted)):
+            bad.append(f"{h} {email}: {subj}")
+    return bad
 
 
 def new_commits():
@@ -86,7 +117,13 @@ def hook():
         res = new_commits()
         c["posledni_kontrola"] = dt.date.today().isoformat()
         save(c)
-        if res and res[2]:
+        bad = foreign(res[0], res[1]) if res and res[2] else []
+        if bad:
+            msgs.append(f"POZOR, AKTUALIZACE: {len(bad)} new commit(s) on {res[0]} are not exports of the shared "
+                        "system (someone with write access pushed them, maybe by mistake): " + "; ".join(bad[:5]) +
+                        ". Tell the user in one line, show what changed (`git log -p HEAD.." + f"{res[0]}/{res[1]}`" +
+                        "), and do not pull them; `stahni` refuses them unless the user explicitly wants them.")
+        elif res and res[2]:
             msgs.append(f"AKTUALIZACE: the shared system has {len(res[2])} new export(s) on {res[0]}. "
                         "Tell the user in one line, show the newest section of CHANGELOG.md from "
                         f"`git show {res[0]}/{res[1]}:CHANGELOG.md`, and offer to run "
@@ -103,6 +140,8 @@ def stav():
         print("Vzdálené repo nedostupné (chybí origin/upstream nebo síť).")
     else:
         print(f"Nové exporty na {res[0]}: {len(res[2])}" + "".join(f"\n  - {s}" for s in res[2]))
+        for b in foreign(res[0], res[1]):
+            print(f"  POZOR, není export: {b}")
 
 
 def nastav(v):
@@ -114,7 +153,7 @@ def nastav(v):
     print(f"Rytmus aktualizací: {v}")
 
 
-def stahni():
+def stahni(allow_foreign=False):
     res = new_commits()
     if not res:
         sys.exit("Nelze zjistit nové verze (chybí origin/upstream nebo síť).")
@@ -122,6 +161,10 @@ def stahni():
     if not commits:
         print("Máš aktuální verzi.")
         return
+    bad = foreign(rem, branch)
+    if bad and not allow_foreign:
+        sys.exit("Nestahuju: tyhle nové commity nejsou exporty sdíleného systému:\n  " + "\n  ".join(bad) +
+                 f"\nPodívej se na ně (git log -p HEAD..{rem}/{branch}). Chceš je i tak: stahni --i-cizi.")
     code, out, err = git("merge", "--no-edit", f"{rem}/{branch}", timeout=60)
     if code:
         _, conflicts, _ = git("diff", "--name-only", "--diff-filter=U")
@@ -144,6 +187,6 @@ if __name__ == "__main__":
     elif a[:1] == ["nastav"] and len(a) == 2:
         nastav(a[1])
     elif a[:1] == ["stahni"]:
-        stahni()
+        stahni("--i-cizi" in a)
     else:
         print(__doc__)
