@@ -1,5 +1,5 @@
 ---
-zdroj: x.com/zabar/following (načteno v prohlížeči 30. 11. 2026), posty jednotlivých účtů
+zdroj: seznam sledovaných účtů (načteno v prohlížeči 30. 11. 2026), posty jednotlivých účtů
 jistota: nízká
 aktualizovano: 2026-11-30
 ---
@@ -7,7 +7,7 @@ aktualizovano: 2026-11-30
 # X: designéři, které Kuba sleduje
 
 ## Čísla a omezení
-- Kuba (@zabar) sleduje 551 účtů. Načetl jsem 547 (X stránkování se zastavilo). Víc než 300, takže jsem bral účty, jejichž bio obsahuje design, brand, typo, motion, UI, studio, developer apod. (253 shod), zbytek nevidím jmenovitě. Může tedy chybět designér s prázdným nebo neobvyklým bio.
+- Kuba sleduje 551 účtů. Načetl jsem 547 (X stránkování se zastavilo). Víc než 300, takže jsem bral účty, jejichž bio obsahuje design, brand, typo, motion, UI, studio, developer apod. (253 shod), zbytek nevidím jmenovitě. Může tedy chybět designér s prázdným nebo neobvyklým bio.
 - Z toho cca 55 designérů nebo nástrojářů (české i zahraniční). Výběr níže.
 - Profil X ukáže jen asi 6 až 10 posledních postů (např. Riyvir 7). Hlouběji než 50 až 100 postů jsem se nedostal. Obrázky a videa jsem nečetl pixelově, jen text, počty médií a alt texty. U těchto účtů jsou proto vizuální popisy neúplné.
 - 30. 11. 2026 je datum čtení. Soubory s výpisky: viz odkazy níže.

@@ -4,6 +4,11 @@ Každý pátek nový export z originálu. Nejnovější nahoře.
 
 ## 2026-12-08
 
+- **upravené (4):** `.claude/skills/strecha-fve/assets/nabidka/slides/cena.html`, `knowledge/nastroje/Motion/Remotion skills.md`, `knowledge/remeslo/3d.md`, `"knowledge/vypisky/X sledovan\303\255 design\303\251\305\231i, p\305\231ehled (2026-11-30).md"`
+- **odebrané (1):** `knowledge/nastroje/Obsidian/Obsidian markdown cheatsheet.md`
+
+## 2026-12-08
+
 - **upravené (6):** `USE-CASES.md`, `knowledge/branding/README.md`, `knowledge/pasti.md`, `knowledge/pasti/texty-nabidky-a-dokumenty.md`, `workflows/kickoff.md`, `workflows/start-spoluprace.md`
 
 ## 2026-12-08

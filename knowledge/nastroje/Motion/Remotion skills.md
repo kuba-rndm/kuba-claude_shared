@@ -22,7 +22,7 @@ aktualizovano: 2026-11-02
 - Kopie na agregátorech (claudskills, affaan-m/ecc) jsou třetí strany, nepoužívat.
 
 ## Licence
-- Zdarma: jednotlivec, firma do 3 zaměstnanců, nezisk, zkoušení. Já jako OSVČ: zdarma.
+- Zdarma: jednotlivec, firma do 3 zaměstnanců, nezisk, zkoušení. Pro freelancera: zdarma.
 - Company License nad 3 zaměstnance. Ověřit, kdyby render šel přes kreativní agentura nebo designové studio.
 - Nečteno: FAQ na remotion.pro/faq (freelancer dodávající klientovi), změny v Remotion 5.0. Přečíst před první klientskou dodávkou.
 
