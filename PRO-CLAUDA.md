@@ -9,6 +9,8 @@ Začni `ONBOARDING.md` (jak vést uživatele) a `README.md`.
 - [README.md](https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/README.md)
 - [ONBOARDING.md](https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/ONBOARDING.md)
 - [CLAUDE.md](https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/CLAUDE.md)
+- [.claude/settings.json](https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/.claude/settings.json)
+- [scripts/start-ctenare.py](https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/scripts/start-ctenare.py)
 - [JAK-TO-FUNGUJE.md](https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/JAK-TO-FUNGUJE.md)
 - [USE-CASES.md](https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/USE-CASES.md)
 - [ZPETNA-VAZBA.md](https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/ZPETNA-VAZBA.md)

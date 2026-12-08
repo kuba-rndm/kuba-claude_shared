@@ -4,6 +4,10 @@ Každý pátek nový export z originálu. Nejnovější nahoře.
 
 ## 2026-12-08
 
+- **odebrané (2):** `PRO-CLAUDA.md`, `SOUBORY.txt`
+
+## 2026-12-08
+
 - **upravené (5):** `CLAUDE.md`, `ONBOARDING.md`, `README.md`, `scripts/autosync.sh`, `templates/denni-session.md`
 
 ## 2026-12-08
