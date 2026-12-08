@@ -19,6 +19,8 @@ Co se s tím dá dělat: `USE-CASES.md`.
 > **Inspirace, ne šablona na klienta.** Skilly a ukázky vznikly na skutečných zakázkách. Používej je, ale ne 1:1: nevyměň jen logo a barvy a nedělej totéž pro jiného klienta. Vezmi střeva (proces, postup, kontroly) a udělej vlastní vizuál a vlastní řešení.
 
 ## Co je co (dům se skřítky)
+Celý systém jako ilustrovaná pohádka v kyanotypii, nebo technicky se stejnými kapitolami a diagramem: https://claude.ai/artifact/1FbVq7yowdeCYZnueShN9J (přepínač Skřítci a Technicky nahoře). Technický popis s diagramem je i tady v repu: `JAK-TO-FUNGUJE.md`.
+
 - **Skilly** (`.claude/skills/`): skřítci s jednou specialitou. Claude si skill otevře sám, když úkol sedí na jeho popis. Nejcennější část, funguje i bez zbytku.
 - **CLAUDE.md**: domácí řád, který Claude čte vždy. Tady je obecný vzor, přepiš si ho na sebe.
 - **standards/**: laťka a pravidla spolupráce (jak mluvit, jak ověřovat fakta, jak nedělat polotovary). Soubor `spoluprace-s-kubou.md` je ukázka, jak vypadají pravidla psaná pro jednoho konkrétního člověka.

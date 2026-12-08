@@ -2,6 +2,31 @@
 
 Každý pátek nový export z originálu. Nejnovější nahoře.
 
+## 2026-12-08
+
+Mimořádný export (do pátku 11. 12. jdou novinky průběžně, pak zase jednou týdně).
+
+**Jak systém funguje, jako pohádka i technicky**
+- Ilustrovaná pohádka o domě se skřítky (kyanotypie) a stejné kapitoly technicky s diagramem, přepínač nahoře: odkaz v `README.md`, sekce „Co je co“.
+- `JAK-TO-FUNGUJE.md`: diagram zapojení (složky, hooky, skilly, rutiny), tabulka pohádka, skutečnost a co z toho máš ve své kopii.
+
+**Onboarding**
+- Na začátku se Claude zeptá, jestli si chceš přečíst, o čem to je (pohádka, technicky, nebo teď ne); na konci napíše pár řádků „Co z domu platí pro tebe“ podle tvých odpovědí (`ONBOARDING.md`, krok 0 a závěr).
+- Ať nečekáš: dotazník a stránky, které onboarding na konci potřebuje, začne Claude chystat na pozadí už během otázek (`ONBOARDING.md`, „Keep the user from waiting“).
+
+**Práce na projektech**
+- Smyčka tvůrce a kritika doplněná o poučení z ostrých běhů: ladit jen schválený směr, rubrika ANO/NE, po třech kolech bez pohybu návrh místo dalšího kola, závěr vždy čerstvý kritik (`workflows/smycka-na-projektu.md`).
+- Anti-slop v copy: krátké úderné věty ano, „X, ne Y“ jen se skutečným důvodem, neškrtat naslepo (`.claude/skills/writing-copy/references/anti-slop.md`, `knowledge/remeslo/ai-znaky-v-prispevcich.md`).
+- Gemini jako oponent jde výchozím kanálem přes prohlížeč (`.claude/skills/gemini-oponent/SKILL.md`).
+
+**Know-how**
+- Knihovna referencí rozšířená: videa o Claude Design, portfolia, postupy s AI nástroji a souhrn poznatků (`knowledge/reference/`).
+- Kontext a modely: vyhodnocení, jestli se vyplatí menší okno kontextu (`knowledge/claude-workflow/Modely, effort, prompty a kontext.md`).
+- Nová past: hromadné třídění fotek patří do subagenta, hlavní rozhovor dostane jen výsledek (`knowledge/pasti/system-a-nastroje.md`).
+
+- **upravené (18):** `.claude/skills/gemini-oponent/SKILL.md`, `.claude/skills/writing-copy/references/anti-slop.md`, `CLAUDE.md`, `ONBOARDING.md`, `README.md`, `knowledge/claude-workflow/Modely, effort, prompty a kontext.md`, `knowledge/reference/ai-design-nastroje-a-postupy.md`, `knowledge/reference/claude-design-videa.md`, `knowledge/reference/portfolia-a-profily.md`, `knowledge/reference/poznatky.md`, `knowledge/remeslo/ai-znaky-v-prispevcich.md`, `knowledge/z-praxe-apple-notes/good-enough.md` a dalších 6
+- **nové (1):** `JAK-TO-FUNGUJE.md`
+
 ## 2026-12-07
 
 - **upravené (11):** `.claude/skills/writing-copy/references/anti-slop.md`, `knowledge/README.md`, `knowledge/branding/ai-v-brandingu.md`, `knowledge/branding/brand-soubory-pro-ai.md`, `knowledge/pasti/system-a-nastroje.md`, `knowledge/remeslo/README.md`, `knowledge/remeslo/motion.md`, `knowledge/remeslo/svycarsky-grid-fotokniha.md`, `knowledge/vypisky/README.md`, `routines/strycek-zalozky.md`, `templates/denni-session.md`

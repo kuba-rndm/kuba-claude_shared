@@ -11,7 +11,7 @@ description: Runs Gemini as an independent second writer and critic on Kuba's co
 Purpose: a second model that did not see Claude's draft writes its own version first, so the comparison is real. Then it improves Claude's draft. Claude decides the final text and keeps the facts.
 
 ## Access
-- `gemini` CLI is installed but usually not logged in (`gemini -p` fails with "Please set an Auth method"). Then use gemini.google.com in the built-in browser pane, where Kuba is signed in. Insert text with `document.execCommand('insertText', …)` into `rich-textarea .ql-editor` and press Return; read the answer from the last `model-response` element (wait 30 to 60 s; `get_page_text` may show only the first line while streaming).
+- Use gemini.google.com in the built-in browser pane, where Kuba is signed in; this is the default (Kuba, 8. 12. 2026: "používej prohlížeč"). Do not ask him to log in to the `gemini` CLI: for personal Google accounts that path is dead (8. 12. 2026, CLI v0.72.1 after a successful Google login: "This client is no longer supported for Gemini Code Assist for individuals … migrate to Antigravity"). The only other route would be a Gemini API key; do not push it. Insert text with `document.execCommand('insertText', …)` into `rich-textarea .ql-editor` and press Return; read the answer from the last `model-response` element (wait 30 to 60 s; `get_page_text` may show only the first line while streaming).
 
 ## Run
 1. **Brief file first.** Write `<project>/…/gemini-brief.md`: the goal, audience, tone (Kuba's voice, Czech rules: no en or em dashes, short, plain), the hard facts as data, what to write (structure, lengths), "nic nevymýšlej". No current draft in it.

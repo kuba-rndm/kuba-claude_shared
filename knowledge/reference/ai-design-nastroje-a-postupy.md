@@ -2,7 +2,7 @@
 tema: AI v designu, nástroje, skilly a postupy z Kubových záložek (co z nich brát a co ne)
 zdroj: "Kubovy záložky a lajky na X, IG, Threads a YouTube, procházeno 7. 12. 2026; odkazované weby a repa přečtené"
 jistota: nízká až střední (nevyzkoušené, pokud není řečeno jinak)
-aktualizovano: 2026-12-07
+aktualizovano: 2026-12-08
 ---
 
 # AI design: nástroje, skilly, postupy
@@ -22,6 +22,7 @@ Legenda a jak používat: [README](README.md). Starší položky (do 3. 12.) v `
 - **Ben South, Gestalt** https://x.com/bnj/status/2128237377483350340 (X, 2. 12. 2026, 1 M zhlédnutí) · `#model #design` · „Designový model postavený na kreativitě, ne kódu“: promyslí design, prozkoumá a řídí kódovací modely; 12 hodin živě navrhoval nápady z komentářů. Benchmark, ve kterém vyhrál, je od jeho vlastní firmy (komunitní poznámka). **Vzít:** sledovat, zda se dostane ven. **Nebrat:** tvrzení o výsledcích nezávisle neověřená.
 
 ## Nástroje a knihovny
+- **Galerie referencí po sekcích webu a značky** (z videa Jacka Robertse, [claude-design-videa.md](claude-design-videa.md)): deck.gallery (decky), rebrand.gallery (identity), logosystem.co (loga), visualjournal.it (kampaně), Fonts In Use (font v reálném projektu, pak nejbližší volný), navbar.gallery, footer.design, cta.gallery, 404s.design, 60fps.design a LottieFiles (motion), Mobbin (aplikace), Savee (plakáty). `#reference #galerie`
 - **obsidianui.dev** (X, 6. 12. 2026, 5,4 tis. záložek) · open-source React komponenty s animací (Tailwind, Motion, GSAP, WebGL), kód se kopíruje do projektu, MIT. Pro web klienta v Claude Code, ne pro identitu.
 - **doop.design** (X, 1. 11. 2026) · AI plátno, agenti navrhují HTML na nekonečném plátně, MCP pro Claude Code (`claude mcp add --transport http doop https://doop.design/mcp`), import Figmy a PSD, self-host, AGPL-3.0, hostovaný plán zdarma. Alternativa k Paper, neověřeno.
 - **ARC, project files pod CC** https://x.com/arc4g/status/2119906535031685124 (X, 9. 11. 2026) · 119 Blender projektů a 152 videí 2019 až 2024 (7,7 GB) na arc.art/dataset, CC BY-NC 4.0. Studijní materiál pro 3D a motion (`../remeslo/3d.md`); komerčně jen se svolením.

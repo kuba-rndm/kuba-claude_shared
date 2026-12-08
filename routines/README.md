@@ -20,7 +20,7 @@ stav: aktivní | pozastaveno | test
 Každá úloha na konci zapíše lísteček `~/ja/git/.claude/routine-status/<id>` (`RRRR-MM-DD HH:MM OK|FAILED|BLOCKED <věta>`); hlídač při startu session ohlásí selhání a správce, který 2 dny nezapsal. Dlouhé běhy vedou stav podle `templates/stav-behu.md`.
 | Úloha | Kdy | Co dělá |
 |---|---|---|
-| denni-session-rano | denně 7:30 (spouští kolem 7:42) | ranní kontrola: připraví den, založí týdenní sekci v sidebaru a dá Kubovi prompt na hlavní session „[Den] DD/MM/YY - #1“ do ní (plánovaný běh nejde přesunout do sekce ani zakládat sessions), podle `templates/denni-session.md`; model z výchozího nastavení (Opus) |
+| denni-session-rano | denně 7:30 (spouští kolem 7:42) | ranní kontrola: připraví den, založí týdenní sekci v sidebaru a dá Kubovi prompt na hlavní session „[Den] DD/MM/YY“ do ní (plánovaný běh nejde přesunout do sekce ani zakládat sessions), podle `templates/denni-session.md`; model z výchozího nastavení (Opus) |
 | kubova-herna-rano | denně 6:30 | fronta herny, karty z úkolů, novinky, učení; sync úkolů git a artefakt, Top 5 |
 | kubova-herna-sync | denně 12:30 a 18:30 | fronta herny a srovnání karet se stavem úkolů |
 | tydenni-export-sdilene | pá 15:00 | sdílená kopie kuba-claude: novinky týdne, export, nezávislá kontrola, push; zadání `routines/tydenni-export.md` |

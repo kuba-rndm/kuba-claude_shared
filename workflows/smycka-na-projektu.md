@@ -1,8 +1,8 @@
 ---
 tema: Dlouhá smyčka na projektu nebo značce (agenti pracují hodiny v kolech, tvorba, kritika, oprava)
 zdroj: AMAP-ML/LongHorizon-Harness a Anthropic „Effective harnesses for long-running agents“ (27. 11. 2026), čtyři noční běhy na food klientovi (`knowledge/prace/Agentní běh s kritiky (šablona promptu).md`), `workflows/kontrola-agenty.md`; Kuba, 27. 11. 2026 („hlavně pro práci na projektech a brandech, chci, aby agenti pracovali dlouho a ve smyčkách“)
-jistota: střední (kostra z ověřených běhů a harnessu, v téhle podobě zatím neběžela)
-aktualizovano: 2026-11-27
+jistota: střední (kostra z ověřených běhů a harnessu; v téhle podobě dva běhy 5. 12. 2026)
+aktualizovano: 2026-12-08
 ---
 
 # Smyčka na projektu
@@ -37,6 +37,13 @@ Podle `standards/kvalita-prace.md` a `memory/kalibrace.md`:
 - Na nic se během běhu neptá. Všechno, co je jeho (vkus, strategie, nic nejde ven), se sbírá do „Rozhodnutí pro Kubu“: nejvýš 3 až 6 bodů, u každého doporučení.
 - Pokyn, který Kuba pošle během běhu (v konverzaci nebo jako soubor `pokyny.md` ve složce běhu), převezme nejbližší kolo a zapíše ho do rozhodnutí.
 - Ranní výstup: verdikt v první větě, tabulka skóre po kolech, co výstup vynechal nebo zkreslil proti podkladům, menšinové zprávy kritiků, rozhodnutí pro Kubu, odkaz na výstup.
+
+## Poučení z prvních dvou běhů (5. 12. 2026: Hradní hra, pohádka)
+- **Doladit jen na schváleném směru.** Pohádka: 4 kola leštila styl riso, který Kuba nepotvrdil (skóre 6 → 8, plató); pak zvolil linoryt a 7. 12. odmítl i ten jako vykradenou dětskou knihu. Bez Kubova ano ke směru pusť Střílet (široké směry, polovina mimo žánr) a směr dej do „Rozhodnutí pro Kubu“, ne do smyčky.
+- **Kritik hodnotí i směr, ne jen řemeslo uvnitř.** Do briefu kritika dej vzorce z `memory/kalibrace.md` (klišé oboru, „vypadá jako existující kniha nebo značka“); zamčený styl jinak nikdo nezpochybní.
+- **Tři kola FIX bez pohybu = problém návrhu, ne ladění.** Hra: skóre 5 až 6,25, žádný PASS; zbylé nálezy (krátká Trója, jednostranné prosby, hromadění zlata) čísla nespraví. Od 3. kola rozdělit nálezy na ladění a návrh; návrh zapsat jako rozhodnutí s doporučením a smyčku ukončit.
+- **Poslední kolo končí čerstvým kritikem.** Oprava ověřená jen skriptem (Trója v kole 4) není hotovo; bez závěrečného auditu verdikt „neověřeno“.
+- **Laťka jako rubrika ANO/NE od 1. kola.** Hra měla laťku větami a kritik dával čísla, PASS tak nemohl padnout; kolo 4 se třemi body ANO/NE bylo nejjasnější.
 
 ## Soubory běhu
 Složka `runs/RRRR-MM-DD-<téma>/` v repu projektu (u sdíleného klienta interní věci v `prace/<klient>/runs/`):

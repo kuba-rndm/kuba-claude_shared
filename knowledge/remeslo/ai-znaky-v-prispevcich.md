@@ -2,7 +2,7 @@
 tema: Jak poznat, že příspěvek (carousel, post, slide) dělala AI, 12 znaků od Jakuba Blažka a kde je u nás pravidlo
 zdroj: "Jakub Blažek (blazek.design), Instagram carousel 28. 11. 2026, https://www.instagram.com/p/DgSU3aIjRRQ/ (14 slidů, přečteno celé 7. 12. 2026); mapování na naše pravidla Claude"
 jistota: střední (praxe a názor jednoho designéra, bez dat; většinu znaků nezávisle potvrzují data ve skillu designing-visuals a zdroje v anti-slop.md)
-aktualizovano: 2026-12-07
+aktualizovano: 2026-12-08
 ---
 
 # AI znaky v příspěvcích (Blažkův checklist)
@@ -36,7 +36,8 @@ Krátký screen na sociální posty, carousely, slidy a jednoduché weby. Blaže
 - **Maily jsou čisté** (2 zásahy z 9 mailů, oba falešné). Skoro polovina zásahů je na jediné straně: pasáž o přístupu a vizi (osobní projekt str. 3), kterou přepisovaly dva modely.
 - **Poučení:**
   - Screen povinně na pasáže o přístupu, hodnotách a vizi a na nadpisy sloupců, ne plošně.
-  - Kontrast „X, ne Y“ nejvýš jednou na stranu; další přepsat na kladné tvrzení s příkladem.
+  - Kontrast „X, ne Y“ jen se skutečným důvodem (čtenář zápornou půlku opravdu věří, nebo obě půlky nesou informaci), nejvýš jednou na stranu; ostatní přepsat na kladné tvrzení s příkladem.
+  - **Krátké úderné věty chceme, jen nesmí znít jako AI** (Kuba, 8. 12. 2026: „krátké úderné věci chceme, ale chceme aby nezněly ai. x, ne y, taky jde použít, ale musí k tomu být fakt důvod“). Tell je šablona (abstraktní slova, trojice přídavných jmen, slovo na řádek), ne délka. Krátká věta s konkrétním faktem nebo obrazem zůstává; neškrtat naslepo.
   - Nadpis sekce nebo sloupce říká, co je pod ním, ne heslo; tři hesla vedle sebe a verzálky v půlce slova („SPOLUpráce“) jsou tell.
   - Čím víc kol přepisu přes modely, tím víc znaků; věty převzaté od druhého modelu kontrolovat zvlášť.
   - Patička nebo citát na každé straně je výplň (znak 5 na stránce).

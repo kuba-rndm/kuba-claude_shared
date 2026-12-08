@@ -77,7 +77,7 @@ def daily_check(data):
         return
     (DAILY / f"{d}.offered").write_text(str(data.get("session_id") or ""))
     days = ["Pondělí", "Úterý", "Středa", "Čtvrtek", "Pátek", "Sobota", "Neděle"]
-    title = f"{days[today.weekday()]} {today.strftime('%d/%m/%y')} - #1"
+    title = f"{days[today.weekday()]} {today.strftime('%d/%m/%y')}"
     if today.weekday() >= 5:
         title = weekend_title(today)
     print(

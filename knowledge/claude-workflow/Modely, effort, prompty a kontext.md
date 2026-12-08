@@ -5,7 +5,7 @@ zdroj: Anthropic docs (Effort, Prompting best practices), Anthropic Engineering 
 jistota: u každého tvrzení
 datum: 2026-10-20
 stav: platí do další verze modelů, ověřovat
-aktualizovano: 2026-12-02
+aktualizovano: 2026-12-08
 ---
 # Modely, effort, prompty a kontext pro branding a design
 
@@ -78,6 +78,7 @@ Měřeno skriptem `scripts/spotreba.py` (přepisy v `~/.claude/projects`) (váž
 - [důkaz] **Velikost kontextu je hlavní cena.** Každé volání nástroje znovu čte celý kontext. Čtyři nejdražší session (hradní hra, osobní projekt kolo 2, klient z fitness pod NDA dotazník, nastavení git kořene) daly 68 % spotřeby a běžely na 300 až 965 tisících tokenů kontextu; průměrné volání v nejdražší četlo asi 500 tisíc tokenů. Jedno volání při 600 tisících stojí zhruba desetkrát víc než při 60 tisících.
 - [důkaz] **Auto-compact je u 1M okna až na 97 %,** takže session roste skoro do milionu. Dá se stáhnout nastavením `autoCompactWindow` (počet tokenů, nejméně 100 tisíc) v `~/.claude/settings.json` nebo příkazem /autocompact.
 - [důkaz] **Session přes několik dní** (hlavní pracovní, osobní projekt, klient z fitness pod NDA) nesou celou historii do každého dalšího úkolu. Nový úkol v nové session začíná na pevném základu asi 85 tisíc (nástroje, MCP, paměť, skilly, systémový prompt).
+- [důkaz] **Týden po změně (2. až 8. 12. proti 25. 11. až 1. 12. 2026):** denní rytmus s čerstvými bočními session a hlídač kontextu od 350k snížily průměrný kontext kroku hlavních session z 409k na 308k a podíl ceny z kroků nad 350k z 63 % na 38 %. Celková spotřeba přesto stoupla (69 → 88 M vážených za den), protože session bylo 128 místo 52 (víc práce, Fable běhy). Auto-compact 1M nechat, hlídač nechat jen jako připomínku logu. Měřeno `spotreba.py` a ad hoc skriptem po týdnech.
 - [důkaz] **Subagenti** nejsou zadarmo, ale levnější než totéž v hlavní session: u hry 47 %, u osobní projekt 38 % spotřeby session, protože každý začíná na malém kontextu.
 - [důkaz] Plánované úlohy na Macu (správce, herna, připomínky) dohromady pod 5 %. Cloudové rutiny (dashboard rozvoje, inbox) tímhle měřením nejsou vidět.
 - [důkaz] I malé vedlejší úkoly (mail kolega klienta, srovnání manuálu) četly průměrně přes 200 tisíc na krok: vedlejší session založené jako `fork` dědí celou rozjetou konverzaci. Čerstvá session s briefem začíná kolem 100 tisíc.

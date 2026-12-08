@@ -34,13 +34,13 @@ Strength: tells marked **strong** justify an edit on one sighting. Tells marked 
 
 ## Structure and rhythm tells
 
-- **Not X but Y, all forms** **strong:** "není to jen X, je to Y", "nejde o X, jde o Y", "nejen X, ale i Y", "X spíš než Y", the split form "To neznamená X. Znamená to Y.", the clipped tail ("..., žádné hádání"). Keep a contrast only when the reader really believes the negative half, or when both halves carry information.
+- **Not X but Y, all forms** **strong:** "není to jen X, je to Y", "nejde o X, jde o Y", "nejen X, ale i Y", "X spíš než Y", the split form "To neznamená X. Znamená to Y.", the clipped tail ("..., žádné hádání"). Allowed when there is a real reason: the reader really believes the negative half, or both halves carry information. Judge each one, do not strike it blindly (Kuba, 8. 12. 2026).
 - **Question reframe** **strong:** "otázka není jestli, ale kdy", "skutečná otázka zní", "problém není X, problém je Y", "odpověď není X". State Y.
 - **Negative listing:** "Není to X. Není to Y. Je to Z." State Z.
 - **Fake transformation:** "přestává být X a stává se Y", "z X se stává Y". Say what changed and who changed it.
 - **One-line closers** **strong:** a one-sentence paragraph that restates the last one; "A to je ta pravá výhra.", "Na tom záleží.", "Přečtěte si to znovu.", "Nechte to chvíli působit.", "A to je v pořádku." The same closer after every section is the tell at page scale.
 - **Explaining the example:** after a story or number, a sentence that names what it showed ("To ukazuje, jak důležitá je...", "Poselství bylo jasné:"). Cut unless it adds a consequence the example did not show.
-- **Dramatic fragments:** "Žádné kompromisy. Žádné výmluvy. Jen výsledky.", "Rychlost. Kvalita. Cena.", "každý. jeden. den.", a word in CAPS for stress. Merge into one sentence with a specific claim. Kuba's deliberate deadpan fragment is allowed once, when it carries a new fact.
+- **Dramatic fragments:** "Žádné kompromisy. Žádné výmluvy. Jen výsledky.", "Rychlost. Kvalita. Cena.", "každý. jeden. den.", a word in CAPS for stress. Short punchy lines are wanted (Kuba, 8. 12. 2026); the tell is the stock recipe, not the length. Keep a short line when it carries a concrete fact or an image only this text has; merge the generic ones (abstract nouns, triads of adjectives, word-per-line rhythm) into one sentence with a specific claim.
 - **Forced triads:** three adjectives, three examples, three parallel sentences then a lesson ("rychle, jednoduše a efektivně"). Check that each item is a distinct idea; two beat three; keep three only when there are three.
 - **Sayings that sound deep:** "X je jazykem důvěry", "X je měnou Y", "X není nástroj, ale zrcadlo", "v jádru", "ve své podstatě", "o to tu jde především". Replace with the plain claim. If it sounds like a pull quote, rewrite it.
 - **Arguing with no one:** "Nechci tím říct, že...", "Nebudu tvrdit, že...", "Aby bylo jasno", "Svádí to k tomu...", "Mohlo by se zdát, že... ale". Cut objections nobody raised; keep one the reader would really weigh.
@@ -97,7 +97,7 @@ A person can use any of these on purpose. Leave them inside quotes, titles, name
 
 
 - Run it on approach, values and vision passages and on column headings first, not evenly over the whole text.
-- **"Not X but Y" at most once per page.** Rewrite the rest as a positive claim with an example.
+- **"Not X but Y" at most once per page, and only with a reason** (the reader holds the negative half, or both halves inform). Rewrite the others as a positive claim with an example.
 - **A section or column heading says what is under it, not a slogan.** Three slogans side by side, or caps in the middle of a word ("SPOLUpráce"), read as AI.
 - **The same footer line or quote on every page is filler** (sign 5 at page scale).
 - **After every round with a second model or a critic,** re-check signs 8 and 12 in the sentences that model contributed.
@@ -106,8 +106,8 @@ A person can use any of these on purpose. Leave them inside quotes, titles, name
 ## Final check (run before delivering)
 
 1. Any first sentence about "dnešní doba", "svět" or a run-up ("pojďme")? Start with the point.
-2. Any "není to X, je to Y", "nejen... ale i", "otázka není jestli"? State Y.
-3. Any one-line closer, fragment row or rhetorical question answered at once? Merge or cut.
+2. Any "není to X, je to Y", "nejen... ale i", "otázka není jestli"? Keep it only with a real reason; otherwise state Y.
+3. Any one-line closer, generic fragment row or rhetorical question answered at once? Merge or cut; keep short lines that carry a fact.
 4. Any triad? Is each item distinct, or would two do?
 5. Stock words: "klíčový", "zásadní", "jedinečný", "posunout na další úroveň", "nedílná součást"? Replace with the fact.
 6. Nominal chains ("v rámci", "za účelem", "dochází k")? Turn into verbs.
