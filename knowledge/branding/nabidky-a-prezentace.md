@@ -17,7 +17,7 @@ aktualizovano: 2026-11-30
 - Majiteli, který rozhoduje sám, ukaž jednu silnou bezpečnou variantu, kterou může rovnou přijmout. Odvážné vedle, jasně označené. (Klient zvolil konzervativní směr, odvážné prvky šly do kampaně.)
 
 ## Doporučený směr není verdikt (nízká: jeden případ)
-- Pravidlo: ukazovat směry tak, aby každý obstál sám, doporučení formulovat jako hypotézu. Na kickoffu se zeptat, co přesně rozhodlo, a zapsat to do rozhodnutí. (klient z fitness pod NDA, 25. 11. 2026)
+- Pravidlo: ukazovat směry tak, aby každý obstál sám, doporučení formulovat jako hypotézu. Na kickoffu se zeptat, co přesně rozhodlo, a zapsat to do rozhodnutí. (klient z posilovny, 25. 11. 2026)
 
 ## Otázky pro majitele
 Přesunuto do `../../workflows/kickoff.md` (sekce Otázky pro majitele), spolu s ostatními otázkami na první schůzku.

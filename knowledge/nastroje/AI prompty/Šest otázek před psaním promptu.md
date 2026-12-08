@@ -32,4 +32,4 @@ Prompt vznikal po dvoumodelovém review (Claude + Gemini) a prošel devíti koly
 - Výstup: 2 až 3 verze (jedna evoluce, jedna volné ruce) jako ukázky. Shrnutí na jednu obrazovku plus dokument s plánem.
 ```
 
-Plné znění obou verzí: Vault inbox), záznam „Prompt: e-shop s výživou (bývalý zaměstnavatel) brand manuál, z 8 na 12 (10. 11. 2026)". Souvisí: [[Agentní běh s kritiky (šablona promptu)]].
+Plné znění obou verzí: Vault inbox), záznam „Prompt: [minulý projekt] brand manuál, z 8 na 12 (10. 11. 2026)". Souvisí: [[Agentní běh s kritiky (šablona promptu)]].

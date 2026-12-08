@@ -5,6 +5,7 @@
 | Poznámka | Kdy ji číst | Jistota |
 |---|---|---|
 | `rust-znacek.md` | strategie, positioning, rebrand, argumentace pro klienta | vysoká až střední |
+| `znacka-jako-duvera.md` | proč zákazník značce svěří rozhodnutí (signální teorie, důvěra → věrnost → podíl a cena), argument pro konzistenci a dodržený slib | střední |
 | `diagnostika-a-vyzkum.md` | audit, test aktiv, rozhovory, testování identity | vysoká až střední |
 | `hlas-zakaznika.md` | jak lidé o kategorii mluví teď: diskuse a recenze za 30 dní, doslovné citace, kódování do category entry points a bolestí | střední, české zdroje nízká |
 | `workshopy.md` | příprava a vedení workshopu s klientem | vysoká (mechanika), nízká (formáty) |

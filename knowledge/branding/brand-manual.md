@@ -13,10 +13,10 @@ Související: `identita-craft.md` (typografie, okraje, logo), `claimy-a-regulac
 - Jeden manuál přes desítky verzí za 6 týdnů: jádro (hlas, nepřítel, mise, hlavní principy) bylo hotové v první verzi. Zbytek práce šel do důkazů, příkladů, systému a čištění claimů, růst počtu slidů skoro celý do appendixu s pravidly designu.
 - Nejčastěji se měnila zastřešující věta. Cover si přitom nechal starou.
 - Pravidlo: zmrazit jádro dřív a nepřepisovat ho v každém kole.
-- [praxe] Druhý případ to potvrdil: obsahové jádro stálo od konce října, hýbala se jen umbrella a design. Kubova vlastní diagnóza: „piplání je ve verzích, ne v obsahu“. Verze 1.2 proto měnila málo strategie a hodně struktury, důkazů a layoutu. (případ: e-shop s výživou (bývalý zaměstnavatel))
+- [praxe] Druhý případ to potvrdil: obsahové jádro stálo od konce října, hýbala se jen umbrella a design. Kubova vlastní diagnóza: „piplání je ve verzích, ne v obsahu“. Verze 1.2 proto měnila málo strategie a hodně struktury, důkazů a layoutu. (případ: [minulý projekt])
 
 ## Systém jako pár kódů, ne seznam bloků (střední, Kuba rozhodl)
-- [praxe] Osm „stavebních bloků“ se v pozdější verzi nahradilo čtyřmi kódy plus katalogem layoutů. Kód je věc, podle které značku poznáš i bez loga: obal (kde každý kus začíná: kopíruj layout, písmo a pořadí), skutečné jídlo nebo produkt, typografický kód (tučné písmo nese sdělení, barva jen z produktu), grid a layouty. (případ: e-shop s výživou (bývalý zaměstnavatel))
+- [praxe] Osm „stavebních bloků“ se v pozdější verzi nahradilo čtyřmi kódy plus katalogem layoutů. Kód je věc, podle které značku poznáš i bez loga: obal (kde každý kus začíná: kopíruj layout, písmo a pořadí), skutečné jídlo nebo produkt, typografický kód (tučné písmo nese sdělení, barva jen z produktu), grid a layouty. (případ: [minulý projekt])
 - Základ jednou větou: jeden font, dva řezy, jedna věc obrovská, zbytek malý. Design nese informaci, nikdy nezakrývá její nedostatek.
 - Ke kódům napsat **zamčeno / volné**: zamčená čísla formátu, živá plocha, hrany na gridu, stupně písma; volný obrázek, split, opuštění gridu celým kusem (jen jedna věc na kus).
 - **80 % šablony, 20 % nápady.** Říct, co se neláme nikdy (fakta, skutečný produkt).
@@ -28,18 +28,18 @@ Související: `identita-craft.md` (typografie, okraje, logo), `claimy-a-regulac
 - Proklad a prostrkání jako tabulka podle stupně: velké těsně (85 až 95 %), text volněji (105 až 140 %); prostrkání záporné jen od velkých stupňů, pod tím nula, nikdy kladné.
 - Řezy podle role (nadpis, text, popisek), ne podle chuti. „Nikdy kapitálky“ a podobné zákazy psát přímo k písmu.
 - Hierarchie a fonty pro partnery: firemní font uvnitř, otevřený (Inter) pro web, Docs a partnery, systémový nouzově. Vše vypsat na jednom místě.
-- Pravidla v manuálu sázet čitelně (aspoň 24 px na slidu 1920). Závazné pravidlo v 16px poznámce kritici i testeři přehlédli. (případ: e-shop s výživou (bývalý zaměstnavatel), evaluace 1.2)
+- Pravidla v manuálu sázet čitelně (aspoň 24 px na slidu 1920). Závazné pravidlo v 16px poznámce kritici i testeři přehlédli. (případ: [minulý projekt], evaluace 1.2)
 
 ## Okraje a grid pro všechny formáty (střední)
 - Vzorec okraje je v `identita-craft.md` (kratší strana ÷ 15 pro obrazovku, zeď a papír, ÷ 10 pro telefon a sociální).
-- [praxe] Jeden grid na všem: 12 sloupců ve čtyřech blocích po třech a 12 řad (6, kde by řada byla nižší než mezera). Text začíná na okraji nebo hraně bloku, nikdy v mezeře. Nadpisy sedí na linii řady. Prázdné bloky jsou klid, ne chyba. (případ: e-shop s výživou (bývalý zaměstnavatel))
+- [praxe] Jeden grid na všem: 12 sloupců ve čtyřech blocích po třech a 12 řad (6, kde by řada byla nižší než mezera). Text začíná na okraji nebo hraně bloku, nikdy v mezeře. Nadpisy sedí na linii řady. Prázdné bloky jsou klid, ne chyba. (případ: [minulý projekt])
 - Tabulka formátů do přílohy: formát, rozměr, okraj, sloupec, řada, živá plocha (zóny platformy). Zóny platformy jsou samostatná vrstva, před exportem vypnout.
 - [praxe] Do tabulky patří i formáty, na které se zapomíná: web banner, hero e-shopu, link preview, roll-up, billboard, mobil web. Test použitelnosti padl právě na chybějícím web banneru.
 - Jedna odpověď na jednu otázku a čísla, která se shodují mezi slidem a přílohou. Výjimky (mezera na mobilu, sazba A4) napsat výslovně.
 - Mimo grid vypsat jménem (obaly, produktové fotky e-shopu).
 
 ## Katalog layoutů podle práce kusu (střední, návrh Clauda, Kuba přijal do manuálu)
-Každý layout jednou větou, kdy ho použít, a co je v něm zamčené. Ověřená sada (případ: e-shop s výživou (bývalý zaměstnavatel)):
+Každý layout jednou větou, kdy ho použít, a co je v něm zamčené. Ověřená sada (případ: [minulý projekt]):
 - **Etiketa v ploše:** zkopíruj obal na texturu produktu. Vynechávat lze, přesouvat ne. Je-li obal v obraze, neopakuj etiketu, přidej jeden fakt.
 - **Render na bílé:** základ. Bez stínu a pozadí, informace v rozích živé plochy.
 - **Rohy:** tři varianty podle práce (značka: krátký claim a logo; produkt: jméno a spec; edukace: bez loga).
@@ -57,7 +57,7 @@ Pořadí: titulka · umbrela (claim, tři pilíře) · persony (hypotézy označ
 
 ### Pořadí Proč, Co, Jak, Kdo (střední, food klient)
 - [praxe] Přeskupení stejného obsahu do Proč (problém, mise, vize), Co (sortiment, kde koupit, standard), Jak (fakta, hlas, prodej, look, checklist), Kdo (kdo co drží) vyhrálo nad původními čtyřmi díly, které otevíraly pravidly loga. Čerství kritici dali přeskupené verzi víc ve všech kategoriích.
-- Na začátek jedna strana „celá značka jako etiketa“ (název, co to je, složení, obsahuje, neobsahuje, výživové hodnoty, návod, vyrobil, minimální trvanlivost). Funguje u značek, které mají vlastní formální jazyk (obal, výkres, protokol). (případ: e-shop s výživou (bývalý zaměstnavatel))
+- Na začátek jedna strana „celá značka jako etiketa“ (název, co to je, složení, obsahuje, neobsahuje, výživové hodnoty, návod, vyrobil, minimální trvanlivost). Funguje u značek, které mají vlastní formální jazyk (obal, výkres, protokol). (případ: [minulý projekt])
 - Eyebrow jako otázka, nadpis jako odpověď: manuál jde číst jen po nadpisech.
 - [praxe] Dva paralelní decky (krátký a dlouhý) se rozcházely. Lepší: krátká verze + moduly podle role (jídlo, strategie, komunikace, design). Dlouhá verze je krátká plus moduly, takže si nemůžou odporovat. (Kuba zvolil, 1.5)
 - Pořadí verzí, které se vyplatilo: A = dotažení stávající, B = přestavba na stejném obsahu. Výsledek byl B se třemi nejsilnějšími slidy z A (důkazy, přepisy, logo). Archivovat A v souboru.
@@ -107,11 +107,11 @@ Zákaz bez náhrady tým nepoužije. Ke každé zakázané frázi konkrétní n�
 - Kandidáti dělají různou práci: podpis, chování (hlas), popis toho, co jsme, struktura. Nejsou rivalové, jedna věta nemá dělat čtyři věci. Tabulka: linka / jakou práci umí / silné / slabé / kde ji vidíš v provozu.
 - Před výběrem: kontrola obsazenosti (kdo v kategorii totéž říká, ochranné známky, nejbližší dvojče na trhu). Přídavné jméno jako slib („jen to dobré“) obvykle neprojde vlastním testem zaměnitelnosti.
 - [praxe] Claude v experimentu doporučil žádný slogan (podpis je měřený fakt). Kuba později vybral linku, která popisuje chování, ne slib. Rozhoduje Kuba; Claude dává mapu, ne verdikt.
-- **Mapa nejbližších dvojčat:** hráč / co dělá / kde se překrýváme / co zůstává naše. Před nejbližším dvojčetem neutíkat, zostřit rozdíly a vyhnout se jeho slovům. (případ: e-shop s výživou (bývalý zaměstnavatel))
+- **Mapa nejbližších dvojčat:** hráč / co dělá / kde se překrýváme / co zůstává naše. Před nejbližším dvojčetem neutíkat, zostřit rozdíly a vyhnout se jeho slovům. (případ: [minulý projekt])
 
 ## Registr faktů (vysoká; kdo princip schválil, nevím)
 Jeden slide nebo soubor: fakt, zdroj, datum čtení, správce. Ostatní slidy a kampaně berou fakta jen odsud, nový fakt se nejdřív zapíše sem. „Co tu není, není ani v kusu.“
-- [praxe] Manuál s principem „fakta, ne přídavná jména“ nesl neověřená čísla a všichni kritici to jmenovali jako první problém. Neověřené se z důkazních slidů **maže**, ne jen označuje, a jde na seznam „k ověření“ s vlastníkem. Po takovém průchodu stoupla pravdivost u všech pěti čerstvých kritiků. (případ: e-shop s výživou (bývalý zaměstnavatel), evaluace 1.2)
+- [praxe] Manuál s principem „fakta, ne přídavná jména“ nesl neověřená čísla a všichni kritici to jmenovali jako první problém. Neověřené se z důkazních slidů **maže**, ne jen označuje, a jde na seznam „k ověření“ s vlastníkem. Po takovém průchodu stoupla pravdivost u všech pěti čerstvých kritiků. (případ: [minulý projekt], evaluace 1.2)
 - Jeden fakt nesmí nést důkaz na čtyřech slidech. Registr má růst: cíl jeden fakt na kategorii. Ověřené fakty z webu, které se nikde nepoužily, jsou promarněný důkaz.
 - Přiznání (co v produktu je a proč, krok nad vlastním produktem) působí věrohodněji než čistota. Kritici i „outsider“ věřili hlavně tam.
 - Fakt na obrázku (render, obal) kontrolovat proti registru: viz past v `../pasti.md`.

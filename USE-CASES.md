@@ -5,7 +5,7 @@ Skutečné úkoly z provozu jednoho designéra na volné noze, bez jmen a detail
 ## Klientská práce
 - **Rebranding od dotazníku po manuál:** dotazník pro klienta (hodnocení obrázků jedním kliknutím, vše na jednu obrazovku), výsledky jako infografika v jeho brandu, 3 až 5 směrů na plátně, deck výběru. Skilly `brand-studio`, `designing-visuals`, šablona `templates/client-repo/`.
 - **Klient z FVE (soláry, nabíječky, celý ekosystém):** ze satelitu a fotek plánek střechy, rozmístění panelů, izometrie domu, montážní karta a nabídkový deck. Skill `strecha-fve`, ukázky v `ukazky/fve/`.
-- **Klient z fitness pod NDA:** navigace a tiskoviny (permanentky, obálky), varianty z palet značky; podklady drží v soukromém repu, ven jen poučení.
+- **klient z posilovny:** navigace a tiskoviny (permanentky, obálky), varianty z palet značky; podklady drží v soukromém repu, ven jen poučení.
 - **Studio interiérů:** úklid značky, web po verzích s vrstvou „zadání bloku“ přes design, polep auta z reálného tvaru vozu.
 - **Výrobce snacků:** široká explorace obalů (fotorealistické AI obaly v prostředí plus plochá editovatelná čela), série v jednom stylu.
 - **Nabídka a nacenění:** struktura nabídky, varianty rozsahu, kontrola čísel dvěma nezávislými kontrolory. Skilly `kontrola-dokumentu`, `writing-copy`.

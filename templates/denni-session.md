@@ -12,7 +12,7 @@ aktualizovano: 2026-12-07
 |---|---|
 | Systém | ⚙️ |
 | Osobní | 🏠 |
-| klient z fitness pod NDA | 🔒 |
+| klient z posilovny | 🔒 |
 | výrobce snacků | 🥣 |
 | studio interiérů | 🟣 |
 | klient z FVE | ☀️ |

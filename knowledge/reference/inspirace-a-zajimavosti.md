@@ -23,9 +23,7 @@ Legenda a jak používat: [README](README.md). Osobní témata (rodičovství, j
 ## Opakované účty v Kubových lajcích na IG (signál vkusu)
 Lajky jsou hlavně lidé, které zná, a česká scéna; dlouhodobý signál, ne jednotlivé posty. Nejčastější (září až prosinec 2026):
 - **@vojtechtes** (Vojtěch Tesárek, fotograf Praha a Kodaň, cestovní a jídelní foto, 5 lajků) a **@jakubdohnalek** (fotograf a režisér, We Are Productions, 3 lajky): reference na dokumentární a jídelní fotku pro klienty z gastra.
-- **@gnosis_snop** (Yiskra studio, CD a brand designer, dřív e-shop s výživou (bývalý zaměstnavatel) a další): česká brand scéna, kolega.
 - **@contemporary100** (sběratelské karty s licencovaným současným uměním, 4 lajky) a **@art_dailydose** (22 mil. sledujících, 2 lajky): umění jako produkt a formát karty.
-- **@hidden.ny** (historie slogan triček, 3 lajky), **@ondrejhollas** (asi 9 reelů), **@hladovejvedec** (výživa, osobní téma), **@radost_nemam_meme**, **@storytlrs** a **@eshop-vyzivaczsk** (vlastní práce).
 - Do `../../memory/vkus.md` z toho jde jen: dokumentární fotka jídla a míst, umění jako sběratelský formát, slogan jako kultura (tričko).
 
 ## Zajímavosti ze světa (AI a byznys)

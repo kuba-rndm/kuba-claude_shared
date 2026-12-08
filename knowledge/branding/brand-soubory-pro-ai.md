@@ -42,7 +42,7 @@ client-<název>/
 - Velké binární soubory (PDF, fonty, fotky) do gitu jen výjimečně (Git LFS), jinak odkaz na Drive nebo Figmu.
 - Ceny, smlouvy a osobní údaje do repa nedávat. Zůstávají u Kuby.
 
-## Z manuálu ve Figmě do repa (praxe, případ: e-shop s výživou (bývalý zaměstnavatel))
+## Z manuálu ve Figmě do repa (praxe, případ: [minulý projekt])
 Když hotový manuál žije ve Figmě a AI s ním má dál pracovat:
 - Figma zůstává master pro vizuál, do repa jde text. Texty slidů číst skriptem z konkrétní pracovní stránky a sekce, s datem a verzí; obrázky a ukázky se nepřevádí, jen PDF exporty do `manual/`.
 - Rozpad podle použití: `brand-context.md` (jádro, strategie, nabídka, publikum, role), `copy.md` (hlas, zakázaná slova, přepisy, kanály, prodej), `design.md` (kódy, logo, písmo, barva, grid s tabulkou formátů, layouty, obraz a AI), `facts.md` (registr faktů se zdrojem a datem čtení).

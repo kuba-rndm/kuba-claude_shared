@@ -26,7 +26,6 @@ Fotograf nechá Claude Code v desktopové aplikaci (předplatné za 20 USD měs�
 - Kolik fotek zvládne jeden limit, autor neříká.
 
 ## Jak to použít u mě
-- **Rodinné fotky:** Pictures má 9 GB, v `~/ja` leží `K10 fotky výběr` a `fotky`. Stejný postup by šel použít na první hrubý výběr (duplicity, rozmazané, zavřené oči) a hotový výběr pak projdeš sám.
 - **Pravidla:** jeho CLAUDE.md dělá totéž co naše nastavení (originály jen číst, vzorek dřív než celek, výzkum před úkolem). To potvrzuje, že náš přístup jde přenést i na jiné obory.
 - **Lightroom MCP:** nástroj dostane vlastní poznámku, až ho vyzkoušíme na skutečných fotkách. Do té doby zůstává tady.
 

@@ -13,7 +13,7 @@ aktualizovano: 2026-11-26
 - EU: "bez přidaného cukru" je výživové tvrzení podle nařízení 1924/2006, má podmínky.
 
 ## Slova a věty, které v jídle narážejí (střední, není právní rada; ověřit u právníka klienta)
-- [praxe] „Bez aditiv“ / „no additives“ nepsat, když na etiketě jsou sladidla, emulgátory nebo aroma. Lepší pojmenovat, co chybí („bez konzervantů, bez barviv“), a vyjmenovat, co tam je a proč. (případ: e-shop s výživou (bývalý zaměstnavatel))
+- [praxe] „Bez aditiv“ / „no additives“ nepsat, když na etiketě jsou sladidla, emulgátory nebo aroma. Lepší pojmenovat, co chybí („bez konzervantů, bez barviv“), a vyjmenovat, co tam je a proč. (případ: [minulý projekt])
 - „Bio“, „organic“, „z ekologických farem“ jsou chráněné označení (nařízení 2018/848). Jen se zdrojem u konkrétního produktu.
 - Obecné zdravotní tvrzení („dobré pro tebe“, „zdravé“) smí jen doprovázet konkrétní schválené tvrzení (1924/2006, čl. 10 odst. 3). Vize typu „všechno je pro tebe dobré“ držet interně, nebo přeformulovat.
 - Srovnání („o krok lepší než čokoládová tyčinka“) je srovnávací tvrzení: musí říct, v jaké živině a o kolik, proti produktům stejné kategorie (čl. 9).

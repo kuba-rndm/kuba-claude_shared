@@ -23,7 +23,7 @@ Imported by `git/CLAUDE.md` when a Claude Code session opens the whole `git` fol
 - An email or message text for Kuba to send → the Claude Doc Maily (rule in `kuba-claude/CLAUDE.md`, Repo rules, "Emails").
 - A task, reminder or waiting-on for Kuba → `osobni/` and the Kubovy úkoly artifact together (rule in `kuba-claude/CLAUDE.md`).
 - Personal and private → `osobni` (the old Obsidian vault is a read-only backup), never `kuba-claude` or a client repo.
-- Never copy one client's material into another client's repo or into `kuba-claude`. Some clients are under NDA (klient z fitness pod NDA).
+- Never copy one client's material into another client's repo or into `kuba-claude`. Some clients are under NDA (klient z posilovny).
 - Money in projects (`kuba-claude/standards/penize-v-projektech.md`): Kuba's prices, rates, hours, estimates and internal budgets → `prace/<client>/docs/ceny.md` (with date and source), never into a client repo or `kuba-claude`. The client's own price lists (or Claude's working estimate list built from their examples, marked non-binding), approved budgets for Kuba's work and work reports → the client repo. Never mix the two. Client contracts, sensitive ones too → `prace/<client>/smlouvy/`; personal and family contracts → `osobni/`; Kuba's ID scans and signature → `osobni/` (all private repos, nothing local only, Kuba 1. 12. 2026). Either way add the record to `prace/<client>/smlouvy/README.md` (date, place, two sentences incl. amount). Details: `prace/CLAUDE.md`. Passwords and access data → no repo, no file in this workspace.
 
 - Every write is processed, not dumped: cleaned up, placed on purpose, linked, and checked for meta know-how, traps, skill fixes, reminders or tasks (rule in `kuba-claude/CLAUDE.md`).

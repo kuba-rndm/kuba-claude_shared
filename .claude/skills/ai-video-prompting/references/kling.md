@@ -255,7 +255,7 @@ oversaturated colors, unnatural skin smoothing
 
 ## Workflow Recommendations
 
-### For e-shop s výživou (bývalý zaměstnavatel)-Style Content (Clean, Minimal, Swiss Design)
+### For [minulý projekt]-Style Content (Clean, Minimal, Swiss Design)
 
 ```
 Camera: [Clean, stable movement - tracking or slow push]

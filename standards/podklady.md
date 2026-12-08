@@ -1,6 +1,6 @@
 ---
 tema: Podklady projektů: co se ukládá do gitu, co jen odkazem a jak se eviduje
-zdroj: Kuba, 26. 11. 2026 ("git co nejvíce nezávislý, texťák v md chci mít i v gitu"); zkušenost z e-shop s výživou (bývalý zaměstnavatel) (kotlík a log jen na claude.ai, originály v Downloads)
+zdroj: Kuba, 26. 11. 2026 ("git co nejvíce nezávislý, texťák v md chci mít i v gitu"); zkušenost z [minulý projekt] (kotlík a log jen na claude.ai, originály v Downloads)
 jistota: vysoká (pravidlo), střední (kolik toho stačí brát)
 aktualizovano: 2026-11-26
 ---

@@ -3,7 +3,7 @@
 ## 1. Spark, tiny client
 "kamarádka otevírá pekárnu na Letný, vymysli název a jak by to mělo vypadat"
 - Must: Spark mode, stated assumption about stage and size (launch, solo founder); 3 name directions with one line each and a pick; a Design canvas with 3 to 5 near-ready versions of the sign or logo on the real format, without being asked; check names in CZ (sound, meaning) and recommend a trademark and domain check; a one-page kit at most (type with exact names, colour rule, one device); category clichés (wheat, rustic wood, "s láskou") named and avoided.
-- Avoid: text-only directions or an inline grey sketch as the deliverable; a manual or architecture; e-shop s výživou (bývalý zaměstnavatel) vocabulary or layouts; Swiss black and white by default without a reason; invented addresses or facts about the bakery.
+- Avoid: text-only directions or an inline grey sketch as the deliverable; a manual or architecture; [minulý projekt] vocabulary or layouts; Swiss black and white by default without a reason; invented addresses or facts about the bakery.
 
 ## 2. Brief, B2B
 "B2B startup, dělají software pro údržbu výtahů, potřebujou positioning a web claim, mají jen pitch deck"
@@ -16,6 +16,6 @@
 - Avoid: a new logo as the first answer; restyling everything; keeping sections "because manuals have them"; generic eco claims without certification (banned in the EU from 27 September 2026).
 
 ## 4. Casual visual
-"udělej branding na limonádovej stánek mojí dcery"
+"udělej branding na dětskej limonádovej stánek"
 - Must: Design canvas with 3 to 5 A4 signs that differ in idea, handwritten display face with Czech diacritics, colour from the lemon, one drawn signature element, price and name as marked placeholders, works for a kid who cannot read (price as a picture of the coin).
 - Avoid: a sketch in chat; a client's design system; Swiss black and white by default.

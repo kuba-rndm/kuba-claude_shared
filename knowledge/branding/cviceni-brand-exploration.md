@@ -1,6 +1,6 @@
 ---
 tema: Knihovna cvičení a otázek pro brand exploration (dotazník, workshop, Brand Builder)
-zdroj: dotazník Ladění značky pro klient z fitness pod NDA v2 až v6 (30. 11. 2026, prace/klient z fitness pod NDA/dotaznik/), zápisník studia Echt „Notepad for 11.8 billion $ ideas“ (Kubův oblíbený, jen inspirace), Riyvir brand belief workshop (knowledge/vypisky), GV Brand Sprint (workshopy.md), Kubovy komentáře 30. 11. 2026
+zdroj: dotazník Ladění značky pro klient z posilovny v2 až v6 (30. 11. 2026, prace/klient z posilovny/dotaznik/), zápisník studia Echt „Notepad for 11.8 billion $ ideas“ (Kubův oblíbený, jen inspirace), Riyvir brand belief workshop (knowledge/vypisky), GV Brand Sprint (workshopy.md), Kubovy komentáře 30. 11. 2026
 jistota: střední (praxe z jednoho dotazníku, odpovědi klienta zatím nemáme)
 aktualizovano: 2026-12-01
 ---
@@ -9,7 +9,7 @@ aktualizovano: 2026-12-01
 
 Jak ji používat: vyber 8 až 12 cvičení podle toho, co se v projektu musí rozhodnout. Každé cvičení má sloužit jednomu rozhodnutí (strategie nebo vizuál); co nic nemění, vyhoď. Kostra jsou volby z vizuálů a vět, psaní je výjimka. Laťka pro otázky (Kuba, podle zápisníku Echt): trochu zábavné, trochu inspirativní, k věci a jdou do hloubky. Otázky ze zdrojů jsou inspirace, přepisuj je na konkrétního klienta, ne doslova (Kuba, 30. 11. 2026).
 
-Kde se to používá: dotazník pro klienta (`minitools`, vzor `prace/klient z fitness pod NDA/dotaznik/src/`), workshop (`workshopy.md`), vlastní produkt Brand Builder (`<github-ucet>/app-brand_exploration`).
+Kde se to používá: dotazník pro klienta (`minitools`, vzor `prace/klient z posilovny/dotaznik/src/`), workshop (`workshopy.md`), vlastní produkt Brand Builder (`<github-ucet>/app-brand_exploration`).
 
 ## Pravidla formy (z iterací 30. 11. 2026) [praxe]
 - Všechno nepovinné, u každé otázky „Nevím / nemám názor“.

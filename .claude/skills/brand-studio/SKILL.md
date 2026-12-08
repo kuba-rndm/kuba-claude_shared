@@ -133,7 +133,7 @@ Always run the quick filters from `references/review.md` on your own output befo
 
 **Size by stage first** (`references/context.md`): one-page core for a founder or a launch, a 5 to 10 page kit plus templates for a small team, a full system only when many teams and markets apply the brand. A big manual for a small company is a failure, not a bonus.
 
-A skeleton that held up on a full manual (e-shop s výživou (bývalý zaměstnavatel), October 2026). Use it as a starting outline, not a template to fill, and drop whatever the stage does not need:
+A skeleton that held up on a full manual ([minulý projekt], October 2026). Use it as a starting outline, not a template to fill, and drop whatever the stage does not need:
 
 1. **Who we are:** the problem and the enemy, mission, vision, what we sell and our standard (with proof), the message to the world (the big idea, its proof, its benefit), who it's for.
 2. **How we talk:** tone of voice as tensions (we are X, never Y) with a few small examples, main claims (plus a "retired" list), a claim formula per product line or service, content types with their job and format.
@@ -197,9 +197,9 @@ Dated facts (laws, trends, tools) live in `context.md`, `canon.md` and `ai-produ
 
 - Do not bring your own references and present them as his (happened with Balenciaga, Telfar in 2025; Rams he later confirmed himself).
 - Do not add hex colors, metrics or dates he did not give.
-- Do not invent color palettes. On e-shop s výživou (bývalý zaměstnavatel) three rounds of made-up palettes were rejected as weak or bizarre. Start from the colours already on the product, the packs, the building or the site, keep functional colours fixed, and leave per-product colour to the designer with a short rule.
+- Do not invent color palettes. On [minulý projekt] three rounds of made-up palettes were rejected as weak or bizarre. Start from the colours already on the product, the packs, the building or the site, keep functional colours fixed, and leave per-product colour to the designer with a short rule.
 - When he calls a visual "weak" or "nejde to učíst", do not restyle the text. Replace it with one concrete visual model (a proportion bar, a map, the real artifact) and cut the words.
-- When he calls a page "korporátní", "rozvleklé" or "stejně nevím, co mám dělat": the page was written for a designer, not for its user. Rebuild it around one decision and the real format (the e-shop s výživou (bývalý zaměstnavatel) logo page became "Mostly, no logo." plus a Canva and CapCut cheat sheet).
+- When he calls a page "korporátní", "rozvleklé" or "stejně nevím, co mám dělat": the page was written for a designer, not for its user. Rebuild it around one decision and the real format (the [minulý projekt] logo page became "Mostly, no logo." plus a Canva and CapCut cheat sheet).
 - A provocative comparison is a principle, not a provable claim ("an egg beats our protein bar"). Keep it obviously hyperbolic or do not use it as a fact. Run the literal-reading check.
 - Long messages with many instructions separated by "/": split into a numbered checklist and confirm before working, so nothing gets lost.
 - Ambiguous pointer ("move that table"): ask, do not guess.
@@ -209,4 +209,4 @@ Dated facts (laws, trends, tools) live in `context.md`, `canon.md` and `ai-produ
 - The category default images (product at the gym, expedition lifestyle, blue-sky solar) were rejected every time. Ban them at the start (`campaign.md`).
 - "Warm it up" is not a fix for generic work: cream plus terracotta is itself the 2026 AI default. Take warmth from the client's material or a real photograph.
 - A distinctive first screen followed by stock blocks is the most common failure even on good sites. Carry the idea into every section, page or format, including pricing, FAQ, footer, back of pack.
-- e-shop s výživou (bývalý zaměstnavatel) examples in this skill are illustrations. On another client, derive from that client's material, never reuse e-shop s výživou (bývalý zaměstnavatel)'s claims, layouts or vocabulary.
+- [minulý projekt] examples in this skill are illustrations. On another client, derive from that client's material, never reuse [minulý projekt]'s claims, layouts or vocabulary.

@@ -109,7 +109,7 @@ Projdi balík jako čerstvý Claude, který nezná konverzaci. Pokud něco selž
 - [ ] Žádné číslo bez zdroje, neověřené jako XY
 - [ ] Žádná vymyšlená reference, dotace ani legislativa
 - [ ] Interní věci (ceny, hodiny, rozpočty) jen v interních souborech
-- [ ] Žádné interní údaje z Kubova zaměstnání (e-shop s výživou (bývalý zaměstnavatel)) a žádná jména třetích stran
+- [ ] Žádné interní údaje z Kubova zaměstnání ([minulý projekt]) a žádná jména třetích stran
 - [ ] Instrukce jsou konkrétní, bez duplikace kontextu a bez pravidel, která si odporují
 - [ ] Mapa souborů v instrukcích odpovídá knowledgebase
 - [ ] Rozsah v instrukcích, briefu a kontextu se shoduje
@@ -159,7 +159,7 @@ Jsem Kuba, designér, marketér a spoluzakladatel z Prahy. Jsem freelancer, hlav
 - Žádný výstup pro třetí stranu s XY nesmí jít ven, dokud seznam není vyčištěný.
 
 # Důvěrnost
-- Z mého předchozího zaměstnání (e-shop s výživou (bývalý zaměstnavatel)) nepoužívej žádné interní údaje (čísla, jména, nepublikované kampaně, procesy). Než něco jmenuju veřejně, ptej se.
+- Z mého předchozího zaměstnání ([minulý projekt]) nepoužívej žádné interní údaje (čísla, jména, nepublikované kampaně, procesy). Než něco jmenuju veřejně, ptej se.
 - Údaje klientů a třetích stran (nabídky, ceny, jména koncových zákazníků) jsou důvěrné a do veřejných výstupů nebo portfolia nejdou bez souhlasu.
 
 # Styl

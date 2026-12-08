@@ -1,6 +1,6 @@
 ---
 tema: Nezávislá kontrola výstupů agenty (kontrola s kanárkem, Creator/Critic smyčka)
-zdroj: Vault inbox (FVE klient 5. a 20. 11., Branding 3. 11. 2026), e-shop s výživou (bývalý zaměstnavatel) noční běh s kritiky (9. 11.)
+zdroj: Vault inbox (FVE klient 5. a 20. 11., Branding 3. 11. 2026), [minulý projekt] noční běh s kritiky (9. 11.)
 jistota: vysoká (kontrola s kanárkem), střední (Creator/Critic)
 aktualizovano: 2026-11-25
 ---

@@ -16,7 +16,6 @@ Pull everything reusable out of a project or conversation, including its artifac
 3. **Approved vs suggested.** "Kuba schválil" only with a quote or a clear agreement in the transcript or artifact. Otherwise "jen návrh Clauda" or "nevím".
 4. **Never complete truncated text.** If you saw only the start of a sentence, open the source or paraphrase and say so. Quote Kuba verbatim where his words carry the rule.
 5. **Reusable only, client data out.** No people's names, prices, contracts, addresses, internal numbers. Generalize ("u B2B klienta s komisí..."). Client artifact links only for [výstup], marked "patří klientovi".
-   Exception, Kuba's own business data (his rates, price lists, offers and their amounts, hours, client reactions to offers): never into the know-how tabs, but into the Vault inbox tab **Zákulisí** (create it if missing), verbatim, one entry per topic with a heading `RRRR-MM-DD · <projekt> · <téma>` and source paths. The evening steward on the Mac moves it into the private repo prace; it never reaches kuba-claude. No passwords or seed phrases even there; personal identifiers belong in `osobni/`.
 6. **Write in batches of 3 to 6 entries as you go**, never all at the end. Before each batch, re-read what changed in the target since your last write (other sessions write too).
 
 ## Workflow

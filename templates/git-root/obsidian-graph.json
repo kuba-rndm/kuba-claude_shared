@@ -22,14 +22,14 @@
       }
     },
     {
-      "query": "path:client-eshop-vyziva OR path:prace/eshop-vyziva",
+      "query": "path:client-minuly-projekt OR path:prace/minuly-projekt",
       "color": {
         "a": 1,
         "rgb": 3055195
       }
     },
     {
-      "query": "path:client-klient z fitness pod NDA OR path:prace/klient z fitness pod NDA",
+      "query": "path:client-klient z posilovny OR path:prace/klient z posilovny",
       "color": {
         "a": 1,
         "rgb": 13649211

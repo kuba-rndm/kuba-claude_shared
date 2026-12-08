@@ -161,9 +161,9 @@ Keep [what stays the same] + Change [what to modify] + How [style/direction] + C
 - Describe the change with position, materials, and lighting match.
 - Ask for lighting consistency: "Match shadow direction with existing light source."
 
-## e-shop s výživou (bývalý zaměstnavatel) brand parameters
+## [minulý projekt] brand parameters
 
-When generating for e-shop s výživou (bývalý zaměstnavatel), apply:
+When generating for [minulý projekt], apply:
 
 - Warm tones, green accents, soft natural light
 - Hands holding/interacting with products

@@ -17,7 +17,7 @@ aktualizovano: 2026-11-29
 - Nadpis datového slidu je věta o důsledku pro zákazníka, kapitola je malý eyebrow nad ní. Pod grafem patička, co to je („model, ne měření“). Číslo v nadpisu jen spočítané. (střední, návrh Clauda, prošlo u klienta)
 
 - **Vždy offline:** jména a kontakty lidí; interní data a čísla, hlavně finanční; produktové a jiné know-how klienta. Firmu nejmenovat hlavně tam, kde jde o dodavatele produktu a ta informace sama má cenu. Běžné partnery (např. výzkumná agentura u brand trackeru) jmenovat smíme.
-- Konkrétní čísla klienta jen s Kubovým výslovným souhlasem pro daný účel (e-shop s výživou (bývalý zaměstnavatel) brand tracker pro osobní projekt: ano).
+- Konkrétní čísla klienta jen s Kubovým výslovným souhlasem pro daný účel ([minulý projekt] brand tracker pro osobní projekt: ano).
 - Veřejné publikování (web, LinkedIn, case study) tohle pravidlo nepokrývá: tam se zeptat.
 
 ## Checklist revize nabídkového decku (návrh Clauda, Kuba nepotvrdil, jistota nízká)

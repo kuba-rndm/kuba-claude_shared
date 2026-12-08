@@ -10,7 +10,7 @@ Co dělat, než je z leadu klient. Založení klientského repa až po domluvě:
 
 ## 1. Kde lead žije [praxe]
 - Jeden projekt „Freelance: nové leady“ pro všechno, co ještě není klient (research firmy, příprava schůzky, kvalifikace, follow-up). Samostatný projekt nebo repo až po domluvě.
-- Nic pod NDA do lead projektu. Chaty pojmenovat „Firma, datum, účel“.
+- Nic do lead projektu. Chaty pojmenovat „Firma, datum, účel“.
 - Most mezi lead projektem a klientským projektem je **handoff brief** na 1 až 2 strany, první soubor nového projektu: Klient · Co chtějí (jejich slovy a mým přeformulováním) · Co jsme domluvili · Co jsem slíbil · Zjištění z researche · Jiné cesty, které jsme zvažovali a proč ne · Otevřené otázky · Další kroky · Poznámky k tónu spolupráce.
 
 ## 2. Kvalifikace [praxe, pravidla navrhl Claude, Kuba přijal]

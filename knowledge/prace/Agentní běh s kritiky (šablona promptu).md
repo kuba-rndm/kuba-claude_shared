@@ -35,7 +35,7 @@ Zobecněná kostra promptu pro dlouhý běh bez dozoru (přes noc), kde agent st
 - Technické poznámky k nástroji dát do promptu předem (ušetří hodiny).
 - Na konci aktualizovat soubor s poznámkami, aby další běh mohl navázat.
 
-## Co se v praxi osvědčilo (čtyři noční běhy, případ: e-shop s výživou (bývalý zaměstnavatel))
+## Co se v praxi osvědčilo (čtyři noční běhy, případ: [minulý projekt])
 - [praxe] **Rešeršní běh:** zdroje rozdělit do proudů (A až F: dokumenty projektu, Figma, poznámky, web, sociální sítě, rešerše), subagenty paralelně jen na čtení, těžké zdroje s nástrojem, který subagent nemá, číst sám. Výstupy průběžně do pracovních souborů, ne až na konci. Výsledek: surový kotlík po sekcích, syntéza a na konci nezávislá kontrola faktů proti zdrojům.
 - [praxe] **Log jako tabulka:** čas / zdroj / co jsem prošel / co z toho plyne. Blokery (timeout, limit API, chybějící povolení) se zapíšou a běh jede dál; na konci seznam, co zůstalo nedočtené. Kuba ráno vidí, co přečteno a co ne.
 - [praxe] **Tabulka čtení zdrojů:** zdroj / jak čten (celý, osnova, vyhledávání, jen nadpisy) / jistota. Poctivě říká, co se neotevřelo.

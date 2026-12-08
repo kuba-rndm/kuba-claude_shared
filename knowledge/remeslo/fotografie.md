@@ -21,7 +21,7 @@ Přečti jen řádek svého úkolu a uvedené sekce; celou poznámku jen u nové
 | AI fotografie (lifestyle, produkt, nálada) | §12 AI fotografie, §10 Retuš a etika, §14 Typické chyby a AI slop |
 | Výběr ze stocku nebo audit stávající knihovny | §1 Kdy a jaká fotka, §8 autenticita vs. stock, §11 Práva |
 
-Jak fotografii ve značce režírovat, objednat, vygenerovat a zkontrolovat na úrovni dobrého studia. Kuba fotí málo, hlavně režíruje fotografa a generuje v AI. Navazuje na `designing-visuals` (Imagery: pořadí preferencí, ořezy, jedno ošetření pro všechny fotky, text přes fotku), `.claude/skills/brand-studio/references/ai-production.md` (Brand Lock, plán generování, model failures, §9 přiznání), `nano-banana-prompting` (struktura promptu, šablony, e-shop s výživou (bývalý zaměstnavatel) parametry) a `3d.md` (produktové světlo, lesk, sklo, CGI packshot). Co je tam, se tu neopakuje.
+Jak fotografii ve značce režírovat, objednat, vygenerovat a zkontrolovat na úrovni dobrého studia. Kuba fotí málo, hlavně režíruje fotografa a generuje v AI. Navazuje na `designing-visuals` (Imagery: pořadí preferencí, ořezy, jedno ošetření pro všechny fotky, text přes fotku), `.claude/skills/brand-studio/references/ai-production.md` (Brand Lock, plán generování, model failures, §9 přiznání), `nano-banana-prompting` (struktura promptu, šablony, [minulý projekt] parametry) a `3d.md` (produktové světlo, lesk, sklo, CGI packshot). Co je tam, se tu neopakuje.
 
 ## 1. Kdy a jaká fotka ve značce
 
@@ -48,7 +48,7 @@ Co do foto stylu patří (jedna strana, s 6 až 10 schválenými ukázkami a 3 z
 - **Lidé a casting**: kdo (věk, typy, těla, oblečení), jak se chovají (dělají něco, nepózují do kamery), kolik obličeje.
 - **Prostředí a rekvizity**: skutečná místa značky, povolené a zakázané rekvizity.
 - **Retuš**: co se smí (prach, odlesky, barva), co nikdy (tvar těla, kůže do plastu, produkt).
-- **Co nikdy**: konkrétní seznam (e-shop s výživou (bývalý zaměstnavatel): žádné černé pozadí, šplouchání mléka, sterilní studio, wellness rekvizity, viz `nano-banana-prompting`).
+- **Co nikdy**: konkrétní seznam ([minulý projekt]: žádné černé pozadí, šplouchání mléka, sterilní studio, wellness rekvizity, viz `nano-banana-prompting`).
 - **Test stylu**: dá se podle té strany natočit 5 nových záběrů jiným fotografem a sednou k sobě?
 
 ## 3. Art direction focení
@@ -98,7 +98,7 @@ Fyzika, ze které se dá odvodit všechno ostatní:
 Fyzika lesku, skla, gradientů a CGI cesta: `3d.md` §3 až §6. Tady jen focení a standard.
 - **E-shop standard**: jeden úhel, jedna výška kamery, jedno ohnisko, jedna velikost produktu ve formátu pro celou řadu SKU. Amazon hlavní obrázek: čistě bílé pozadí RGB 255, 255, 255 [důkaz, Amazon Seller Central], produkt kolem 85 % plochy [praxe, sekundární zdroje a fórum], bez textu, log a vložených obrázků.
 - **Sada záběrů na SKU** [praxe]: frontál, tři čtvrtě, záda (složení, tabulka), detail materiálu nebo uzávěru, produkt v ruce (měřítko), obsah balení nebo textura, lifestyle. U doypacku a sáčků vyrovnat tvar, ne přefouknout.
-- **Stín**: rozhodni jednou (bez stínu, měkký kontaktní, tvrdý vržený) a drž. e-shop s výživou (bývalý zaměstnavatel): bílé pozadí, tvrdý stín, geometrie.
+- **Stín**: rozhodni jednou (bez stínu, měkký kontaktní, tvrdý vržený) a drž. [minulý projekt]: bílé pozadí, tvrdý stín, geometrie.
 - **Retuš packshotu**: prach, škrábance, švy fólie, odlesky, které zakrývají text, srovnání etikety. Nikdy: změna tvaru, barvy nebo velikosti, aby vypadal lépe než v ruce.
 - **Vzorky**: 2 až 3 kusy na SKU (jeden se při stylingu zničí), vybrat ten s nejlépe nalepenou etiketou.
 - **Text a tabulky** musí být čitelné na 100 % u záběrů, které je ukazují.

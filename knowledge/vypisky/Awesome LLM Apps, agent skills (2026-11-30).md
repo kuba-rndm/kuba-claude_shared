@@ -22,7 +22,6 @@ Repo je hlavně sbírka vývojářských šablon (RAG, agenti, hlasoví agenti, 
 
 **project-graveyard** (hřbitov projektů)
 - Lokální skript projde repa, z historie gitu určí, proč projekt umřel (zeď u plateb, přebil ho nový projekt, hotové a nevydané), najde osobní vzorce a vybere jeden k oživení. Když uživatel zakládá nový projekt, zkontroluje, jestli už podobný neleží na hřbitově.
-- Pro nás: Kubova slabina je dotahování a vedlejších projektů je hodně (hry, minitools, appky). Jednorázově pustit nad `~/ja/git` a starými složkami.
 
 ## Spíš ne
 - **advisor-orchestrator-worker**: levní pracovníci paralelně, drahý poradce jen v rozhodujících bodech, ověřovací brány. Princip už máme (`workflows/smycka-na-projektu.md`, effort podle kroku); implementace stojí na Gemini CLI a API klíčích.

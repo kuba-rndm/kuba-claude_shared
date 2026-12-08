@@ -41,6 +41,5 @@ Zakladatel studia neither___nor (web neithernor.studio: "brand and product desig
 - Zmíněné cizí nástroje (jen názvy v citacích): Graphical od joshpuckett (nástroj na vizuální jazyk pro agenty), Elyx, Conductor (Meta), inflight (feedback pro prototypy), swiped.design, skill na mazání zbytečných UI textů (paste.rachel.systems, 17. 9.). Neotevřeno.
 
 ## Ostatní
-- 2 noví klienti (krypto brand sprint na 2 týdny plus retainer, 28. 11.). Jen kontext.
 - Žertovné posty o Claude (odhady času, "going to bed"), názory na hlasovou diktaci, brýle a cloudové AI. Nízká hodnota.
 - Rozptyl: autor píše hodně o Lunagraph, takže čísla a nadšení čte jako reklamu.

@@ -4,6 +4,12 @@ Každý pátek nový export z originálu. Nejnovější nahoře.
 
 ## 2026-12-08
 
+- **upravené (44):** `.claude/skills/ai-video-prompting/references/kling.md`, `.claude/skills/brand-studio/SKILL.md`, `.claude/skills/brand-studio/tests.md`, `.claude/skills/harvesting-know-how/SKILL.md`, `.claude/skills/nano-banana-prompting/SKILL.md`, `.claude/skills/zakladani-projektu/SKILL.md`, `USE-CASES.md`, `knowledge/branding/Pastier, 4 brand fundamentals R.I.T.I. (Bold Brno 2023).md`, `knowledge/branding/README.md`, `knowledge/branding/brand-manual.md`, `knowledge/branding/brand-soubory-pro-ai.md`, `knowledge/branding/claimy-a-regulace.md` a dalších 32
+- **nové (1):** `knowledge/branding/znacka-jako-duvera.md`
+- **odebrané (1):** `routines/dashboard-rozvoje.md`
+
+## 2026-12-08
+
 Mimořádný export (do pátku 11. 12. jdou novinky průběžně, pak zase jednou týdně).
 
 **Jak systém funguje, jako pohádka i technicky**
