@@ -4,6 +4,10 @@ Každý pátek nový export z originálu. Nejnovější nahoře.
 
 ## 2026-12-08
 
+- **upravené (1):** `CLAUDE.md`
+
+## 2026-12-08
+
 - **nové (11):** `.github/ISSUE_TEMPLATE/config.yml`, `.github/ISSUE_TEMPLATE/posudek.yml`, `.github/ISSUE_TEMPLATE/skill.yml`, `.github/ISSUE_TEMPLATE/zpetna-vazba.yml`, `startovni-balicek/README.md`, `startovni-balicek/brand-studio.zip`, `startovni-balicek/first-reader.zip`, `startovni-balicek/instrukce-projektu.md`, `startovni-balicek/prompt-architect.zip`, `startovni-balicek/thinking-out-loud.zip`, `startovni-balicek/writing-copy.zip`
 - **upravené (6):** `CLAUDE.md`, `JAK-TO-FUNGUJE.md`, `ONBOARDING.md`, `README.md`, `ZPETNA-VAZBA.md`, `templates/mobil-session.md`
 

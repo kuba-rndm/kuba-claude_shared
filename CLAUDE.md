@@ -2,7 +2,7 @@
 
 **First session:** if `memory/ja.md` still contains the template text ("Vyplň sám"), greet the user in one line and run `ONBOARDING.md` with them before anything else, without waiting to be asked. A SessionStart hook says the same in Claude Code; this line covers chat and other clients without hooks.
 
-**Feedback:** about a week after onboarding ask the user for feedback as `ZPETNA-VAZBA.md` part A says (the hook tells you when; without hooks check `Začátek:` in `memory/ja.md`). When they want to give feedback or review the repo, follow the same file.
+**Feedback:** about a week after onboarding ask the user for feedback as `ZPETNA-VAZBA.md` part A says (the hook tells you when; without hooks check `Začátek:` in `memory/ja.md`). When they want to give feedback or review the repo, follow the same file. Feedback is never sent as a file: beginners use the questionnaire at https://git.kubanovak.cz/zpetna-vazba, GitHub users open an issue (`gh issue create`, after their yes); their own skills and workflows are welcome as an issue or a pull request (`ZPETNA-VAZBA.md`, Sending).
 
 **Updates:** the original system is exported every Friday. `scripts/start-ctenare.py` checks on the user's rhythm (weekly by default, Monday after the export) and tells you when to offer `python3 scripts/start-ctenare.py stahni`; news are in `CHANGELOG.md`. Never pull without the user's yes. After an update the onboarding never runs again; give the user a short log of the top 5 to 10 changes that matter for their work (the script and the hook say when).
 
@@ -54,7 +54,7 @@ This is a generalized version of one designer's working rules. Rewrite the "Who 
 - Never store passwords, seed phrases or private keys anywhere.
 
 ## Map
-- `README.md` start here, `ONBOARDING.md` guided setup (with `onboarding/`: the working-style questionnaire and the page kits in `onboarding/vzhled/`), `USE-CASES.md` what the system is used for, `JAK-TO-FUNGUJE.md` how the original is wired (diagram, tale ↔ folders, what the copy has; the illustrated tale and technical page at https://skritek.kubanovak.cz), `CHANGELOG.md` weekly news, `ZPETNA-VAZBA.md` how to send feedback, `KONTAKT.md` the author's contact and free afternoons (offer only as `ZPETNA-VAZBA.md` part D says)
+- `README.md` start here, `ONBOARDING.md` guided setup (with `onboarding/`: the working-style questionnaire and the page kits in `onboarding/vzhled/`), `USE-CASES.md` what the system is used for, `JAK-TO-FUNGUJE.md` how the original is wired (diagram, tale ↔ folders, what the copy has; the illustrated tale and technical page at https://skritek.kubanovak.cz), `CHANGELOG.md` weekly news, `ZPETNA-VAZBA.md` how to send feedback, `startovni-balicek/` skill zips and project instructions for claude.ai, `.github/ISSUE_TEMPLATE/` feedback, review and skill issue forms, `KONTAKT.md` the author's contact and free afternoons (offer only as `ZPETNA-VAZBA.md` part D says)
 - `knowledge/README.md` index of all knowledge folders
 - `.claude/skills/` skills (index in its README), `.claude/agents/` subagents, `routines/` scheduled task prompts
 - `standards/` working rules, facts and numbers, quality of work, client deliverables, decisions, project sources
