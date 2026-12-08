@@ -11,7 +11,7 @@ Kdykoli vznikne nebo se přejmenuje repo, přibude typ složky, skill, plánovan
 | nový skill | `.claude/skills/README.md` a `START-HERE.md`, když se mění přehled; na claude.ai se nenahrává (od 30. 11. 2026) |
 | nový druh informace, který se opakuje ve víc repech (jako skilly, rozhodnutí, schůzky) | řádek do `SUMMARIES` v `scripts/mapa.py` (název tématu → souhrnný uzel), pak `python3 scripts/mapa.py`; v grafu z něj vede linka ke každému repu, kde téma je |
 | nová plánovaná úloha (Mac i claude.ai) | `routines/README.md` (řádek a postava), prompt ideálně jako `routines/<nazev>.md` |
-| nový dashboard nebo artefakt, který Kuba používá denně | `knowledge/claude-workflow/Claude setup.md`, odkaz z dashboard a ze sourozeneckých dashboardů; vzhled podle kitu Kuba × Claude |
+| nový dashboard nebo artefakt, který Kuba používá denně | `knowledge/claude-workflow/Claude setup.md`, odkaz z Headquarters a ze sourozeneckých dashboardů; vzhled podle kitu Kuba × Claude |
 | nový skript nebo hook | `knowledge/claude-workflow/Jak funguje naše nastavení.md` (co dělá, kdy běží); hook i do `templates/git-root/README.md` a `templates/git-root/settings.json` |
 | změna, kterou má vědět každá session | `knowledge/claude-workflow/Jak funguje naše nastavení.md` (popis pro lidi) |
 

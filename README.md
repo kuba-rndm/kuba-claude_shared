@@ -8,7 +8,7 @@ Tohle je očištěná kopie živého systému pro práci s Claudem, který si po
 
 **Zpětná vazba, prosím.** Ať jsi s Claudem na začátku, nebo dál než já, napiš mi, co fungovalo a co ne. Začátečníka se Claude zeptá po týdnu (2 minuty), kdo je dál, hned po onboardingu vybere, co chce sdílet (posudek, workflow, skilly, zápisky). Jak na to: `ZPETNA-VAZBA.md`.
 
-**Do sdíleného repa nepushuj.** Máš do něj zápis jen proto, že GitHub u soukromého repa jinak neumí čtení. Svoje úpravy dělej ve vlastní kopii nebo forku. Aktualizace stahuje `scripts/start-ctenare.py` a přijme jen pravidelné exporty; cizí commity ukáže a nestáhne.
+**Do sdíleného repa nepushuj.** Svoje úpravy dělej ve vlastní kopii nebo forku. Aktualizace stahuje `scripts/start-ctenare.py` a přijme jen pravidelné exporty; cizí commity ukáže a nestáhne.
 
 Co se s tím dá dělat: `USE-CASES.md`.
 
