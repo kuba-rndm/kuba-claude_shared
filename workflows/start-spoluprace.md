@@ -6,7 +6,6 @@ aktualizovano: 2026-11-30
 
 # Start spolupráce: nabídka, první fáze, mail, živý dokument
 
-Navazuje na `novy-lead.md`. Pravidla ceny: `../standards/oceneni.md`, Kubův ceník `prace/cenik.md`, ceny konkrétní zakázky `prace/<klient>/docs/ceny.md`. První schůzka před nabídkou: `kickoff.md`. Co jde klientovi: `../standards/vystupy-ke-klientovi.md` a `../standards/penize-v-projektech.md`.
 
 ## Start bez workshopu: hotové hypotézy a ladění naživo [vysoká: Kuba rozhodl, použil u dvou klientů]
 - Kuba klasický explorační workshop jako kickoff už dělat nechce.
@@ -15,7 +14,6 @@ Navazuje na `novy-lead.md`. Pravidla ceny: `../standards/oceneni.md`, Kubův cen
 - Session 2 až 3 h hands-on: škrtá se, přepisuje wording na místě, odchází se s jednou hypotézou a linkami.
 - U víc rozhodovatelů (majitelé bez zkušenosti s kreativou) předchází výběru krátký dotazník s volbami A nebo B.
 - Příprava stojí zhruba jako workshop, ušetří se zápis a syntéza.
-- Otevřené: udělat z toho výchozí Start v ceníku (ceník zatím počítá s workshopem). Ceník: `prace/cenik.md`.
 
 ## Prověření pitche simulovanými oponenty [střední]
 Před odesláním pitche noční běh: agent „nejlepší designér“ vezme exploraci a navrhne vlastní postup a přístupy (jeden konzervativnější, jeden bold), subagenti ho challengeují (další art director nebo stratég, typický skeptický zákazník, člověk z provozu; u víc majitelů konzervativní majitel, který to musí pochopit za 30 sekund). Kuba výsledky ručně třídí. Kostra promptu: `../templates/prompts/pitch-s-oponenty.md`.

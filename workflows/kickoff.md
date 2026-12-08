@@ -12,7 +12,7 @@ První schůzka je před nabídkou. Nejde o workshop (explorační workshop jako
 ## Cíl schůzky
 Odejít s tím, co rozhoduje o nabídce a o první fázi:
 1. skutečný problém za zadáním (jejich slovy a Kubova hypotéza vedle),
-2. kdo rozhoduje a kolik lidí do toho mluví (koeficient ceny, `../standards/oceneni.md`),
+2. kdo rozhoduje a kolik lidí do toho mluví,
 3. rozpětí rozpočtu a termín,
 4. co ze stávajících aktiv držet, co rozvíjet, co pustit,
 5. domluvený další krok s datem (obvykle nabídka do X dnů).
@@ -76,8 +76,8 @@ Ke každé otázce vědět, co z odpovědi postavíme: jádro, důkaz, ideální
 - Co vás na vlastní značce štve nebo za co se stydíte? (co pustit)
 
 **Rozhodovatelé a rozpočet**
-- Kdo řekne konečné ano, a kdo může projekt zastavit? (decider, koeficient)
-- S jakým rozpětím rozpočtu počítáte? Stačí řád. (rozsah S, M, L podle `prace/cenik.md`)
+- Kdo řekne konečné ano, a kdo může projekt zastavit? (decider)
+- S jakým rozpětím rozpočtu počítáte? Stačí řád.
 
 **Termín**
 - Je datum, které nejde posunout (otevření, veletrh, sezóna)? (fázování, výrobní podklady s nejdelší lhůtou napřed)

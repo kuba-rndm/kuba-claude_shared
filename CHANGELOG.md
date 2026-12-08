@@ -4,6 +4,10 @@ Každý pátek nový export z originálu. Nejnovější nahoře.
 
 ## 2026-12-08
 
+- **upravené (6):** `USE-CASES.md`, `knowledge/branding/README.md`, `knowledge/pasti.md`, `knowledge/pasti/texty-nabidky-a-dokumenty.md`, `workflows/kickoff.md`, `workflows/start-spoluprace.md`
+
+## 2026-12-08
+
 - **upravené (38):** `.claude/skills/designing-visuals/SKILL.md`, `.claude/skills/zakladani-projektu/SKILL.md`, `USE-CASES.md`, `knowledge/README.md`, `knowledge/branding/Pastier, 4 brand fundamentals R.I.T.I. (Bold Brno 2023).md`, `"knowledge/branding/Workshop osobn\303\255 zna\304\215ky: proces a cvi\304\215en\303\255.md"`, `"knowledge/branding/Zna\304\215ka a identita, pou\304\215en\303\255 z praxe.md"`, `knowledge/branding/cviceni-brand-exploration.md`, `knowledge/branding/hrave-postavickove-identity.md`, `knowledge/branding/nabidky-a-prezentace.md`, `"knowledge/claude-workflow/Anthropic blog a engineering, v\303\275pisky (2026-11).md"`, `knowledge/claude-workflow/Modely, effort, prompty a kontext.md` a dalších 26
 
 ## 2026-12-08

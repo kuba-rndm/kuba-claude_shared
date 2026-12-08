@@ -17,7 +17,6 @@
 | `claimy-a-regulace.md` | claimy, copy, sporná slova v jídle (bio, zdraví, srovnání, dřívější cena), ekologická tvrzení, AI značení, financování v nabídkách | vysoká až střední |
 | `../../workflows/kickoff.md` | kickoff a první schůzka: příprava, dotazník, agenda, otázky pro majitele, co zapsat potom | střední |
 | `nabidky-a-prezentace.md` | nabídky jako systém, varianty pro rozhodovatele, vzory výstupů | střední |
-| `../../standards/oceneni.md` | cena za identitu, nabídka: balíčky S, M, L, vstupní projekt, retainer, koeficienty (částky v `prace/cenik.md`) | střední až vysoká |
 | `brand-manual.md` | stavba brand manuálu a design systému: kódy, škála písma, grid a okraje, layouty, struktura, test použitelnosti, pravidla copy, umbrella, registr faktů, AI v obrazech, art direction | střední až vysoká |
 | `design-md-principy.md` | 12 principů z DESIGN.md velkých značek, psaní pravidel pro agenty | střední |
 | `motion-explainer.md` | kinetic typo a explainer videa | střední |

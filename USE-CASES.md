@@ -34,7 +34,6 @@ Skutečné úkoly z provozu jednoho designéra na volné noze, bez jmen a detail
 - **Časované připomínky:** „v 9:10 se mě zeptej, jestli jsem poslal X“; ptá se každá session.
 
 ## Osobní věci (bez detailů)
-- **Rodinné plánování:** dárky, společný kalendář, sdílený dokument k odklikání.
 - **Hobby projekty:** fotokniha z analogových fotek (výběr a sazba po dvojstranách), ilustrovaná pohádka pro děti o tom, jak systém funguje, malé hry v prohlížeči.
 - **Vkus:** dotazník z vlastních uložených obrázků a profil vkusu, ze kterého pak vycházejí vizuály.
 - (nápad) **Jídelníček a nákup:** plán na týden podle toho, co je doma, a seznam do obchodu.
