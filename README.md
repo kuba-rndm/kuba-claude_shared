@@ -2,9 +2,18 @@
 
 Tohle je očištěná kopie živého systému pro práci s Claudem, který si postavil Kuba, designér a stratég na volné noze (značky, identita, komunikace). Ne hotový produkt, spíš dílna, ze které si vezmeš, co se ti hodí. Kopie se pravidelně přegenerovává z originálu, takže `git pull` stáhne novinky.
 
-**Jak začít:** naklonuj repo z GitHubu (`git clone https://github.com/kuba-rndm/kuba-claude_shared`) a otevři složku v Claude Code (desktop app nebo terminál). Claude při první session sám spustí `ONBOARDING.md` ve třech krocích: shrne, jak tě chápe z toho, co o tobě ví, doptá se na pár věcí klikacími odpověďmi a dá ti 3minutový dotazník, jak spolu pracovat (shrnutí, formát výstupů, otázky, rytmus a vzhled stránek). Pak doporučí, čím začít. Jde to i bez Claude Code: připoj repo z GitHubu k projektu na claude.ai, nebo nahraj složku jako archiv; Claude onboarding začne sám podle `CLAUDE.md`. Nejdřív se zeptá, kolik toho chceš: jen pár skillů, práce v projektech na claude.ai, nebo celý systém.
+**Jak začít (nemusíš nic klonovat):**
+1. **Dej svému Claudovi odkaz.** Zkopíruj text z https://git.kubanovak.cz a vlož ho do chatu, Coworku nebo Claude Code. Text vede na `PRO-CLAUDA.md`, rozcestník s přímými odkazy na každý soubor: Claude s přístupem na web si repo přečte sám (ověřeno 8. 12. 2026 v chatu na claude.ai; samotný odkaz na repo nestačí, GitHub složky automatickému čtení nepustí).
+2. **Nedaří se přístup ke GitHubu?** Stáhni ZIP (https://github.com/kuba-rndm/kuba-claude_shared/archive/refs/heads/main.zip, bez účtu) a přilož ho ke stejnému textu.
+3. **Claude Code:** `git clone https://github.com/kuba-rndm/kuba-claude_shared`, otevři složku a vlož stejný text; hooky pak hlídají onboarding i aktualizace.
 
-**Bez GitHubu, jen chat na claude.ai?** Startovní balíček na https://git.kubanovak.cz: 5 skillů v zipu k nahrání a krátký text do instrukcí projektu. Totéž je tady ve složce `startovni-balicek/`.
+Claude se nejdřív zeptá, kolik toho chceš (jen pár skillů, projekty na claude.ai, celý systém), a podle toho, kde jsi:
+- **Bez GitHubu (chat, Cowork):** vybere s tebou skilly a připraví ti je k nahrání (zip), dá text do instrukcí projektu a zapíše si poznámky o tobě.
+- **Máš vlastní repo a systém:** udělá posudek a konkrétní kusy převede do tvého repa (po tvém ano).
+- **Máš GitHub, systém zatím ne:** nabídne ti vlastní repo z kostry (CLAUDE.md, memory, vybrané skilly, rutiny) a tohle repo jako `upstream` pro aktualizace.
+- **Aktualizace:** s GitHubem `git pull` z upstreamu (`scripts/start-ctenare.py`); bez GitHubu týdenní připomínka, kde ji tvůj Claude umí (naplánovaná úloha), nebo RSS https://github.com/kuba-rndm/kuba-claude_shared/commits/main.atom. Co je nového, je v `CHANGELOG.md`.
+
+Chceš jen pár skillů hned? Startovní balíček: 5 hotových zipů a text do instrukcí projektu ve `startovni-balicek/` a na https://git.kubanovak.cz.
 
 **Nic se neposílá ven.** Repo zpracovává jen tvůj Claude. Zpětnou vazbu na konci vybíráš a posíláš sám.
 

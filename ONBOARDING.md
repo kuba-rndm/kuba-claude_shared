@@ -20,6 +20,19 @@ Never make them wait for something you could have built earlier. Whenever a late
 - **As soon as the look is known** (their own kit, or the `vzhled` card answered): start the profile page or the 3 explorations right away, before you confirm the other answers.
 Skip a background build only when it would most likely be thrown away (e.g. explorations before you know whether they want their own look). Say in one line what is being prepared ("mezitím ti chystám …"), never make them watch it.
 
+### Where you are reading this from (check before Step 0, silently)
+- **A folder** (Claude Code or a local copy): read files directly; hooks may run (`.claude/settings.json`).
+- **A link only** (chat, Cowork, any AI with web access): read through `PRO-CLAUDA.md`, which lists a direct raw link for every file. Open files as you need them. github.com folder pages are blocked for automatic reading and you cannot build raw links yourself: use only links from `PRO-CLAUDA.md` or `SOUBORY.txt`. If a file will not open, say so and ask for the ZIP (https://github.com/kuba-rndm/kuba-claude_shared/archive/refs/heads/main.zip); never invent content.
+- **An attached ZIP**: unzip it if you can run code; if you cannot, say so and ask for the link route or the few files you need.
+Nothing runs in the link and ZIP routes, so the safety check is only "co by se spustilo, kdyby sis to naklonoval" in one line.
+
+### How you will implement it (pick by their situation; ask once, clickable, if unclear)
+1. **No GitHub (chat, Cowork):** after the plan, build the picked skills for them natively: where you can create files, make each skill a zip (skill folder at the top) for them to download and upload in Customize, Skills; for the five starter skills just link the ready zips (`startovni-balicek/`). Give the project instructions to copy (`startovni-balicek/instrukce-projektu.md`, adapted). Save what you learned about them to your memory if you have one; otherwise put a short "o mně" block at the top of their project instructions. Their `memory/ja.md` lines go there too.
+2. **Own GitHub and own system:** run the posudek (`ZPETNA-VAZBA.md` part B) against their repo, then propose concrete merges into their repo: file by file, what to take, adapted to their conventions; change their repo only after their yes, one change at a time (branch or PR if they use them).
+3. **Beginner with a GitHub account:** offer their own repo built from this skeleton: a new private repo (`gh repo create <name> --private` or on github.com), with `CLAUDE.md` rewritten about them, `memory/`, the picked skills under `.claude/skills/`, `templates/project/`, and later routines; this repo added as `upstream` (`git remote add upstream https://github.com/kuba-rndm/kuba-claude_shared`) so updates are a `git fetch upstream` away. A public fork is not the default (their memory would be public).
+4. **Updates:** with GitHub: `scripts/start-ctenare.py` (this copy) or `git fetch upstream` (own repo). Without GitHub: offer a weekly reminder where their Claude supports scheduled tasks (on claude.ai the Scheduled section): once a week open `https://github.com/kuba-rndm/kuba-claude_shared/commits/main.atom` or the raw `CHANGELOG.md` from `PRO-CLAUDA.md` and say in 3 lines what is new for them. If scheduled tasks are not available, tell them to subscribe to the Atom feed or to ask "co je nového" once a week.
+Remember it as `Cesta: bez-githubu|vlastni-repo|nove-repo|claude-code` in `memory/ja.md` (or your memory).
+
 ### Step 0: scope first (one question, first message)
 Greet them in one line, then ask exactly one clickable question (AskUserQuestion in Claude Code; numbered options in chat): **„Kolik toho chceš?“** Options, in this order (if their context already shows the answer, put that one first and mark it as your pick):
 1. **Jen pár skillů (5 minut)**: 2 or 3 skills that fit their work and how to install them. → route **rychlá**

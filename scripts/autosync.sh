@@ -6,6 +6,9 @@
 set -u
 ROOT="$(git rev-parse --show-toplevel 2>/dev/null || echo "${CLAUDE_PROJECT_DIR:-.}")"
 cd "$ROOT" || exit 0
+# Generated repos are never synced: the shared copy is built and pushed only by export-sdileni.py.
+# (8. 12. 2026: the root SessionEnd loop committed a half-built export there and opened PR #1 in the public repo.)
+case "$(git remote get-url origin 2>/dev/null)" in *kuba-claude_shared*) exit 0 ;; esac
 STATUS="$ROOT/.claude/sync-status"
 log() { mkdir -p "$ROOT/.claude"; echo "$(date '+%Y-%m-%d %H:%M') $1" > "$STATUS"; echo "$1" >&2; }
 PROTECTED='^(CLAUDE\.md|\.claude/|standards/|scripts/)'

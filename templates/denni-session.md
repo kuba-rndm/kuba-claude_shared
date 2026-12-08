@@ -26,6 +26,7 @@ aktualizovano: 2026-12-07
 
 ## On start
 0. First tool call: `set_session_title` ("self") to the exact name the starting prompt gives in quotes (Kuba, 7. 12. 2026: the session kept an app-generated title). Then run `python3 kuba-claude/scripts/pripominky.py den-start` so no other session offers today's daily session again.
+0. Turn on Remote Control for this session (`set_remote_control` with `session_id: "self"`, `enabled: true`) so Kuba can steer it from his phone (Kuba, 8. 12. 2026). Side sessions stay off unless he asks.
 1. Must-read per `kuba-claude/CLAUDE.md` How to work 4, `python3 kuba-claude/scripts/hodiny.py navrhy` (approve hours first), open reminders `python3 kuba-claude/scripts/pripominky.py seznam`.
 1b. Refresh the Úkoly page context: `python3 osobni/scripts/den.py feed > <scratch>/feed.json`, then ArtifactData set on (soukromý artefakt), collection `data artefaktu`, doc `current` (read it first for `if_version`). Also sync tasks (`ukoly.py sync`, rule Tasks) so the page and git agree before you plan.
 2. Build the day: tasks due today, overdue and tomorrow from `osobni/`; today's and tomorrow's events in the primary and kreativní agentura calendars; "Stav teď" and "Další krok" of the projects those tasks touch (`kuba-claude/memory/projekty.md` → each project's `LOG.md`); anything Kuba said yesterday was for today (`osobni/`, yesterday's lines).
