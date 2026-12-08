@@ -1,0 +1,22 @@
+name: Skill nebo workflow
+description: Sdílej skill, workflow nebo pravidlo, které ti funguje. Zip skillu přetáhni do pole níž.
+title: "Skill: "
+labels: ["skill"]
+body:
+  - type: input
+    id: nazev
+    attributes:
+      label: Název
+    validations:
+      required: true
+  - type: textarea
+    id: co
+    attributes:
+      label: Co to dělá a kdy to používáš
+    validations:
+      required: true
+  - type: textarea
+    id: soubory
+    attributes:
+      label: Soubory
+      description: Přetáhni sem zip skillu, nebo vlož SKILL.md. Očisti ho od jmen klientů, lidí a soukromých údajů. Větší věci raději jako pull request z forku do prispevky/.

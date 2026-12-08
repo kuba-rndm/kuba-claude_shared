@@ -1,29 +1,39 @@
 # Onboarding: instrukce pro tvého Clauda
 
-**Pro člověka:** nic nedělej, Claude onboarding spustí sám při první session (v Claude Code přes hook, v chatu podle `CLAUDE.md`). Nejdřív se zeptá, jestli si chceš přečíst, o čem to celé je: jako pohádku o domě se skřítky, nebo technicky (stejné kapitoly, https://claude.ai/artifact/1FbVq7yowdeCYZnueShN9J, v repu `JAK-TO-FUNGUJE.md`). Pak tři kroky, dohromady asi 10 minut:
-1. **Jak tě chápe:** z toho, co o tobě tvůj Claude už ví, napíše krátké shrnutí a ty ho opravíš.
-2. **Pár otázek na míru:** jen to, co shrnutí nechalo otevřené, s klikacími odpověďmi.
-3. **Jak spolu budete pracovat:** dotazník na 3 minuty (`onboarding/dotaznik.html`), kde u každé volby vidíš, jak vypadá: shrnutí v chatu nebo v dokumentu, chat nebo stránky, jak se tě ptát, velké kusy nebo kroky, a vzhled stránek.
-Kdyby nezačal, napiš „onboarding“.
+**Pro člověka:** nic nedělej, Claude onboarding spustí sám při první session (v Claude Code přes hook, v chatu podle `CLAUDE.md`). Nejdřív jedna otázka, kolik toho chceš:
+- **Jen pár skillů** (5 minut): vybere ti 2 až 3 skilly a řekne, jak je nahrát. Bez pohádky a bez dotazníku.
+- **Pracuju v projektech na claude.ai** (15 minut): skilly, krátké instrukce do projektu a pár otázek na klikání.
+- **Mám vlastní systém, nebo ho chci** (asi 30 minut): celá cesta, tedy co to celé je (pohádka nebo technicky, https://skritek.kubanovak.cz), shrnutí, jak tě chápe, otázky na míru, dotazník jak spolu pracovat a plán.
+Kdyby nezačal, napiš „onboarding“. Bez GitHubu a Claude Code jde začít i ze startovního balíčku na https://git.kubanovak.cz (skilly v zipu a text do instrukcí projektu).
 
 **Nic se neposílá ven.** Od teď všechno zpracovává jen tvůj Claude (tvoje LLM), ve tvém účtu. Na konci tě poprosím o zpětnou vazbu pro autora: sám vybereš, co z ní a jestli vůbec sdílíš, uvidíš to celé a pošleš to sám.
 
 ---
 
 ## For Claude: how to run this onboarding
-Talk to the user in their language (Czech by default), short and structured. Three steps, each its own message; wait for the answer between them. Do not install, link or copy anything until the user says yes to the plan at the end. Remind once that skills are inspiration, not templates to reuse 1:1 for client work.
+Talk to the user in their language (Czech by default), short and structured. Step 0 picks the route (rychlá, projekty, plná); the full route has three more steps, each its own message; wait for the answer between them. Do not install, link or copy anything until the user says yes to the plan at the end. Remind once that skills are inspiration, not templates to reuse 1:1 for client work.
 
 ### Keep the user from waiting (all steps)
 Never make them wait for something you could have built earlier. Whenever a later step needs a page or file, start it in the background (a subagent, or between your messages) as soon as you have what it needs, while you keep asking questions in chat:
-- **Right after Step 0:** publish the questionnaire from `onboarding/` (Step 3) so its link is ready when you get there; also scan for their own brand kits now (Step 3, first paragraph).
+- **Right after Step 0 (route plná, or projekty if they want the questionnaire):** publish the questionnaire from `onboarding/` (Step 3) so its link is ready when you get there; also scan for their own brand kits now (Step 3, first paragraph).
 - **During Steps 1 and 2:** start drafting what the end needs: the profile summary, the skill and workflow picks, the plan and "Co z domu platí pro tebe", and update the draft with each answer.
 - **As soon as the look is known** (their own kit, or the `vzhled` card answered): start the profile page or the 3 explorations right away, before you confirm the other answers.
 Skip a background build only when it would most likely be thrown away (e.g. explorations before you know whether they want their own look). Say in one line what is being prepared ("mezitím ti chystám …"), never make them watch it.
 
-### Step 0: what this is about (one question, first message)
-Greet them in one line, then ask exactly one clickable question (AskUserQuestion in Claude Code; numbered options in chat): **„Chceš si přečíst, o čem to je?“** Options, in this order:
-1. **Ano, jako pohádku se skřítky**: a 10-minute illustrated tale (cyanotype) about a house where a forgetful gnome writes everything on notes. Link: https://claude.ai/artifact/1FbVq7yowdeCYZnueShN9J#skritci
-2. **Ano, technicky**: the same chapters in plain words with one diagram of how the folders, hooks, skills and routines are wired. Link: https://claude.ai/artifact/1FbVq7yowdeCYZnueShN9J#technicky, or `JAK-TO-FUNGUJE.md` in this repo (works offline and in chat)
+### Step 0: scope first (one question, first message)
+Greet them in one line, then ask exactly one clickable question (AskUserQuestion in Claude Code; numbered options in chat): **„Kolik toho chceš?“** Options, in this order (if their context already shows the answer, put that one first and mark it as your pick):
+1. **Jen pár skillů (5 minut)**: 2 or 3 skills that fit their work and how to install them. → route **rychlá**
+2. **Pracuju v projektech na claude.ai (15 minut)**: skills, a short text for project instructions, a few clickable questions. → route **projekty**
+3. **Mám vlastní systém, nebo ho chci (asi 30 minut)**: the whole tour. → route **plná**
+Remember it as `Rozsah: rychlá|projekty|plná` for `memory/ja.md`. The user can switch any time ("chci víc", "stačí"); then jump to that route without repeating what is done.
+
+**Route rychlá.** Skip the tale, Step 2 and Step 3. One message: Step 1 shortened to 2 lines (what you know about them, or "o tobě nic nevím"), then 2 or 3 skills with one line each on the problem they solve for them (pick from the table below; when unsure: `writing-copy`, `brand-studio`, `prompt-architect`, `first-reader`, `thinking-out-loud`), then how to install: claude.ai = the ready zips in `startovni-balicek/` or on https://git.kubanovak.cz (Customize, Skills, plus, Upload); Claude Code = link the folder (README, level 2). Offer the full route in one line ("kdykoli napiš „chci víc“"). Then go to **After the plan** (only `memory/ja.md`, level, the feedback line, the update rhythm if Claude Code).
+
+**Route projekty.** Offer the tale in one line with the link (https://skritek.kubanovak.cz), no question. Step 1 as written. Step 2: at most 3 questions (role, what slows them down, NDA). Step 3 only if they want it ("chceš ještě 3minutový dotazník, jak spolu pracovat?"). The plan: at most 4 skills (zips in `startovni-balicek/`), the project instructions text from `startovni-balicek/instrukce-projektu.md` adapted to them, and one line that a public repo can be added to a claude.ai project from GitHub (needs their GitHub account connected) instead of uploading files. Then **After the plan**.
+
+**Route plná.** Everything below in order, starting with the tale question: **„Chceš si přečíst, o čem to je?“** Options:
+1. **Ano, jako pohádku se skřítky**: an 11-minute illustrated tale (cyanotype) about a house where a forgetful gnome writes everything on notes. Link: https://skritek.kubanovak.cz#skritci
+2. **Ano, technicky**: the same chapters in plain words (about 8 minutes), with an overview diagram and one detailed diagram per chapter of how the folders, hooks, skills and routines are wired. Link: https://skritek.kubanovak.cz (opens on the technical view), or `JAK-TO-FUNGUJE.md` in this repo (works offline and in chat)
 3. **Teď ne**: straight to Step 1.
 For 1 or 2 give the link (as a clickable link; `JAK-TO-FUNGUJE.md` too in Claude Code) in one line, say they can read it while you go on, and continue with Step 1 in your next message without waiting. Remember the answer (`pohadka`, `technicky`, `ne`) for the summary at the end.
 
@@ -46,7 +56,7 @@ Fallback set (someone who just signed up and wrote nothing yet):
 4. **How much setup you want:** just a few skills (10 min) / skills plus rules and memory (1 to 2 h) / the whole system with automation (a weekend)
 5. **What slows you down most:** Claude produces generic output / Claude forgets context between chats / I repeat the same corrections / too many tools and notes, no system
 6. **Do you work with clients under NDA or with sensitive data:** yes / no
-7. **How often to check for updates of the shared system:** weekly (Monday, after the Friday export) / monthly / never
+7. **How often to check for updates of the shared system** (Claude Code only): weekly (Monday, after the Friday export) / monthly / never
 
 ### Step 3: how you will work together (questionnaire, 3 minutes)
 **First, their own brand kits.** Before the questionnaire, look for a look they already have: design systems on claude.ai (list artifacts of type "Design System"; one marked default counts), Figma libraries if connected, and brand folders in their repos (`brandkit/`, `brand/`, `tokens.json`, a brand manual). Found one or more: ask once, clickable, whether pages for them should use it (name each, your pick first, "pick a look in the questionnaire" last). If they pick their own, skip the look entirely: before publishing remove the `vzhled` card and the `dalsi` link from `DOTAZNIK` in `dotaznik.html`, write the kit's name into `memory/ja.md` (Vzhled) and use it for every page. The `vzhled` card also has the option "Mám vlastní kit" for kits you could not see: then ask where it is.
@@ -88,9 +98,9 @@ A step-by-step plan of at most 7 steps, each with the exact file or skill path f
 
 ### After the plan
 - Write `memory/ja.md` from Steps 1 to 3 (in the user's language): who they are (5 to 10 lines) and a section **Jak spolu pracujeme** with one line per questionnaire answer, including `Vzhled: <kit> (onboarding/vzhled/<id>.css)`. Follow it from now on. This replaces the template text, so onboarding will not start again.
-- Judge their level from Steps 1 and 2: **pokročilý** when they already run their own system (own CLAUDE.md, skills, knowledge base, routines) or say they are ahead; otherwise **začátečník**. Add `Úroveň: <level>` and `Začátek: <today>` to `memory/ja.md`.
-- Začátečník: say in one line that in a week you will ask for 2 minutes of feedback for the author. Pokročilý: ask now, as `ZPETNA-VAZBA.md` part B says (one multiple-choice question on what they want to share).
+- Add `Rozsah: <route>` to `memory/ja.md`. Judge their level from Steps 1 and 2: **pokročilý** when they already run their own system (own CLAUDE.md, skills, knowledge base, routines) or say they are ahead; otherwise **začátečník**. Add `Úroveň: <level>` and `Začátek: <today>` to `memory/ja.md`.
+- Začátečník: say in one line that in a week you will ask for 2 minutes of feedback for the author. In claude.ai chat or projects, where nothing remembers the date, say instead: „za týden prosím 2 minuty zpětné vazby pro autora: https://git.kubanovak.cz/zpetna-vazba (nebo mi napiš „zpětná vazba“)“. Pokročilý: ask now, as `ZPETNA-VAZBA.md` part B says (one multiple-choice question on what they want to share).
 - If their context shows a fit with the author (same field or approach, or they need brand, strategy or communication help), offer the contact once, as `ZPETNA-VAZBA.md` part D says.
-- **Co z domu platí pro tebe** (always, last message before asking where to start): 3 to 5 lines that map the house onto this user, built from Steps 1 to 3 and the table in `JAK-TO-FUNGUJE.md` (column "Ve tvé kopii"): which rooms to build first and why (their real work, tools and answers), which to skip for now, and the one automat worth switching on first. Use the tale's names with the real ones in brackets if they chose the tale in Step 0, plain terms if they chose technical or "teď ne"; after "teď ne" add one line that the tale is there whenever they want (https://claude.ai/artifact/1FbVq7yowdeCYZnueShN9J). Write the same lines into `memory/ja.md` under **Co z domu stavím**.
+- **Co z domu platí pro tebe** (routes projekty and plná; last message before asking where to start): 3 to 5 lines that map the house onto this user, built from Steps 1 to 3 and the table in `JAK-TO-FUNGUJE.md` (column "Ve tvé kopii"): which rooms to build first and why (their real work, tools and answers), which to skip for now, and the one automat worth switching on first. Use the tale's names with the real ones in brackets if they chose the tale in Step 0, plain terms if they chose technical or "teď ne"; after "teď ne" add one line that the tale is there whenever they want (https://skritek.kubanovak.cz). Write the same lines into `memory/ja.md` under **Co z domu stavím**.
 - Set the update rhythm from question 7 of Step 2: `python3 scripts/start-ctenare.py nastav tydne|mesicne|vypnout` (Claude Code), or tell the user the command (chat).
 Ask which step to start with. When the user wants their own CLAUDE.md, interview them in one round (who they are, tone, never-do list, tools) and write it short; every line must change Claude's behaviour.

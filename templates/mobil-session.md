@@ -21,7 +21,7 @@ Find it with `list_sessions` (mine): the session whose title starts with today's
 After every change you make (file pushed, artifact edited, event created, draft written), send today's main session one line with `send_message` (priority `later`): what changed and where (path or link). It lets the day's plan and logs stay true without Kuba relaying anything. Requests Kuba gives here for the Mac go the same way, marked as his request from the phone.
 
 ## Logs and tasks
-Same rules as anywhere (`CLAUDE.md`): tasks to `osobni/` and the artifact at once, project log per `scripts/projekt-log.py`, autosync by hand before you finish (hooks do not run in a multi-repo cloud session).
+Same rules as anywhere (`CLAUDE.md`): tasks to `osobni/` and the artifact at once, project log per `scripts/projekt-log.py`, autosync by hand right after every change, in every repo you touched, not only before you finish (hooks do not run in a multi-repo cloud session, and the main session on the Mac only sees what is pushed; Kuba, 8. 12. 2026).
 
 ## Limits
 - Messages reach the Mac only while the Claude app runs there; otherwise they wait.
