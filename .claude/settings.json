@@ -35,11 +35,6 @@
             "type": "command",
             "command": "bash \"${CLAUDE_PROJECT_DIR}\"/scripts/kontext-start.sh",
             "timeout": 10
-          },
-          {
-            "type": "command",
-            "command": "f=\"${CLAUDE_PROJECT_DIR}/scripts/projekt-log.py\"; [ -f \"$f\" ] && python3 \"$f\" --hook start; true",
-            "timeout": 10
           }
         ]
       },
@@ -50,38 +45,6 @@
             "type": "command",
             "command": "bash \"${CLAUDE_PROJECT_DIR}\"/scripts/kontext-start.sh",
             "timeout": 10
-          },
-          {
-            "type": "command",
-            "command": "f=\"${CLAUDE_PROJECT_DIR}/scripts/projekt-log.py\"; [ -f \"$f\" ] && python3 \"$f\" --hook start; true",
-            "timeout": 10
-          }
-        ]
-      }
-    ],
-    "UserPromptSubmit": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "f=\"${CLAUDE_PROJECT_DIR}/scripts/projekt-log.py\"; [ -f \"$f\" ] && python3 \"$f\" --hook prompt; true",
-            "timeout": 5
-          },
-          {
-            "type": "command",
-            "command": "f=\"${CLAUDE_PROJECT_DIR}/scripts/kontext-hlidac.py\"; [ -f \"$f\" ] && python3 \"$f\" --hook prompt; true",
-            "timeout": 5
-          }
-        ]
-      }
-    ],
-    "Stop": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "f=\"${CLAUDE_PROJECT_DIR}/scripts/projekt-log.py\"; [ -f \"$f\" ] && python3 \"$f\" --hook stop; true",
-            "timeout": 15
           }
         ]
       }

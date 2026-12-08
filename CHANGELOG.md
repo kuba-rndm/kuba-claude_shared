@@ -4,6 +4,12 @@ Každý pátek nový export z originálu. Nejnovější nahoře.
 
 ## 2026-12-08
 
+- **upravené (3):** `.claude/settings.json`, `CLAUDE.md`, `scripts/kontext-start.sh`
+- **nové (1):** `.gitignore`
+- **odebrané (2):** `PRO-CLAUDA.md`, `SOUBORY.txt`
+
+## 2026-12-08
+
 - **odebrané (2):** `PRO-CLAUDA.md`, `SOUBORY.txt`
 
 ## 2026-12-08

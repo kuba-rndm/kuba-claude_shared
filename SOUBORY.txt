@@ -4,6 +4,7 @@ https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/.github/ISSU
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/.github/ISSUE_TEMPLATE/posudek.yml
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/.github/ISSUE_TEMPLATE/skill.yml
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/.github/ISSUE_TEMPLATE/zpetna-vazba.yml
+https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/.gitignore
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/CHANGELOG.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/CLAUDE.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/JAK-TO-FUNGUJE.md

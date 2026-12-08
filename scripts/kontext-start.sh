@@ -9,8 +9,3 @@ echo "POVINNÉ ČTENÍ: než uděláš první skutečnou práci, přečti tyhle 
 for f in $files; do
   [ -f "$here/$f" ] && echo "- ${pre}$f ($(wc -w < "$here/$f" | tr -d ' ') slov)"
 done
-navrhy="$(python3 "$here/scripts/hodiny.py" navrhy 2>/dev/null)"
-if [ -n "$navrhy" ]; then
-  echo "NÁVRHY HODIN ke schválení (večerní správce z logu): ukaž je Kubovi jako první věc, jednou otázkou s tlačítky (schválit vše / upravit). Pak ${pre}scripts/hodiny.py schval|zamitni <klient> <datum> [hodiny]:"
-  echo "$navrhy" | sed 's/^/- /'
-fi

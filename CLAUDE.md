@@ -45,7 +45,7 @@ This is a generalized version of one designer's working rules. Rewrite the "Who 
 
 ## Repo rules
 - This repo is the brain. Client work lives in separate repos (`templates/client-repo/`); private notes about clients (hours, prices, contracts) in a separate private repo; personal life in another. Never copy one client's material into another client's repo.
-- Every project keeps a `LOG.md` (`scripts/projekt-log.py <project> --zaloz`); hooks remind you.
+- Every project keeps a `LOG.md` (`scripts/projekt-log.py <project> --zaloz`). In the shared copy its reminder hooks are off (they write outside this folder); switch them on in your own repo once your workspace layout matches the script.
 - Never move or rename files by hand: `scripts/presun.py <old> <new>` rewrites every reference. `scripts/kontrola-odkazu.py` lists broken links.
 - Structure changes (new repo, skill, scheduled task) go into the registry in the same session: `workflows/zmena-struktury.md`.
 - New know-how: a note in the right `knowledge/` folder plus a line in that folder's README. One topic per note. Prune instead of piling up.
