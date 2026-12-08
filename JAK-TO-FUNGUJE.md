@@ -1,6 +1,6 @@
 # Jak to funguje
 
-Technický popis originálu, ze kterého je tahle kopie, pro člověka, který neprogramuje. Totéž jako ilustrovaná pohádka o domě se skřítky (kyanotypie) a s přepínačem na technický pohled je tady: https://claude.ai/artifact/1FbVq7yowdeCYZnueShN9J (záložka Skřítci nebo Technicky).
+Technický popis originálu, ze kterého je tahle kopie, pro člověka, který neprogramuje. Totéž technicky s diagramem ke každé kapitole, nebo jako ilustrovaná pohádka o domě se skřítky (kyanotypie), je tady: https://skritek.kubanovak.cz (záložka Technicky nebo Pohádka se skřítky).
 
 **Jedna věta:** Claude si mezi rozhovory nic nepamatuje, proto všechno, co má vědět, žije v textových souborech ve složkách s historií (git repa), a malé automaty (hooky) zařídí, že je na začátku přečte, během práce zapisuje a na konci uloží.
 
