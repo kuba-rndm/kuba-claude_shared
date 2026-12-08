@@ -4,6 +4,10 @@ Každý pátek nový export z originálu. Nejnovější nahoře.
 
 ## 2026-12-08
 
+- **upravené (38):** `.claude/skills/designing-visuals/SKILL.md`, `.claude/skills/zakladani-projektu/SKILL.md`, `USE-CASES.md`, `knowledge/README.md`, `knowledge/branding/Pastier, 4 brand fundamentals R.I.T.I. (Bold Brno 2023).md`, `"knowledge/branding/Workshop osobn\303\255 zna\304\215ky: proces a cvi\304\215en\303\255.md"`, `"knowledge/branding/Zna\304\215ka a identita, pou\304\215en\303\255 z praxe.md"`, `knowledge/branding/cviceni-brand-exploration.md`, `knowledge/branding/hrave-postavickove-identity.md`, `knowledge/branding/nabidky-a-prezentace.md`, `"knowledge/claude-workflow/Anthropic blog a engineering, v\303\275pisky (2026-11).md"`, `knowledge/claude-workflow/Modely, effort, prompty a kontext.md` a dalších 26
+
+## 2026-12-08
+
 - **nové (1):** `.claude/skills/strecha-fve/assets/k2/README.md`
 - **odebrané (8):** `.claude/skills/strecha-fve/assets/k2/basicrail-vlnity-plech.json`, `.claude/skills/strecha-fve/assets/k2/d-dome-6-xpress.json`, `.claude/skills/strecha-fve/assets/k2/falc-svorky.json`, `.claude/skills/strecha-fve/assets/k2/obecne.json`, `.claude/skills/strecha-fve/assets/k2/s-dome-6-xpress.json`, `.claude/skills/strecha-fve/assets/k2/singlerail-splicefoot.json`, `.claude/skills/strecha-fve/assets/k2/singlerail-stresni-hak.json`, `.claude/skills/strecha-fve/assets/k2/stokrouby.json`
 - **upravené (16):** `JAK-TO-FUNGUJE.md`, `KONTAKT.md`, `"knowledge/claude-workflow/claude.ai n\303\241pov\304\233da a novinky, v\303\275pisky (2026-11).md"`, `knowledge/pasti.md`, `knowledge/pasti/system-a-nastroje.md`, `knowledge/reference/inspirace-a-zajimavosti.md`, `knowledge/remeslo/ai-znaky-v-prispevcich.md`, `knowledge/uceni/Lessons learned Claude.md`, `knowledge/z-praxe-apple-notes/README.md`, `routines/vecerni-spravce.md`, `standards/spoluprace-s-kubou.md`, `templates/denni-session.md` a dalších 4

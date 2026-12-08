@@ -177,7 +177,7 @@ def build(name, place, rules, parent=None, extra=(), clean=True, outplace=None):
         if topic not in topics:
             continue
         units = topics[topic]
-        # specific part first, the shared parent after it (Kuba, 1. 12. 2026): "Rozhodnutí (studio interiérů)", not "studio interiérů, rozhodnutí"
+        # specific part first, the shared parent after it (Kuba, 1. 12. 2026): "Rozhodnutí (klient A)", not "klient A, rozhodnutí"
         short = "systém" if name == "Systém a know-how" else name
         tname = f"{topic} ({short})"
         tpath = os.path.join(out, "_mapa", tname)

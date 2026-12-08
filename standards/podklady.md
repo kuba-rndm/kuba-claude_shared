@@ -34,7 +34,7 @@ Projdi všechny zdroje (soupis) a s každým udělej jedno ze tří:
 - Obsah doslova, bez úprav (jen převod do markdownu). Vlastní komentář nepatří do snímku, patří do výtahů (`brand-context.md`, `facts.md`, decisions).
 - **Kotlíky, brainstormy, research od AI:** pod frontmatter řádek `> Kotlík: zdroj inspirace, ne pravdy. Fakta a rozhodnutí platí jen z decisions, brand-context a od klienta.` a `jistota: nízká`.
 - Originál se změnil: nový snímek s novým datem, starý zůstává (historie).
-- **Snímek není zpracování.** Když podklad obsahuje zápis ze schůzky, rozhodnutí, úkoly nebo nový termín, zpracuj ho hned při ukládání: zápis do `docs/schuzky/` (sdílené repo: čistá verze bez interních věcí), rozhodnutí do `docs/decisions/`, otevřené body, úkoly do Kubova seznamu, „Next step“ v CLAUDE.md projektu, `LOG.md` a `memory/projekty.md`. (Případ: zápis z studio interiérů 25. 11. ležel dva dny jen jako snímek.)
+- **Snímek není zpracování.** Když podklad obsahuje zápis ze schůzky, rozhodnutí, úkoly nebo nový termín, zpracuj ho hned při ukládání: zápis do `docs/schuzky/` (sdílené repo: čistá verze bez interních věcí), rozhodnutí do `docs/decisions/`, otevřené body, úkoly do Kubova seznamu, „Next step“ v CLAUDE.md projektu, `LOG.md` a `memory/projekty.md`. (Případ: zápis z klient A 25. 11. ležel dva dny jen jako snímek.)
 
 ## Kam
 - Smí to vidět klient (jeho vlastní podklady, veřejné texty): `client-<x>/podklady/`.

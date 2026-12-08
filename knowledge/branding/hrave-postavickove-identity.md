@@ -1,6 +1,6 @@
 ---
 tema: Hravé identity postavené na postavičce, očích nebo ilustraci (yiayia and friends a podobné), co z nich brát a co ne
-zdroj: rešerše 2. 12. 2026 (Red Dot, A-G-I, The Dieline, ccmagazine, European Design Awards, D&AD, It's Nice That, CAVU; odkazy u tvrzení), Kubovy fotky z obchodu 2. 12. 2026 (prace/vyrobce-snacku/podklady/reference-2026-12-02/)
+zdroj: rešerše 2. 12. 2026 (Red Dot, A-G-I, The Dieline, ccmagazine, European Design Awards, D&AD, It's Nice That, CAVU; odkazy u tvrzení), Kubovy fotky z obchodu 2. 12. 2026 (prace/klient-c/podklady/reference-2026-12-02/)
 jistota: střední (fakta o yiayia ze dvou a více zdrojů; Sardinha a autoři kuchařek neověřeni)
 aktualizovano: 2026-12-02
 ---
@@ -33,7 +33,7 @@ Kuba (2. 12. 2026): yiayia and friends je „mega hezký“ a relevantní, kdyko
 | Značka | Princip | Brát | Nebrat |
 |---|---|---|---|
 | **Living Things** (probiotická limonáda, Studio Nari, Londýn) | usměvavé slunce, „aby se divák usmál“; vlnité samolepkové tvary jako biom přátelských bakterií; wordmark z písma Agrandir [důkaz, [It's Nice That](https://itsnicethat.com/articles/studio-nari-living-things-graphic-design-project-240724)] | abstraktní tvar s významem produktu (bakterie jako veselé skvrny) | jiný zdroj přisuzuje design PepsiCo Design & Innovation, autorství ověřit, než ho citujeme |
-| **Poppi** (americká prebiotická limonáda) | sytý přechod barvy na příchuť, kulaté hravé písmo, ikony příchutí v zaobleném čtverci, koláž produktu a suroviny, vlnité okraje na webu [z fotek; brand ID podle [CAVU](https://cavuconsumer.com/case-study/poppi-1/), který je zároveň investor, agentura neověřená] | systém ikon příchutí, který funguje na obalu i v e-shopu; radost barvy | plechovku, logo, ovoce a hvězdy v jejich stylu; křiklavá plocha s velkým číslem čte jako fitness a sleva (Kuba, výrobce snacků kolo 9) |
+| **Poppi** (americká prebiotická limonáda) | sytý přechod barvy na příchuť, kulaté hravé písmo, ikony příchutí v zaobleném čtverci, koláž produktu a suroviny, vlnité okraje na webu [z fotek; brand ID podle [CAVU](https://cavuconsumer.com/case-study/poppi-1/), který je zároveň investor, agentura neověřená] | systém ikon příchutí, který funguje na obalu i v e-shopu; radost barvy | plechovku, logo, ovoce a hvězdy v jejich stylu; křiklavá plocha s velkým číslem čte jako fitness a sleva (Kuba, klient C kolo 9) |
 | **Sardinha** (portugalské sardinky, krabičky na fotce) | sytě červená krabička, jedna malá kreslená ryba, hodně prázdna | odvaha nechat obal skoro prázdný a dát jednu postavu | značku jsem nedohledal, jen z fotky [hypotéza] |
 | **Very Good Salads** (kuchařka Very Good Falafel, Melbourne) | riso look, překrývající se barvy zeleniny | riso jako levná cesta k řemeslu | ilustrátor neověřen |
 | **Bowls & Broths** (Pippa Middlehurst, Quadrille 2021) | obálka Han Valentine (Manchester): miska skládaná z plochých vrstev [důkaz, Hardie Grant, článek se nenačetl, jen shrnutí] | plochá vrstvená ilustrace jídla | misku jako hlavní motiv u cereálií (u nás zakázané) |

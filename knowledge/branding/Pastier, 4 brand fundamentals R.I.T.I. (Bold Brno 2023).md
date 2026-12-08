@@ -82,10 +82,10 @@ Struktura „Chaos-Proof značky" ([[Pastier, 4 brand fundamentals (Bold Brno 20
 - „Robte to poriadne. R.I.T.I."
 
 ## Jak to použít u mě
-- **Workshop / Diagnostik:** 4 otázky R.I.T.I. jako rychlý audit značky na začátku zakázky (klient z FVE, studio interiérů, výrobce snacků).
+- **Workshop / Diagnostik:** 4 otázky R.I.T.I. jako rychlý audit značky na začátku zakázky (klient z FVE, klient A, klient C).
 - **Identita:** pro každou značku jednostránkový brand code sheet (ness, claim, logo, tvar/vzor, charakter, barva) a barevná mapa kategorie v pruzích.
 - **Argument pro klienta:** tabulka Ipsos. Postava a zvukové logo jsou nejsilnější a nejméně využité, logo samo moc nenese.
-- **výrobce snacků / [minulý projekt]-typ FMCG:** kontrolovat barvu proti lídrovi kategorie (Milka case).
+- **klient C / [minulý projekt]-typ FMCG:** kontrolovat barvu proti lídrovi kategorie (Milka case).
 
 ## Rozpory a otazníky
 - Sedí s Ehrenberg-Bass (distinktivní aktiva, viz [[Rešerše branding design marketing 2026-10]]). Romaniuk ale upozorňuje, že aktivum má nést jméno značky, ne ho nahrazovat. Pastier to tak ostře neříká.

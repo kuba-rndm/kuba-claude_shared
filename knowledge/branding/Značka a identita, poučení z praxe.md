@@ -186,7 +186,7 @@ Checklist je zobecněné zjištění Clauda z auditu jednoho manuálu.
 *poznatek · jistota: střední · záznam z 2026-10-19*
 
 ## Identita studia interiérů a architektury: co Kuba opravoval
-Z vizuální explorace pro malé studio interiérů (7 kol na design plátně, listopad 2026). Zobecněno, bez klientských údajů.
+Z vizuální explorace pro malé klient A (7 kol na design plátně, listopad 2026). Zobecněno, bez klientských údajů.
 - **Čistý rám nestačí.** Varianta s čistými fotkami a hodně prázdna vypadla: „moc sterilní + takhle vypadá 80 procent archi studií“. Bezpečně čisté je v oboru to, co studio nerozliší od konkurence; značku nese jedna rozpoznatelná věc, ne ticho kolem fotek. (past · jistota vysoká)
 - **Jeden hravý prvek, každý výskyt s významem.** Barvy jen pro význam (např. jedna barva = na papíře, druhá = ve skutečném světě, jejich průnik barva značky), nejvýš 3 pohyby, žádná velká kola ani půlení plochy barvou („neúsporný a často se do něj špatně komponují texty“). Když si nejsi jistý: odeber pohyb a přidej větší fotku. (best practice · jistota střední, pravidla zapsal Claude z Kubových vět)
 - **Štítky a samolepky, čtyři opravy pořád dokola:** vše má pozadí, tvar jednoduchý („max 1 zlom na stranu“), „1 samolepka, jedna informace, ne slovo“, štítek nebere pozornost fotce. Písmo podle fáze: kreativní pro design, technické pro papírování, těžké pro stavbu. Pravidla dát do prvního návrhu, ne čekat na komentář. (past · jistota vysoká)

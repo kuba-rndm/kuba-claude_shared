@@ -8,7 +8,7 @@ thing is done, then answer his message. Once he confirms, the session runs `hoto
 Data: ~/ja/git/osobni/02 Úkoly/pripominky.json (private repo, synced by autosync).
 
 Usage:
-  pripominky.py pridej "2026-12-01 09:10" "Poslal jsi studio interiérů kolega klienta?" [--ukol <task id>]
+  pripominky.py pridej "2026-12-01 09:10" "Poslal jsi klient A kolega klienta?" [--ukol <task id>]
   pripominky.py hotovo <id>           confirmed by Kuba, stop asking
   pripominky.py odloz <id> "<when>"   move it later
   pripominky.py seznam                open reminders

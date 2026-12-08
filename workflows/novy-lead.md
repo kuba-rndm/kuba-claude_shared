@@ -30,7 +30,7 @@ Fakta v podkladu se zdrojem, vymyšlené pro ukázku označené (past z 7. 11. 2
 
 ## 4. Po schůzce [praxe, struktura návrh Clauda]
 1. **Co jsme se dozvěděli**: byznys, odkud chodí klienti, cena, značka klientovými slovy, nápady z jejich strany.
-2. **Co to mění**: která hypotéza platí, co je skutečné úzké hrdlo (u architektonického studia to nebyl dosah, ale důvěra a očekávání ceny).
+2. **Co to mění**: která hypotéza platí, co je skutečné úzké hrdlo (u klient A to nebyl dosah, ale důvěra a očekávání ceny).
 3. Teprve pak roadmapa a cena. Skóre leadu (bod 5), další kroky, draft follow-upu (nic neodesílat), případně slušné odmítnutí, které nezavře dveře.
 
 Dokument pro klienta začíná odstavcem „Jak chápu zadání“ jeho slovy. Měření: neslibovat čísla, která nikdo nezná, nejdřív výchozí stav; klient dostane hned jeden malý úkol (zapisovat zdroj a rozpočet každé nové poptávky). Linky odvozovat přímo z klientových vět na schůzce.

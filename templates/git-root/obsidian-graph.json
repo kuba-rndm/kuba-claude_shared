@@ -15,7 +15,7 @@
       }
     },
     {
-      "query": "path:client-studio-interieru OR path:prace/studio-interieru",
+      "query": "path:client-klient-a OR path:prace/klient-a",
       "color": {
         "a": 1,
         "rgb": 8077252
@@ -29,7 +29,7 @@
       }
     },
     {
-      "query": "path:client-klient z posilovny OR path:prace/klient z posilovny",
+      "query": "path:client-klient B OR path:prace/klient B",
       "color": {
         "a": 1,
         "rgb": 13649211

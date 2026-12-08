@@ -50,8 +50,3 @@ Bez částek a sazeb (ty jsou v `prace/`). Navazuje na `../branding/nabidky-a-pr
 - **Mail s prvním návrhem.** Co je přiloženo, na co chci feedback (preferovaný koncept, úpravy, cokoliv skvělého nebo strašného), co ještě není finální, že obsah je ilustrativní, návrh schůzky. Alternativa mimo zadání jde přiložit s upřímným rámcem, proč tam je.
   *A · [praxe] · 2024 · p2036 · neschváleno*
 
-## Sebeprezentace (freelance)
-- **Odpověď na žádost o portfolio.** Volná okna na call, jedna věta o roli, u každého projektu jedno sloveso vlastního dopadu (navrhl, prosadil, vymyslel) a odkaz. Bez množného čísla, a přiznat, že „žádný z těch projektů není čistě můj“.
-  *A · [praxe] · 2025 · p1822 · schváleno 2026-12-07 jako nářadí*
-- **Oslovovací mail.** TL;DR (proč vy, proč já), silné a slabé stránky, delší verze, plán prvního měsíce, osobní háček. Plán prvního měsíce: poslouchat a projít vše interní, audit značky „dokud mám čerstvé oči“, jednoduchý dotazník zákazníkům, oživit projekt ze šuplíku.
-  *B · [praxe] · 2025 · p1822 · neschváleno*

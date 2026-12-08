@@ -42,8 +42,8 @@ Značky: **nepoužíváme** (funkce, kterou Kuba nemá zapojenou), **používám
 - **limit:** hledání v chatech uvnitř projektu vidí jen chaty toho projektu; mimo projekty vidí všechny chaty mimo projekty. Smazání chatu nesmaže z něj vzniklé paměti. Lokální Cowork paměť nepoužívá, cloudový ano. Tamtéž.
 
 ## Artefakty a databáze
-- **nepoužíváme:** artefakt jako aplikace na Macu (beta, 24. 11.): vlastní okno, ikona, notifikace, zkratky, položka v menu baru, volitelně plný přístup k souborům. Kandidát: Kubova herna nebo úkoly s notifikací "zítra máš". Nejde u legacy artefaktů (před 16. 9.) a u artefaktů z typů. https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app
-- **nepoužíváme:** artefakt umí číst připojené aplikace (Google Calendar, Gmail, Slack, vlastní konektory) a volat Clauda na účet uživatele. dashboard nebo herna mohou ukazovat zítřejší kalendář naživo. https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them
+- **nepoužíváme:** artefakt jako aplikace na Macu (beta, 24. 11.): vlastní okno, ikona, notifikace, zkratky, položka v menu baru, volitelně plný přístup k souborům. Kandidát: Kubova ranní přehled nebo úkoly s notifikací "zítra máš". Nejde u legacy artefaktů (před 16. 9.) a u artefaktů z typů. https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app
+- **nepoužíváme:** artefakt umí číst připojené aplikace (Google Calendar, Gmail, Slack, vlastní konektory) a volat Clauda na účet uživatele. dashboard nebo ranní přehled mohou ukazovat zítřejší kalendář naživo. https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them
 - **limit:** databáze artefaktu max 100 MB a 25 000 dokumentů, soubory max 20 MB (SVG 2 MB), celkem 5000 souborů a 1 GB. Legacy artefakty jen 20 MB textu a zrušení publikace smaže data. Tamtéž.
 - **používáme, jde lépe:** typ Data (dashboard) ukazuje u grafu dotaz a čas obnovy; přehled systému dashboard je ruční, šel by přestavět. Tamtéž.
 

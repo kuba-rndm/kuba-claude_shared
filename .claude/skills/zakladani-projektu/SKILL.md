@@ -81,7 +81,6 @@ Co chybí a nejde zjistit hned, zapiš jako XY a na seznam k ověření.
 - Rozděl práci do fází a kroků. U každého uveď výstup a (u klienta) rozsah hodin tak, aby součet sedl.
 - Napiš, co je v rozsahu a co ne. Nová věc mimo rozsah je změna rozsahu, ne tichý nárůst.
 - U pilotů a dlouhodobého směru (např. automatizace) odděl, co je v rozsahu, od směru. Pilot je brána: kritéria ověření a model další spolupráce se dohodnou před jeho spuštěním.
-- [klient] Ocenění: dej dvě varianty, hodinovou a fix + hodiny. Fix drž u horní hranice odhadu a podmiň ho počtem kol revizí (po nich hodinově). Doporuč fázování, když pozdější fáze závisí na výzkumu. Sazbu a DPH ber z profilu Kuby, chybí-li, napiš XY a zeptej se. Nikdy nevymýšlej tržní ceny. Když rozsah zadaný klientem do odhadu nevejde, řekni to a navrhni užší. Cenu a hodiny označ jako interní.
 - Vlastní projekt a osobní téma: místo cen odhadni čas a milníky a pojmenuj, co se může odložit.
 - Výzkum: místo hodin napiš otázky, zdroje a kritéria, kdy je hotovo.
 

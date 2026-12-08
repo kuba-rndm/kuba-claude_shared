@@ -36,7 +36,7 @@ Pozn. k rozsahu: `@rpntohle` (patrně překlep, viz sekce @rpn) Threads hlásí 
 - [Kdo dominuje konverzaci, má často nejméně co říct](https://www.threads.com/@adamgrant/post/DMS-j5RMI0A). [názor] Užití: workshopy.
 
 ### Téma 3: Návyky a zvyky přežívající špatný týden
-- [Odpočinek je investice](https://www.threads.com/@adamgrant/post/DOTiHJAjWtS) (7 tis. lajků). [názor] Užití: osobní rytmus s malými dětmi, ne jako lenost.
+- [Odpočinek je investice](https://www.threads.com/@adamgrant/post/DOTiHJAjWtS) (7 tis. lajků). [názor] Užití: osobní rytmus, ne jako lenost.
 - [Tři náhodné laskavosti týdně snižují depresi, úzkost a samotu](https://www.threads.com/@adamgrant/post/DN_AttgDWhq) (30. 8. 2025). [důkaz, podle Granta: PubMed, [odkaz v odpovědi](https://www.threads.com/@adamgrant/post/DN_A3_6DYjk)]. Užití: malý návyk, který přežije špatný týden (jedna laskavost denně nebo tři týdně). Studii dohledat, než se na ni Kuba odvolá.
 - [Osobnost je, jaký jsi v normální den, charakter, jak se ukážeš po těžkém dni](https://www.threads.com/@adamgrant/post/DPtxV6wDZ0O). [názor] Užití: návyky v "bad week" režimu: minimum, které platí vždy.
 - [Neposkvrnit ostatním náladu je znak emoční inteligence](https://www.threads.com/@adamgrant/post/DOJmz0hCWs1) (19,8 tis. lajků). [názor] Užití: komunikace s klientem v nervózním týdnu.

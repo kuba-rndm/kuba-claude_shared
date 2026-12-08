@@ -78,7 +78,7 @@ https://claude.com/resources/articles/building-always-on-agents
 - Krátké běhy: probudit, udělat, uložit, usnout. Události přes trvalou schránku, jeden aktivní pracovník na schránku, deduplikace podle ID zdroje. [praxe]
 - Pokyny uživatele ve vlastním souboru, načtené na začátku každého běhu; poznámky jako soubory, předem jen index. [praxe]
 - Hlásit výsledek, ne postup; začít potichu a pozornost si zasloužit. Akce ke schválení odložit, běh ukončit, pokračovat po odpovědi. [praxe]
-- Pro nás: ranní herna a správce by měly mít sdílený soubor „už nahlášeno“, aby Kuba neviděl stejnou věc dvakrát.
+- Pro nás: ranní ranní přehled a správce by měly mít sdílený soubor „už nahlášeno“, aby Kuba neviděl stejnou věc dvakrát.
 
 ## 7. Demystifying evals for AI agents (9. 1. 2026)
 https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents

@@ -27,7 +27,7 @@ aktualizovano: 2026-11-02
 - Nečteno: FAQ na remotion.pro/faq (freelancer dodávající klientovi), změny v Remotion 5.0. Přečíst před první klientskou dodávkou.
 
 ## Zkouška
-- Když začne identita studio interiérů nebo klient z FVE, pak jedna animace 5 až 10 s (logo reveal nebo titulek).
+- Když začne identita klient A nebo klient z FVE, pak jedna animace 5 až 10 s (logo reveal nebo titulek).
 - Nejdřív můj tah (skica pohybu, rytmus, reference), pak agent. Strop 2 h.
 - Do případovky: vstup, výstup, metrika, jedno selhání.
 

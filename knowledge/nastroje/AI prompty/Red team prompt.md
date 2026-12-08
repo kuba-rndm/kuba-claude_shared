@@ -28,4 +28,4 @@ Neuhlazuj, nechval.
 ```
 
 ## Kam dál
-Kandidát do agenta Stratég a red team. Nejdřív vyzkoušet na reálné nabídce (studio interiérů, klient z FVE) a zapsat, co prošlo.
+Kandidát do agenta Stratég a red team. Nejdřív vyzkoušet na reálné nabídce (klient A, klient z FVE) a zapsat, co prošlo.

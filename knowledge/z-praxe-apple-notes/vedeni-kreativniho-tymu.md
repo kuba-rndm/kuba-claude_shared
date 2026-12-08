@@ -36,7 +36,6 @@ Zobecněno, bez jmen lidí a firem. Legenda v [README](README.md). Schválené j
   *A · [praxe] · 2025, 2026 · p2155, p2238 · neschváleno*
 
 ## 1:1, retro, krize
-- **Nástup do vedoucí role.** Úvodní věta „nejsem tu abych dělal revoluce, na začátku se budu hodně ptát a číst“. Pak intro kolečko s napojenými týmy (pohled na značku, workflow, bottlenecky, co je super, co změnit) a s každým oběd nebo hodina: na co jsi hrdý a co tě štve.
   *A · [praxe] · 2025 · p2067, p2068, p2071 · neschváleno*
 - **Feedback na sebe jako pevná součást 1:1.** Ptát se: „co o tobě nevím, s čím nepracuji/pracuji špatně“.
   *A · [praxe] · 2023 · p1872 · neschváleno*
@@ -45,10 +44,8 @@ Zobecněno, bez jmen lidí a firem. Legenda v [README](README.md). Schválené j
 - **Retro po projektu.** Čtyři otevřené otázky (jak se pracovalo, co pozitivní, co negativní, co zlepšit) a čtyři známky (tým, klient, kvalita, plánování). Sbírat každého zvlášť před společnou schůzkou.
   *A · [praxe] · 2017 · p114, p132 · neschváleno*
 - **Vyžadovat kvalitu bez osobních útoků.** Mluvit o výstupu, ne o člověku: „VÝSTUP sem čekal lepší(neni to osobní, o člověku)“. Rozlišit dvě situace: jako tým jsme věc udělali na 7 z 10 a pouštíme ji, i když jsme chtěli 8, nebo někdo nedodal kvalitu, kterou chci. Test: „zaplatil bych za to freelancerovi ve vlastní firmě“? Ptát se „co s tim uděláš aby to bylo lepší?“, ať má feedback následky a dá se podle něj jednat. A „diskuze je nás všech ale rozhodnutí je moje“.
-  *A · [hypotéza] · z koučinku · 2025 · p2155 · neschváleno*
 - **Krizová řeč k týmu.** Stručně, přiznat i vlastní selhání, říct o čem víme a co řešíme, tři konkrétní potřeby, jedna jasná priorita, pak otázky. Rozhodnutí neděláme ze strachu.
   *A · [praxe] · 2020, 2026 · p1230, p2238 · neschváleno*
-- **Role bez jména a bez peněz.** Častý zdroj frustrace: práce navíc, která „neni vyřčený a neni to zaplacený“. Pojmenovat roli, rozdělit ji v procentech (hlavní ownership, podpora, rozvoj) a dát jí měřitelné cíle.
   *A · [praxe] · 2025, 2026 · p2225, p2096, p2154 · neschváleno*
 - **Hodinová sazba trestá zrychlení.** U externistů a částečných úvazků: kdo se zlepšuje, vydělá míň. Řešit fixem nebo cenou za výstup.
   *B · [praxe] · 2025 · p2096 · schváleno 2026-12-07 jako nářadí*
@@ -64,5 +61,4 @@ Zobecněno, bez jmen lidí a firem. Legenda v [README](README.md). Schválené j
 ## Rozvoj týmu a model studia
 - **Kreativní večer: reklama na věc z batohu.** „vymyslete reklamu na nejoblíbenější věc, kterou máte sebou“: každý vybere věc, trojice se shodnou na jedné, určí benefity a cílovku, slepí plakát (koláž) a pitchnou ho. Před tím projít možné přístupy (emoce, empatie, vtip, aspirace, strach, informace a edukace, sex, společenská odpovědnost), ať je vidět, že apel je volba.
   *B · [praxe] · 2020 · p1040 · neschváleno*
-- **Malé studio, velká síť.** Vize: kompaktní tým do 15 lidí a pravidelná síť externistů na všechno, co sami nevyrobíme (světlo, 3D, motion, film, tisk, interiér), vybíraných podle fitu na projekt; finanční rezerva a rozložení klientů („kdyby sme rok nic nevyhráli, tak si toho skoro nevšimnem“); většinu tendrů odmítat, poptávky bez tendru důkladně debriefovat a rozhodnout, jestli je to fit pro obě strany. Hodí se i jako model freelance praxe.
   *B · [hypotéza] · 2022 · p1814 · neschváleno*

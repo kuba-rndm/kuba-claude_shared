@@ -21,8 +21,8 @@ Každá úloha na konci zapíše lísteček `~/ja/git/.claude/routine-status/<id
 | Úloha | Kdy | Co dělá |
 |---|---|---|
 | denni-session-rano | denně 7:30 (spouští kolem 7:42) | ranní kontrola: připraví den, založí týdenní sekci v sidebaru a dá Kubovi prompt na hlavní session „[Den] DD/MM/YY“ do ní (plánovaný běh nejde přesunout do sekce ani zakládat sessions), podle `templates/denni-session.md`; model z výchozího nastavení (Opus) |
-| kubova-herna-rano | denně 6:30 | fronta herny, karty z úkolů, novinky, učení; sync úkolů git a artefakt, Top 5 |
-| kubova-herna-sync | denně 12:30 a 18:30 | fronta herny a srovnání karet se stavem úkolů |
+| ranni-prehled | denně 6:30 | fronta ranní přehled, karty z úkolů, novinky, učení; sync úkolů git a artefakt, Top 5 |
+| ranni-prehled | denně 12:30 a 18:30 | fronta ranní přehled a srovnání karet se stavem úkolů |
 | tydenni-export-sdilene | pá 15:00 | sdílená kopie kuba-claude: novinky týdne, export, nezávislá kontrola, push; zadání `routines/tydenni-export.md` |
 | strycek-zalozky | čt 18:33 | záložky a lajky z X a IG vestavěným prohlížečem do `knowledge/vypisky/`; zadání `routines/strycek-zalozky.md` |
 | vecerni-spravce | denně 22:41 | log dne, souvislosti napříč repy, drobný úklid knowledge, logy projektů, v neděli jedna novinka k vyzkoušení; zadání `routines/vecerni-spravce.md` |
@@ -43,7 +43,7 @@ Nová plánovaná úloha dostane řádek sem, jinak ji `scripts/check-registry.s
 - **Hlídač**: `scripts/check-registry.sh` na začátku každé session. Jen kontroluje rozcestník, levně, bez AI.
 - **Uklízeč**: `scripts/autosync.sh` na konci session. Uloží a odešle, nic nevylepšuje.
 - **Večerní správce**: `vecerni-spravce`. Zapíše den do logu, hledá souvislosti, drobně uklízí a vylepšuje.
-- **Strýček**: rutiny, které chodí ven (novinky v herně, reklamní radar, kreativní agentura co je nového, sběr záložek). Nosí nové hračky do herny a do `knowledge/vypisky`.
+- **Strýček**: rutiny, které chodí ven (novinky v ranní přehled, reklamní radar, kreativní agentura co je nového, sběr záložek). Nosí nové hračky do ranní přehled a do `knowledge/vypisky`.
 
 ## K převedení (zatím běží mimo repo)
 Vault inbox rutina, týdenní review (bookmarky nahradil strýček, dashboard rozvoje převeden 1. 12.). Převést až při další úpravě každé z nich, ne najednou.

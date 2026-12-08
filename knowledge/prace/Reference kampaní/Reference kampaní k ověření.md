@@ -8,6 +8,6 @@ aktualizovano: 2026-11-09
 # Reference kampaní k ověření
 
 - **Oura, miniaturní město** (IG @breakingandenteringmedia, 15. 10.): 37 modelářů staví miniaturní město pro reklamu. Craft jako protiváha AI generování. Ověřit původní zdroj a metriky, pak do 20 Práce.
-  - Můj tah nejdřív: co z toho by šlo u výrobce snacků (hmatatelný svět místo stock fotky)?
+  - Můj tah nejdřív: co z toho by šlo u klient C (hmatatelný svět místo stock fotky)?
 - **Apple Music, identita ze zvuku** (It's Nice That, 28. 10.): TBWA\Media Arts Lab, vizualizace zvuku, měsíce experimentů. Čteno jen záhlaví.
   - Můj tah nejdřív: jak bych z audio vlastnosti odvodil vizuální pravidlo?

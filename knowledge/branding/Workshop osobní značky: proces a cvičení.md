@@ -9,7 +9,7 @@ aktualizovano: 2026-10-20
 ---
 # Workshop osobní značky: proces a cvičení
 
-Proces, který Kuba prochází sám na sobě (stejný jako pro značky), aby ho uměl zevnitř a přenesl na klienty (první: výrobce snacků). Agent: Facilitátor workshopu.
+Proces, který Kuba prochází sám na sobě (stejný jako pro značky), aby ho uměl zevnitř a přenesl na klienty (první: klient C). Agent: Facilitátor workshopu.
 
 ## Struktura
 | Blok | Fáze | Cvičení |
@@ -31,4 +31,4 @@ Proces, který Kuba prochází sám na sobě (stejný jako pro značky), aby ho 
 
 ## Otevřené
 - Externí zrcadlo (3 až 5 lidí, 3 otázky) jako korekce slepých míst: rozhodne kalibrace.
-- Co se z toho přenese na tým (výrobce snacků): doplnit po bloku 4.
+- Co se z toho přenese na tým (klient C): doplnit po bloku 4.

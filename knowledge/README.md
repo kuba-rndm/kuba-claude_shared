@@ -13,7 +13,6 @@
 | `z-praxe-apple-notes/` | výběr nejlepšího know-how z Kubových Apple Notes 2015 až 2026 (vedení týmu, brief, nabídky, strategie, produkce, gastro); zatím neschválené návrhy, ne standardy | Apple Notes (4. 12. 2026) |
 | `pasti.md`, `napady.md` | pasti, nevyzkoušené nápady | git |
 
-**V koncích, nebo hledáš něco niche?** Celý pelmel ze starých poznámek: `osobni/` (7 souborů, rozcestník v README) a `index-poznamek.csv` (soukromé repo).
 
 Kopie skillů z vaultu (40 Nástroje/Claude/Skilly/<skill>/) se nepřenášely: master je `.claude/skills/`.
 

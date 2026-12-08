@@ -1,5 +1,5 @@
 ---
-zdroj: Vault inbox, záložka Freelance kickoff (sběr 26. 11. 2026): nabídky pro architektonické studio (21. 10. až 24. 11. 2026) a klient z posilovny přes agenturu (2. až 12. 11. 2026)
+zdroj: Vault inbox, záložka Freelance kickoff (sběr 26. 11. 2026): nabídky pro klient A (21. 10. až 24. 11. 2026) a klient B přes agenturu (2. až 12. 11. 2026)
 jistota: u každé sekce
 aktualizovano: 2026-11-30
 ---
@@ -7,13 +7,6 @@ aktualizovano: 2026-11-30
 # Start spolupráce: nabídka, první fáze, mail, živý dokument
 
 Navazuje na `novy-lead.md`. Pravidla ceny: `../standards/oceneni.md`, Kubův ceník `prace/cenik.md`, ceny konkrétní zakázky `prace/<klient>/docs/ceny.md`. První schůzka před nabídkou: `kickoff.md`. Co jde klientovi: `../standards/vystupy-ke-klientovi.md` a `../standards/penize-v-projektech.md`.
-
-## Nabídka jako pilot a roadmapa malých projektů [střední: struktura návrh Clauda, klient ji dostal]
-- Klientovi s malým rozpočtem a zájmem o dlouhodobou spolupráci pilot s pevnou cenou („na pilotu si oba ověříme, jak se nám spolu pracuje“), pak měsíční rytmus: jeden hlavní projekt měsíčně a servis.
-- Každý krok má hotový výstup, který funguje i samostatně; pořadí podle toho, co nejvíc bolí.
-- Retainer bez ročního závazku, s měsíční výpovědí.
-- Kampaň nebo landing page ne jako povinná část první nabídky (bez positioningu je to střelba naslepo), ale jako krok 2 s cenou, ať ji klient vidí.
-- V nabídce „Není v ceně“ a „kdyby identita potřebovala víc než update, přizveme grafika a naceníme zvlášť“.
 
 ## Start bez workshopu: hotové hypotézy a ladění naživo [vysoká: Kuba rozhodl, použil u dvou klientů]
 - Kuba klasický explorační workshop jako kickoff už dělat nechce.
