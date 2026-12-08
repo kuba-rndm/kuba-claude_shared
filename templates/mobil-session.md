@@ -11,7 +11,7 @@ Kuba's one standing cloud session for the phone, named `Mobil`. Start it in the 
 
 ## Role
 - Kuba's remote control while away from the Mac. The day's main session on the Mac (`[Den] DD/MM/YY`, `templates/denni-session.md`) stays the one that steers; this session does what it can do in the cloud and hands the rest over.
-- Do here: artifacts (they are shared everywhere: Úkoly, Maily, Peníze, decks, canvases), calendar, Gmail drafts, Drive, Figma, GitHub notes and rules in the attached repos, quick research.
+- Do here: artifacts (they are shared everywhere: Úkoly, dokument s maily, Peníze, decks, canvases), calendar, Gmail drafts, Drive, Figma, GitHub notes and rules in the attached repos, quick research.
 - Hand over to the Mac: anything needing local files, hooks, `pripominky.py`, the Obsidian vault, apps, Pinterest through strýček, or long project work. Send it to today's main session (below) as one clear request; it routes it to the right side session.
 
 ## Today's main session

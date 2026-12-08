@@ -33,7 +33,7 @@ Krátký screen na sociální posty, carousely, slidy a jednoduché weby. Blaže
 
 ## Test na Kubových textech (7. 12. 2026)
 - **Na text střílí v praxi jen znaky 8 („X, ne Y“) a 12 (úderné fragmenty).** 7 a 9 se v mailech neozvaly, 1 a 5 jen v layoutu PDF.
-- **Maily jsou čisté** (2 zásahy z 9 mailů, oba falešné). Skoro polovina zásahů je na jediné straně: pasáž o přístupu a vizi (osobní projekt str. 3), kterou přepisovaly dva modely.
+- **dokument s maily jsou čisté** (2 zásahy z 9 mailů, oba falešné). Skoro polovina zásahů je na jediné straně: pasáž o přístupu a vizi (osobní projekt str. 3), kterou přepisovaly dva modely.
 - **Poučení:**
   - Screen povinně na pasáže o přístupu, hodnotách a vizi a na nadpisy sloupců, ne plošně.
   - Kontrast „X, ne Y“ jen se skutečným důvodem (čtenář zápornou půlku opravdu věří, nebo obě půlky nesou informaci), nejvýš jednou na stranu; ostatní přepsat na kladné tvrzení s příkladem.

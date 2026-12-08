@@ -22,7 +22,7 @@ flowchart LR
   L -- zapisuje --> KC
   E -- push --> GH["GitHub: soukromá repa s historií<br/>(trezor na obláčku)"]
   RT["Plánované úlohy: ráno plán,<br/>22:41 večerní správce (kukačka)"] -- spouští --> S
-  W -- karty --> AP["claude.ai: appka Ke schválení, úkoly<br/>(stolek s kartičkami)"]
+  W -- karty --> AP["claude.ai: appka fronta ke schválení, úkoly<br/>(stolek s kartičkami)"]
   GH -- páteční export --> SH["Sdílená kopie: tohle repo<br/>(kamarád ze sousedství: ty)"]
 ```
 
@@ -43,7 +43,7 @@ flowchart LR
 | skřítka s lupou | čerstvý agent, který práci neviděl vznikat; `workflows/smycka-na-projektu.md` | ano |
 | skřítek s perem, deník | `LOG.md` projektu, hook `scripts/projekt-log.py` (zastaví odpověď, když se změnily soubory a deník ne, nejvýš jednou za 30 minut) | ano, hook běží |
 | Přestavbář, přesýpací hodiny | pravidlo v `CLAUDE.md`: práce před systémem, nejvýš 2 hodiny ladění bez výsledku | ano, jako pravidlo |
-| stolek s kartičkami | appka Ke schválení na claude.ai (artefakt s databází) | ne, jen popis |
+| stolek s kartičkami | appka fronta ke schválení na claude.ai (artefakt s databází) | ne, jen popis |
 | dopis ven z domu | nic ke klientovi ani ven bez výslovného ano v chatu | ano, pravidlo v `CLAUDE.md` |
 | pošťák a schránka | sběrný dokument a nedělní úloha `routines/inbox-do-gitu.md` | zadání ano |
 | holub | stálý rozhovor v cloudu, odkud se řídí z telefonu | ne |

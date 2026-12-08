@@ -43,9 +43,9 @@ Značky: **nepoužíváme** (funkce, kterou Kuba nemá zapojenou), **používám
 
 ## Artefakty a databáze
 - **nepoužíváme:** artefakt jako aplikace na Macu (beta, 24. 11.): vlastní okno, ikona, notifikace, zkratky, položka v menu baru, volitelně plný přístup k souborům. Kandidát: Kubova herna nebo úkoly s notifikací "zítra máš". Nejde u legacy artefaktů (před 16. 9.) a u artefaktů z typů. https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app
-- **nepoužíváme:** artefakt umí číst připojené aplikace (Google Calendar, Gmail, Slack, vlastní konektory) a volat Clauda na účet uživatele. Velín nebo herna mohou ukazovat zítřejší kalendář naživo. https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them
+- **nepoužíváme:** artefakt umí číst připojené aplikace (Google Calendar, Gmail, Slack, vlastní konektory) a volat Clauda na účet uživatele. dashboard nebo herna mohou ukazovat zítřejší kalendář naživo. https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them
 - **limit:** databáze artefaktu max 100 MB a 25 000 dokumentů, soubory max 20 MB (SVG 2 MB), celkem 5000 souborů a 1 GB. Legacy artefakty jen 20 MB textu a zrušení publikace smaže data. Tamtéž.
-- **používáme, jde lépe:** typ Data (dashboard) ukazuje u grafu dotaz a čas obnovy; Kuba & Claude dashboard je ruční, šel by přestavět. Tamtéž.
+- **používáme, jde lépe:** typ Data (dashboard) ukazuje u grafu dotaz a čas obnovy; přehled systému dashboard je ruční, šel by přestavět. Tamtéž.
 
 ## Claude Docs, Design, Slides
 - **používáme:** Docs, Design a Slides jsou od 16. 9. v každé konverzaci včetně Claude Code. Vault inbox je doc, sedí. https://support.claude.com/en/articles/16923645

@@ -11,7 +11,7 @@ aktualizovano: 2026-12-07
 ## Stav: krabice s nářadím, ne pravda ani default
 - **Kuba, 7. 12. 2026:** „není to absolutní pravda, není to jediný ani defaultní přístup, ale je to krabice s nářadím, set of tools, jak řešit nějaký věci, nebo který si společně s ostatníma přinést na stůl, když řešíme podobnou tématiku“.
 - Jak používat: když řešíme podobné téma, vytáhni odsud nástroj a polož ho na stůl vedle jiných (knowledge, standardy, rešerše) jako jednu z možností, s odkazem. Nikdy jako „Kuba to tak chce“ ani jako jediný postup.
-- **28 položek z výběru v Ke kontrole) je schválených jako nářadí** (`schváleno 2026-12-07`); zbytek ze 103 zůstává `neschváleno`, tedy inspirace. Standardy a postupy mají dál přednost: `../../standards/`, `../../workflows/kickoff.md`, `../branding/`.
+- **28 položek z výběru v dokument ke kontrole) je schválených jako nářadí** (`schváleno 2026-12-07`); zbytek ze 103 zůstává `neschváleno`, tedy inspirace. Standardy a postupy mají dál přednost: `../../standards/`, `../../workflows/kickoff.md`, `../branding/`.
 - Vizuálně jako nástěnka „Krabice s nářadím“ v Design file o Kubovi ((soukromý artefakt)).
 
 ## Legenda u každé položky

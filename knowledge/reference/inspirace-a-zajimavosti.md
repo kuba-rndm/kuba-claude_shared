@@ -35,7 +35,7 @@ Lajky jsou hlavně lidé, které zná, a česká scéna; dlouhodobý signál, ne
 
 ## Threads: co z 79 uložených stojí za to
 Threads jsou hlavně AI clickbait („BREAKING“, „Goodbye Canva“, „comment X“): asi 1 ze 6 má obsah. Nové od 3. 12.:
-- **Eric Hinman, AI tým** https://www.threads.com/@erichinman/post/DgfdLMWG3ks · jeden bot na jednu práci, popis práce (co vlastní, jak vypadá dobře, jak píšeš), připojené nástroje, **pravidla schválení: nic neodejde bez ano**, rutiny na opakovanou práci. Potvrzuje náš model (Ke schválení, rutiny); nic nového.
+- **Eric Hinman, AI tým** https://www.threads.com/@erichinman/post/DgfdLMWG3ks · jeden bot na jednu práci, popis práce (co vlastní, jak vypadá dobře, jak píšeš), připojené nástroje, **pravidla schválení: nic neodejde bez ano**, rutiny na opakovanou práci. Potvrzuje náš model (fronta ke schválení, rutiny); nic nového.
 - **itskevinhood, workspace** https://www.threads.com/@itskevinhood/post/DgXP2TIm8qQ · „složky a markdown“: `_media`, `.claude`, `00_workspace`, `01_clients`, `02_brand`, `03_code`, `AGENTS.md`, `CLAUDE.md`, `CONTEXT.md`. Totéž, co máme v `~/ja/git`; potvrzení, ne novinka.
 - **lennox_saint, Daily Learning skill** https://www.threads.com/@lennox_saint/post/DgfxsrlmeHV · nahrávat schůzky a skill „Daily Learning“, který z nich těží poučení; prompt v obrázcích (nečten). Blízko našeho harvesting-know-how a kalibrace.
 - **adocomplete, Advent of Claude 2026** https://www.threads.com/@adocomplete/post/DggOr5JD5fm · denní tipy na Claude ekosystém (den 3: plánované úlohy v cloudu bez zapnutého zařízení). Sledovat, sedí na naše rutiny.

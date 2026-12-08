@@ -35,34 +35,3 @@ Fakta v podkladu se zdrojem, vymyšlené pro ukázku označené (past z 7. 11. 2
 
 Dokument pro klienta začíná odstavcem „Jak chápu zadání“ jeho slovy. Měření: neslibovat čísla, která nikdo nezná, nejdřív výchozí stav; klient dostane hned jeden malý úkol (zapisovat zdroj a rozpočet každé nové poptávky). Linky odvozovat přímo z klientových vět na schůzce.
 
-## 5. Skóre poptávky před nabídkou [nízká: návrh Clauda podle career-ops, váhy a hranice jsou návrh, kalibrovat po 10 poptávkách]
-Rychlé skóre hned po první schůzce nebo po přečtení poptávky, než se píše nabídka. Navazuje na kvalifikaci A, B, C v `novy-lead.md` (bod 2) a vyplňuje tamní „Skóre leadu“ (bod 4). Částky nikde: pásma jen jménem (Přátelská, Budget, Standard, Ideální, Riziková), čísla v `prace/cenik.md`. Skóre obsahuje rozpočtové signály, takže žije v `prace/<klient>/` nebo v lead projektu, nikdy v klientském repu.
-
-**Kritéria 1 až 5** (váha je návrh):
-
-| Kritérium | Váha | 5 | 3 | 1 |
-|---|---|---|---|---|
-| Fit s Kubovým zaměřením | 25 % | identita nebo strategie pro firmu s potenciálem (A) | kampaň nebo kratší projekt, sedí čas a rozpočet (B) | „logo a vizitky“ bez možnosti reframe (C), nebo mimo obor |
-| Rozpočtový signál vs pásma | 20 % | rozpočet řečený a odpovídá pásmu Standard nebo Ideální | rozpočet odpovídá pásmu Budget, ochota ubrat rozsah | pod pásmem Budget a bez ochoty ubrat rozsah |
-| Rozhodovatelé | 15 % | mluvím přímo s jedním, kdo rozhoduje | 2 až 3 rozhodovatelé, mám k nim přístup | rozhoduje se až po prezentaci, komise, nebo agentura bez přístupu k majitelům |
-| Riziko (5 = nízké) | 15 % | jasné zadání, žádný red flag | jeden red flag, ošetřitelný v nabídce (pojistky z `../standards/oceneni.md`) | víc red flagů: cena jako první otázka, „10 variant loga“, cizí loga bez proč, kamarád bez dohody o ceně, kategorie z pásma Riziková |
-| Hodnota pro portfolio | 10 % | case study, kterou chce Kuba ukazovat, nebo otevírá cílový segment | slušná práce, ukazovat ji nebude | nejde ukázat (NDA bez výjimky) a nic nového nepřinese |
-| Termín | 10 % | realistický, s rezervou, sedí do Kubovy kapacity | napjatý, jde s úpravou rozsahu | „na včera“ nebo koliduje s běžící zakázkou |
-| Vztah | 5 % | doporučení od ověřeného člověka nebo opakovaný klient, green flags (ptají se proč, mají čas na schůzku) | studený lead, slušná komunikace | neodpovídá na otázky, chce hned cenu |
-
-**Jak počítat**
-- Ke každému kritériu skóre, důkaz (citace z poptávky nebo schůzky se zdrojem) a stav: doložené / částečné / neznámé.
-- Neznámé není 3. Kritérium vypadne z průměru, váhy ostatních se přepočítají a neznámé se stává otázkou.
-- Když jsou neznámá dvě z kritérií fit, rozpočet, rozhodovatelé, skóre má nízkou jistotu: nepsat nabídku, nejdřív otázky, bez ohledu na číslo.
-- Tvrdé stopky bez ohledu na skóre: kategorie, kterou Kuba nedělá; střet s jiným klientem (NDA, konkurence); druhý klient v pásmu Přátelská současně. Výsledek je slušné ne.
-- Pásmo Riziková neznamená automaticky ne: zvedá cenu (podle ceníku) a riziko, rozhoduje Kuba.
-
-**Co se skóre udělat** (hranice jsou návrh)
-- **Pod 2,5**: slušné ne, které nezavře dveře, případně doporučit kolegu.
-- **2,5 až 3,5**: poslat 3 otázky, vybrané z neznámých a nejslabších kritérií (rozpočet jednou otázkou, `../standards/oceneni.md`), pak skórovat znovu.
-- **Nad 3,5**: psát nabídku podle této stránky.
-- Kuba může skóre přebít; důvod jednou větou do `prace/<klient>/LOG.md`. Po 10 poptávkách porovnat skóre s tím, co se stalo (podepsali, kolik hodin to reálně stálo, jestli to Kuba chtěl dělat), a upravit váhy a hranice.
-
-**Agent nikdy neodešle** odmítnutí, otázky ani nabídku. Připraví draft, Kuba ho pošle sám.
-
-Uvedení zdroje: princip skóre 1 až 5 s pásmy akcí, stav důkazu u každého kritéria, neznámé není 3, tvrdé stopky a „nikdy neodesílá“ podle career-ops-hq/career-ops (MIT, commit 84894eb260100ac59109505ddec0a890c13a3acd: modes/_shared.md, modes/triage.md, lib/score-action.mjs).
