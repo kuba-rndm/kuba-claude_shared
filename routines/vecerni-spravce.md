@@ -2,7 +2,7 @@
 nazev: vecerni-spravce
 kdy: denně 22:41, Europe/Prague
 kde: Claude Code na Macu (scheduled task, prompt v ~/.claude/scheduled-tasks/vecerni-spravce/SKILL.md)
-vstup: dnešní konverzace v Claude Code (~/.claude/projects/**/*.jsonl), commity ve všech repech, 04 Log, úkoly, knowledge
+vstup: dnešní konverzace v Claude Code (~/.claude/projects/**/*.jsonl) i cloudové session (list_sessions, list_events), commity ve všech repech, 04 Log, úkoly, knowledge
 vystup: osobni/04 Log, LOG.md projektů, úkoly, drobné úpravy knowledge (pravidla jen přes PR)
 stav: aktivní
 ---

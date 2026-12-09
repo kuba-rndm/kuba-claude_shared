@@ -10,19 +10,20 @@ aktualizovano: 2026-12-07
 
 | Project | Emoji |
 |---|---|
-| Systém | ⚙️ |
+| Systém | 🔧 |
 | Osobní | 🏠 |
-| klient B | 🔒 |
-| klient C | 🥣 |
+| klient B | 🔴 |
+| klient C | 🟠 |
 | klient A | 🟣 |
-| klient z FVE | ☀️ |
+| klient z FVE | 🟡 |
+| klient z gastra | 🔵 |
 | Brand builder | 🧰 |
 
 **Week section and who starts the main session (Kuba, 7. 12. 2026).** Every week has one sidebar section `Týden D. až D. M.` ("Týden 7. až 13. 12."), and each day's main session is filed in it; when a main session grows too big, an afternoon `[Den] DD/MM/YY - #2` joins it. The 7:30 scheduled run cannot be moved into a section and cannot start sessions, so it does not act as the main session: it renames itself `Ranní kontrola DD/MM/YY`, creates the week's section if missing (`create_group`), does the On start prep below (steps 0 to 2) and ends with one copyable prompt for Kuba to start `[Den] DD/MM/YY` himself (fresh, Opus 5.5, permission mode auto, cwd `~/ja/git`, then drag it into the section). The prompt carries everything the run already did and found (plan of the day, overdue items, broken sessions), so the main session does not read it all again and goes straight to side sessions and the questionnaire.
 
 **Permission mode for new sessions (Kuba, 7. 12. 2026):** never start a session in a mode that blocks on approvals. Pick `auto` for clear work (export, sync, fix, a known next step) and `plan` for bigger or unclear work, proposals, anything with a decision; the starting session decides per task.
 
-**Weekend (Kuba, 5. 12. 2026):** one main session for Saturday and Sunday, `Víkend DD až DD/MM/YY` ("Víkend 05 až 06/12/26"), started on Friday at the end of the day so the Friday session does not run into the weekend. Friday's session starts it (fresh, `user_asked`) when Kuba wraps up or on its first turn after 17:00, with a handover brief (open tasks, running sessions, reminders), then runs `python3 kuba-claude/scripts/pripominky.py den-start --vikend`; the weekend session follows this template for both days. Rename this session with `set_session_title` if it is not named that way. Work from `~/ja/git`, Czech, informal, short. This session steers; deep work happens in side sessions it opens.
+**Weekend (Kuba, 5. 12. 2026):** one main session for Saturday and Sunday, `Víkend DD až DD/MM/YY` ("Víkend 05 až 06/12/26"), started on Friday at the end of the day so the Friday session does not run into the weekend. Friday's session gives Kuba a copyable prompt for it (never `start_session`, see End of day) when he wraps up or on its first turn after 17:00, with a handover brief (open tasks, running sessions, reminders), then runs `python3 kuba-claude/scripts/pripominky.py den-start --vikend`; the weekend session follows this template for both days. Rename this session with `set_session_title` if it is not named that way. Work from `~/ja/git`, Czech, informal, short. This session steers; deep work happens in side sessions it opens.
 
 ## On start
 0. First tool call: `set_session_title` ("self") to the exact name the starting prompt gives in quotes (Kuba, 7. 12. 2026: the session kept an app-generated title). Then run `python3 kuba-claude/scripts/pripominky.py den-start` so no other session offers today's daily session again.
@@ -39,7 +40,7 @@ aktualizovano: 2026-12-07
 4b. **Reading list in the day deck (Kuba, 7. 12. 2026: „ten reading list nějak zapoj do denních dotazníků“).** First process yesterday's `typ: "cteni"` question from its `cteni_odp`: `precteno` → tick the line `[x]` in `osobni/`; `nezajima` → move the line to `## Vyřazeno` at the bottom with the date and his note; `pozdeji` or no answer → keep; `pozn` → append ` · Kuba: <note>` to the line; then `stav: "zpracovano"`. Then add one new `cteni` question to today's deck: 3 to 5 unread items, mixed sections, nothing offered in the last 3 days unless he chose `pozdeji`; each `{id, nazev, url, proc (the line's why), sekce, img}`, where `img` is the page's og:image downloaded, converted to jpg and published next to the app as `img/rl-<id>.jpg` (leave it out when there is none). Field details: `memory/projekty/fronta ke schválení.md`, section Dotazník.
 
 ## Side sessions to open (fresh, complete brief, one per topic)
-- **Tree, not a flat list (Kuba, 7. 12. 2026: last week each client had its own sub-session and task sessions nested under it, "bylo to hezky přehledné").** The main session starts one hub session per project (`🟣 klient A`, `☀️ klient z FVE`, `🏠 Osobní`, `⚙️ Systém`; title = emoji + project only), and every task session for that project is started BY the hub (`klient A: manuál`), so it nests under it in the sidebar. A one-off task with no hub yet: start the hub first with the task in its brief. Follow-ups for a project go to its hub via SendMessage. The hub brief: project LOG, open tasks, Kuba's recent comments, rule max 5 running sessions across the day.
+- **Tree, not a flat list (Kuba, 7. 12. 2026: last week each client had its own sub-session and task sessions nested under it, "bylo to hezky přehledné").** The main session starts one hub session per project (`🟣 klient A`, `🟡 klient z FVE`, `🏠 Osobní`, `🔧 Systém`; title = emoji + project only), and every task session for that project is started BY the hub (`klient A: manuál`), so it nests under it in the sidebar. A one-off task with no hub yet: start the hub first with the task in its brief. Follow-ups for a project go to its hub via SendMessage. The hub brief: project LOG, open tasks, Kuba's recent comments, rule max 5 running sessions across the day.
 - Check `autoCompactWindow: 1000000` is still in `~/.claude/settings.json`; if missing or lower, set it back to 1000000 without asking (Kuba confirmed 1M three times: 3., 7. and 8. 12. 2026, also against Anthropic's new 400k default).
 - Read yesterday's main session to its end (`list_events` on it): every decision, open item and promise to Kuba from it must be in a LOG.md, Úkoly or today's brief; carry over what is missing before planning (Kuba, 8. 12. 2026).
 - Before starting side sessions, check every failed or stopped session from previous days (`list_sessions`, state failed): read what it left (its LOG entry, files, PR), so the new brief continues from the real state, then report per session in one line: finished, restarted as X, or dropped (Kuba, 7. 12. 2026).
@@ -61,3 +62,4 @@ Normal work stays in chat. Anything left open for his call goes into the app fro
 - Before the recap, put every open decision of the day into the questionnaire (deck `den-YYYY-MM-DD`, shown in the Denní tab), and tell Kuba in one line: how many questions, link. Close yesterday's answered questions: act on them, then set `stav: "zpracovano"` with `vysledek`.
 - Short recap: done, moved, waiting. Move unfinished tasks in `Úkoly.md` (and the artifact) to a new date.
 - Tomorrow's card is offered automatically: the reminder hook (`scripts/pripominky.py`) tells the first session Kuba writes to after 5:00 to propose it. When Kuba asks for the daily session anywhere, propose the card from this template right away.
+- **Never start the next main session from a main or side session (Kuba, 9. 12. 2026: „zase si to udělal jako tady vnořenou“).** `start_session` always nests the new session under the one that started it, so the new day lands under yesterday in the sidebar. From any session that is itself a day's main session or nested under one, give Kuba one copyable prompt (title in quotes, fresh, Opus, auto, cwd `~/ja/git`, full handover brief) in a code block and let him start it himself; a card or `start_session` only from a session that stands alone at top level (the morning reminder in a fresh session).

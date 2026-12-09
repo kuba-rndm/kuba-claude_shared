@@ -2,7 +2,7 @@
 tema: Knihovna řemesla
 zdroj: Kuba, zadání 28. 11. 2026 („musíme si dělat knihovnu postupů, pravidel, best practices a konkrétních art directions“)
 jistota: vysoká (účel a struktura)
-aktualizovano: 2026-11-30
+aktualizovano: 2026-12-08
 ---
 
 # Knihovna řemesla
@@ -31,6 +31,7 @@ aktualizovano: 2026-11-30
 | `obalove-materialy.md` | materiály, tiskové technologie, zušlechtění, barva a nátisky, předtisková příprava, čárové kódy, PPWR a recyklovatelnost, spolupráce s tiskárnou |
 | `typografie.md` | výběr a párování písma pro značku, systém rolí, česká typografická pravidla, tisk a obrazovka, variabilní písma, čitelnost podle studií, typografický manuál |
 | `kompozice-a-layout.md` | Gestalt prakticky, hierarchie a váha, rovnováha, proporce (zlatý řez a třetiny bez mýtů), mřížky a jejich odvození, spacing systém, okraje, pohyb oka, optické korekce, adaptace na formáty |
+| `pomery-a-hierarchie.md` | operativní tahák: výchozí čísla (velikosti, poměry škál podle média, proklad, prostrkání, mezery), harmonie sousedních velikostí, text vedle velkého nadpisu, zarovnání vršků, kontroly v kódu (Playwright) |
 | `svycarsky-grid-fotokniha.md` | švýcarský styl a modulární mřížka u fotoknihy: okraje, závěsné linky, měřítko, párování a sekvence fotek, co dělá layout monotónní |
 | `socialni-site.md` | formáty Instagramu (4:5, 3:4, profilová mřížka 3:4), karusely, bezpečné zóny Reels a Stories, LinkedIn, Threads, X, písmo na telefonu, šablonový systém značky, přístupnost, kontrola před publikací |
 | `minimalisticka-infografika.md` | minimalistická infografika a micrographics na tiskovině: odpočty a sbírání (Isotype), měřidla a stupnice, datové panely, 10 referencí (NASA manuál, Aicher, Tufte, Braun, SBB, OP-1…), principy a minimum velikostí v tisku |

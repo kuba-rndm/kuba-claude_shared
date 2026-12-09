@@ -2,7 +2,7 @@
 tema: Typografie ve značce
 zdroj: viz Zdroje na konci
 jistota: střední (česká pravidla a čitelnostní studie vysoká až střední; čísla Apple HIG a čeština free písem vysoká; pravidla praxe střední; ČSN čtena jen z výtahů; na zakázce jako celek zatím nevyzkoušeno)
-aktualizovano: 2026-11-30
+aktualizovano: 2026-12-08
 ---
 
 # Typografie ve značce
@@ -118,7 +118,7 @@ Navazuje na sekci 4 (kontrast v jedné ose, příbuznost v jiné). Pět modelů,
 6. Tisk a telefon, ne jen monitor.
 
 ## 6. Typografická škála a hierarchie
-Velikosti, poměry, proklad a prostrkání jsou v `designing-visuals`. Navíc:
+Velikosti, poměry, proklad a prostrkání jsou v `designing-visuals`; tahák čísel podle média, harmonie sousedních velikostí, text vedle velkého nadpisu a kontroly v kódu v `pomery-a-hierarchie.md`. Navíc:
 - **Škála podle média, ne jedna pro všechno.** Web, obal, prezentace a tiskovina mají vlastní sadu 3 až 5 velikostí odvozenou ze stejných rolí. Poměry modulární škály (např. 1,25 nebo 1,5) jsou pomůcka, ne zákon; finální velikosti zaokrouhlit a posoudit okem. [praxe]
 - **Proklad klesá s velikostí, prostrkání taky.** Text kolem 1,4 až 1,6, display pod 1,1; malý text a verzálky mírně prostrkat, velký text mírně stáhnout. [praxe] (shodné se skillem)
 - **Optická velikost:** stejné písmo v 8 pt a 80 pt potřebuje jiné tvary. Když rodina má textovou a displejovou verzi nebo osu `opsz`, používat je podle velikosti; displejový řez v textu je tmavý a hustý, textový v titulku těžkopádný. [praxe]

@@ -105,6 +105,7 @@ https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/re
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/remeslo/minimalisticka-infografika.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/remeslo/motion.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/remeslo/obalove-materialy.md
+https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/remeslo/pomery-a-hierarchie.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/remeslo/smery/README.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/remeslo/smery/drevoryt-digitalni.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/remeslo/smery/geometricky-bauhaus.md
@@ -189,13 +190,6 @@ https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/standards/po
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/standards/skilly.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/standards/spoluprace-s-kubou.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/standards/vystupy-ke-klientovi.md
-https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/startovni-balicek/README.md
-https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/startovni-balicek/brand-studio.zip
-https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/startovni-balicek/first-reader.zip
-https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/startovni-balicek/instrukce-projektu.md
-https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/startovni-balicek/prompt-architect.zip
-https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/startovni-balicek/thinking-out-loud.zip
-https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/startovni-balicek/writing-copy.zip
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/templates/client-repo/.claude/settings.json
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/templates/client-repo/.gitignore
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/templates/client-repo/CLAUDE.md

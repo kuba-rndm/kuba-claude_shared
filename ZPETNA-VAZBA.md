@@ -10,7 +10,7 @@ Tohle repo je pokus a roste podle toho, jak ho používají ostatní. Tvoje zpě
 3. **Kdykoli:** napiš Claudovi „chci dát zpětnou vazbu“.
 
 **Jak to pošleš (nic se neposílá samo):**
-- **Bez GitHubu:** mini dotazník https://git.kubanovak.cz/zpetna-vazba. Naklikáš pár odpovědí a vložíš text, který ti připravil Claude (soubor ze složky `zpetna-vazba/`). Potřebuješ jen účet na claude.ai.
+- **Bez GitHubu:** mini dotazník https://git.kubanovak.cz/zpetna-vazba. Naklikáš pár odpovědí, vložíš text, který ti připravil Claude (soubor ze složky `zpetna-vazba/`), a odešleš. Nepotřebuješ žádný účet.
 - **S GitHubem:** issue do sdíleného repa. Claude ho založí sám po tvém ano (`gh issue create`), nebo na webu: https://github.com/kuba-rndm/kuba-claude_shared/issues/new/choose (šablony Zpětná vazba, Posudek, Skill nebo workflow).
 Do textu nepatří nic o tvých klientech ani soukromí. Issue na GitHubu je veřejné.
 

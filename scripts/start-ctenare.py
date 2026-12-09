@@ -8,7 +8,7 @@ SessionStart hook (in .claude/settings.json):  python3 scripts/start-ctenare.py 
 
 By hand:
   python3 scripts/start-ctenare.py stav               # rhythm, last check, what is new
-  python3 scripts/start-ctenare.py nastav tydne       # tydne | mesicne | vypnout
+  python3 scripts/start-ctenare.py nastav tydne       # tydne | mesicne | vypnout (default vypnout)
   python3 scripts/start-ctenare.py stahni             # pull the update (merge)
 
 The original is exported every Friday; a weekly rhythm picks it up on Monday.
@@ -44,7 +44,7 @@ def load():
     try:
         return json.loads(CFG.read_text(encoding="utf-8"))
     except (OSError, ValueError):
-        return {"rytmus": "tydne", "posledni_kontrola": None}
+        return {"rytmus": "vypnout", "posledni_kontrola": None}  # off by default (Kuba, 9. 12. 2026: no pushing)
 
 
 def save(c):
@@ -117,8 +117,8 @@ def hook():
     if onboarding_needed():
         msgs.append("ONBOARDING: this is the user's first session in this system (memory/ja.md is still "
                     "the template). Before anything else, greet them in one line and run ONBOARDING.md "
-                    "with them (three steps: how you understand them, clickable questions, the questionnaire "
-                    "onboarding/dotaznik.html). Do not wait to be asked.")
+                    "with them (security and sharing, about 5 things it will be good for, then scope and preferences "
+                    "together, and the roadmap document). Do not wait to be asked.")
     c = load()
     if not onboarding_needed():
         _, head, _ = git("rev-parse", "HEAD")

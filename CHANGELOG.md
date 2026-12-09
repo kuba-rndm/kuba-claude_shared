@@ -2,6 +2,18 @@
 
 Každý pátek nový export z originálu. Nejnovější nahoře.
 
+## 2026-12-09
+
+- **Pískoviště místo „systému“:** `README.md` a `ONBOARDING.md` přepsané. Onboarding má tři kroky: bezpečnost a sdílení, asi 5 věcí, k čemu ti repo bude, a k tomu dokument s přehledem, co a jak převzít, s odškrtáváním, nakonec spolu nastavíte rozsah a preference.
+- **Cesta pro Cowork bez GitHubu:** místo logů v gitu pár dokumentů (Claude Docs), které vidí všechny projekty, plus krátká poznámka u každého projektu (`ONBOARDING.md`, How to implement).
+- **Bez tlačení:** kontrola aktualizací je ve výchozím stavu vypnutá; pro novinky si sáhneš sám („co je nového u Kuby“).
+- **Startovní balíček pro samotný chat zrušen** (`startovni-balicek/`), zipy skillů ti složí tvůj Claude.
+- **Skilly, know-how a rutiny jsou vidět na webu** (git.kubanovak.cz, najeď na položky); čísla se počítají z exportu.
+
+- **upravené (14):** `.github/ISSUE_TEMPLATE/config.yml`, `CLAUDE.md`, `ONBOARDING.md`, `README.md`, `ZPETNA-VAZBA.md`, `knowledge/pasti/vizual-a-znacka.md`, `knowledge/reference/ai-design-nastroje-a-postupy.md`, `knowledge/remeslo/README.md`, `knowledge/remeslo/kompozice-a-layout.md`, `knowledge/remeslo/typografie.md`, `routines/vecerni-spravce.md`, `scripts/pripominky.py` a dalších 2
+- **odebrané (9):** `PRO-CLAUDA.md`, `SOUBORY.txt`, `startovni-balicek/README.md`, `startovni-balicek/brand-studio.zip`, `startovni-balicek/first-reader.zip`, `startovni-balicek/instrukce-projektu.md`, `startovni-balicek/prompt-architect.zip`, `startovni-balicek/thinking-out-loud.zip`, `startovni-balicek/writing-copy.zip`
+- **nové (1):** `knowledge/remeslo/pomery-a-hierarchie.md`
+
 ## 2026-12-08
 
 - **upravené (3):** `.claude/settings.json`, `CLAUDE.md`, `scripts/kontext-start.sh`

@@ -136,9 +136,12 @@ def hook_prompt(data):
     sf.write_text(json.dumps(asked))
     lines = [f"- {r['text']} (od {r['od'][11:]}, id {r['id']})" for r in ask]
     print(
-        "PŘIPOMÍNKA PRO KUBU (časovaná, Kuba si ji objednal): na začátku odpovědi se ho nejdřív krátce zeptej, "
-        "jestli už je hotové:\n" + "\n".join(lines) + "\n"
-        "Pak normálně odpověz na jeho zprávu. Když potvrdí, že je hotovo, spusť "
+        "PŘIPOMÍNKA PRO KUBU (časovaná, Kuba si ji objednal):\n" + "\n".join(lines) + "\n"
+        "Nejdřív si sám ověř, co ověřit jde (tabulka odpovědí dotazníku, Gmail, kalendář, git, artefakt), "
+        "a na začátku odpovědi rovnou hlas stav a co dál (např. „kolega klienta dotazník nevyplnil, urguj ho“, "
+        "nebo „vyplnil, podle odpovědí uděláme X“). Ptej se jen na to, co ověřit nejde, krátce, všechno v jednom bloku "
+        "(Kuba, 8. 12. 2026: „neptej se mě na ty dotazníky, když víš sám jestli jsou vyplněný“). "
+        "Pak normálně odpověz na jeho zprávu. Když je hotovo (ověřené nebo potvrzené), spusť "
         f"`python3 \"{SCRIPT}\" hotovo <id>` a odškrtni navázaný úkol (pravidlo Tasks v kuba-claude/CLAUDE.md). "
         f"Když chce odložit: `python3 \"{SCRIPT}\" odloz <id> \"HH:MM\"`."
     )
