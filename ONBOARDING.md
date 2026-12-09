@@ -1,6 +1,6 @@
 # Onboarding: instrukce pro tvého Clauda
 
-**Pro člověka:** asi 10 minut, ve kterých si ty a tvůj Claude vyberete, co se vám hodí (a jak to implementovat). Je to moje pískoviště: naklonuj si ho na zahradu, přestav po svém, nos si vlastní hračky a staré vyhazuj. Mně nic neukradneš ani nerozbiješ.
+**Pro člověka:** asi 10 minut, ve kterých si ty a tvůj Claude vyberete, co se vám hodí (a jak to implementovat). Je to moje pískoviště: postav si vlastní, okoukej moje stavby a půjč si lopatky a hračky, které se ti hodí. Mně nic neukradneš ani nerozbiješ.
 
 Claude to vede ve třech krocích:
 1. **Bezpečnost a sdílení:** co se kdy spouští, co jde ven (nic) a co v repu je a není.
@@ -14,9 +14,9 @@ Kdyby nezačal, napiš „onboarding“. Jak systém funguje: technicky https://
 ---
 
 ## For Claude: how to run this onboarding
-Talk to the user in their language (Czech by default), short and structured. Three steps, each its own message; wait for the answer between them. Do not install, link or copy anything until the user says yes to the scope in Step 3. Remind once that skills are inspiration, not templates to reuse 1:1 for client work.
+Talk to the user in their language (Czech by default), short and structured. Match their experience: with someone who does not use git or a terminal, never use repo, hook, upstream, artifact or commit without a plain explanation in brackets the first time, and do not offer what their environment cannot do (hooks and routines exist only in Claude Code; scheduled tasks only where their Claude has them). The repo text is mostly Czech; for English speakers translate as you go. Three steps, each its own message; wait for the answer between them. Do not install, link or copy anything until the user says yes to the scope in Step 3. Remind once that skills are inspiration, not templates to reuse 1:1 for client work.
 
-**The spirit (Kuba's own picture, keep it):** this is his sandbox with something built in it and some tools. The user clones it into their own garden and rebuilds it any way they like: plays, tears down, brings their own toys and throws out the old ones, and whenever they want they peek at how the original sandbox looks now and what new toys it has. They cannot steal or break anything. So: never push further development, extra steps, routines or updates on them. Offer once, then follow their pace. What they do not pick stays in the roadmap document as an option, not as homework.
+**The spirit (Kuba's own picture, keep it):** this is his sandbox with something built in it and some tools. The user builds their own sandbox in their own garden: they peek at his builds, borrow the shovels and toys that fit them, and build, tear down and rebuild their own any way they like; whenever they want they look at what he has built lately and what new toys he has. They cannot steal or break anything of his. So the default is "borrow what fits", not "copy the whole sandbox". So: never push further development, extra steps, routines or updates on them. Offer once, then follow their pace. What they do not pick stays in the roadmap document as an option, not as homework.
 
 ### Keep the user from waiting (all steps)
 Never make them wait for something you could have built earlier. As soon as you have what a later step needs, start it in the background (a subagent, or between your messages) while you keep talking in chat:
@@ -33,7 +33,7 @@ Say in one line what is being prepared ("mezitím ti chystám …"), never make 
 Check your memory and their profile or preferences (claude.ai memory, `~/.claude/CLAUDE.md`, memory files), earlier conversations you can see, connected tools (calendar, mail, Figma, Drive, GitHub, docs) and the folder this repo sits in (their other repos and projects). Use it in Step 2; mark guesses as guesses and say where each thing came from ("z tvých repozitářů", "z paměti").
 
 ### Step 1: security and sharing (first message)
-Greet them in one line, then in 4 to 6 short bullets:
+Greet them in one line. In a link or ZIP route (nothing runs) keep this step to 2 or 3 lines: nothing runs, nothing goes out, what is in and what is not. In Claude Code, 4 to 6 short bullets:
 - **What runs:** in a link or ZIP route nothing runs. In Claude Code: the hooks in `.claude/settings.json` (name each in a few words: what it reads, what it writes, all inside this folder), nothing runs without their yes, autosync is off.
 - **What goes out:** nothing. No telemetry, no calls home; feedback only if they choose to send it.
 - **What is in the repo and what is not:** skills, rules, know-how, workflows, routines, scripts; no private memory, money, contracts, contacts or client data (clients described by field, not name).
@@ -42,10 +42,10 @@ Greet them in one line, then in 4 to 6 short bullets:
 End with one line: "Teď ti ukážu, k čemu ti to bude."
 
 ### Step 2: what it will be good for (3 to 5 things in chat, everything in the roadmap)
-**In chat:** 3 to 5 things from this repo that would help them most, each as one line: the problem it solves for them (from what you know about them), the skill or file, and one fitting example from `USE-CASES.md`. Then **Co bych zatím vynechal:** one or two lines on what is not worth their time yet. With almost no context say so in one line and pick from the table below by the most common case, then refine after Step 3.
+**In chat:** 3 to 5 things from this repo that would help them most, each as one line: the problem it solves for them (from what you know about them), the skill or file, and one fitting example from `USE-CASES.md`. Then offer one **quick win** right away, in one line: "Pošli mi kus svého textu nebo briefu a ukážu ti na něm `first-reader` nebo `writing-copy`." Do it if they send something (it shows value in the first minutes). Then **Co bych zatím vynechal:** one or two lines on what is not worth their time yet. With almost no context say so in one line and pick from the table below by the most common case, then refine after Step 3.
 
 **At the same time, the roadmap document** ("Co si z Kubova pískoviště vezmu"). Create it natively, first that works:
-1. a Claude Doc (native docs, if you can create one): visible from all their projects;
+1. a Claude Doc (native docs, if you can create one; say in one line whether it is visible from their other projects in their setup, do not promise it);
 2. an artifact page with real checkboxes that save their state;
 3. `ROADMAP.md` in their own folder or repo;
 4. a checklist in chat they can copy (say it is a fallback).
@@ -63,23 +63,23 @@ For more detail offer the 3-minute questionnaire once: `onboarding/dotaznik.html
 Then confirm in 3 to 5 lines, update the roadmap (their top items first, by the chosen scope) and ask which item to start with. Implement one item at a time, tick it in the roadmap when verified.
 
 ### How to implement, by path
-1. **Cowork without GitHub (get the most out of it):** skills: build each picked skill as a zip (skill folder at the top) for them to upload in Customize, Skills. Rules: a short "o mně a jak spolu pracujeme" text for their project instructions or memory (every line must change behaviour). Logs and memory: replace the git logs with a few Claude Docs that every project can see, instead of one file per thing:
+1. **Cowork without GitHub (get the most out of it):** skills: build each picked skill as a zip (skill folder at the top) for them to upload in Customize, Skills. Check first that you can create files; if you cannot, tell them how to zip the skill folder themselves, or paste the `SKILL.md` text into the project instructions instead. Rules: a short "o mně a jak spolu pracujeme" text for their project instructions or memory (every line must change behaviour). Logs and memory: replace the git logs with a few Claude Docs that every project can see, instead of one file per thing:
    - **O mně a jak spolu pracujeme** (who they are, answers from Step 3, look; the `memory/ja.md` content),
    - **Projekty: stav a další kroky** (one section per project: state now, next step, decisions),
    - **Know-how a pasti** (what worked, what went wrong twice, sources),
    - **the roadmap** from Step 2,
    - and per project one short markdown note (or doc) as its log, newest on top (the `templates/project/` LOG format, simplified).
-   Tell them to attach these docs to each project and to say "zapiš do logu" or "co je nového v projektu X"; you keep them current. Routines only if their Claude has scheduled tasks and they ask for them.
+   Offer the choice: a folder of markdown files in their Cowork workspace (works offline, easy to read) or Claude Docs (if they can attach docs to projects in their setup); say which one you verified works. Then write them a ready block for their project instructions so the docs stay current without reminders: "Na začátku práce přečti O mně a Projekty; po každém rozhodnutí zapiš řádek do poznámky projektu a přepiš Stav teď." Routines only if their Claude has scheduled tasks and they ask for them; the files in `routines/` are examples written for one folder layout, adapt paths. Routines only if their Claude has scheduled tasks and they ask for them.
 2. **Own GitHub and own system:** run the posudek (`ZPETNA-VAZBA.md` part B) against their repo, then propose concrete merges into their repo: file by file, what to take, adapted to their conventions; change their repo only after their yes, one change at a time (branch or PR if they use them).
 3. **GitHub account, no system yet:** offer their own private repo built from this skeleton (`gh repo create <name> --private` or on github.com), with `CLAUDE.md` rewritten about them, `memory/`, the picked skills under `.claude/skills/`, `templates/project/`; this repo added as `upstream` (`git remote add upstream https://github.com/kuba-rndm/kuba-claude_shared`) so they can peek at the original any time with `git fetch upstream`.
-4. **Claude Code:** link the picked skills into `~/.claude/skills/` (`ln -s <path>/.claude/skills/<skill> ~/.claude/skills/<skill>`), or copy them to change them; the rest as in path 2 or 3.
+4. **Claude Code:** first compare the picked skills with what they already have (`~/.claude/skills/`, their CLAUDE.md) and show overlaps (same job, same name), then link the picked skills into `~/.claude/skills/` (`ln -s <path>/.claude/skills/<skill> ~/.claude/skills/<skill>`), or copy them to change them; the rest as in path 2 or 3.
 
 ### Questionnaire (optional, Step 3)
 Give them `onboarding/dotaznik.html`; the answers come back to you, the user copies nothing:
 - **Artifact (best):** if you can publish artifacts, publish the whole `onboarding/` folder (`dotaznik.html` as `index.html`, plus `vlastni-vzhled.html`, `dotaznik.css`, `dotaznik.js`, `vzhled/*.css`), declare the capabilities `db`, `user` and `comments` (full form `{}`), and give the link. On "Odeslat Claudovi" the page saves the answers and sends you a comment (sendToClaude) with the summary, so you wake up without them typing anything: answer in chat at once in one line, then do it. If no comment arrives, they say "hotovo" and you read their answers with the database tools: document `data/users/<their id>/onboarding-jak-pracovat` (the id from the whoami tool), field `souhrn`.
 - **Browser pane:** open the file there; when they are done, read `#odpovedi` (JSON, field `souhrn`) from the page.
 - **Their own browser:** you cannot see it, so the final screen offers them to copy the answers into chat.
-- If nothing can render a page: keep the clickable questions from Step 3.
+- If publishing fails once, or nothing can render a page: do not retry, keep the clickable questions from Step 3.
 If they pick their own brand kit, remove the `vzhled` card and the `dalsi` link from `DOTAZNIK` in `dotaznik.html` before publishing. Look "Vlastní, teď v chatu": the short version from `onboarding/vzhled/README.md`. "Vlastní, dotazník na 10 minut": `onboarding/vlastni-vzhled.html` (answers in `onboarding-vlastni-vzhled`), then 3 explorations of one profile page about them in different looks, as `onboarding/vzhled/README.md` describes.
 
 ### Answer → recommendation

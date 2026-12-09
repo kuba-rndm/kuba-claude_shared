@@ -5,7 +5,6 @@ https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/.github/ISSU
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/.github/ISSUE_TEMPLATE/skill.yml
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/.github/ISSUE_TEMPLATE/zpetna-vazba.yml
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/.gitignore
-https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/CHANGELOG.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/CLAUDE.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/JAK-TO-FUNGUJE.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/KONTAKT.md
@@ -38,7 +37,6 @@ https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/br
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/branding/rust-znacek.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/branding/workshopova-cviceni.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/branding/workshopy.md
-https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/branding/zdroje/Pastier%2C%204%20brand%20fundamentals%20%28Bold%20Brno%202023%29.pdf
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/branding/znacka-jako-duvera.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/claude-workflow/Anthropic%20blog%20a%20engineering%2C%20v%C3%BDpisky%20%282026-11%29.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/claude-workflow/Artefakty%20a%20n%C3%A1stroje%2C%20technick%C3%A9%20poznatky.md
@@ -153,7 +151,6 @@ https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/z-
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/z-praxe-apple-notes/nabidky-pitche-a-feedback.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/z-praxe-apple-notes/produkce-a-remeslo.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/z-praxe-apple-notes/strategie-komunikace-a-copy.md
-https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/z-praxe-apple-notes/vedeni-kreativniho-tymu.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/memory/README.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/memory/ja.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/memory/kalibrace.md
@@ -201,7 +198,6 @@ https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/templates/cl
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/templates/client-repo/docs/schuzky/README.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/templates/client-repo/open-questions.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/templates/client-repo/podklady/README.md
-https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/templates/denni-session.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/templates/git-root/.claude/settings.json
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/templates/git-root/CLAUDE.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/templates/git-root/README.md
@@ -210,7 +206,6 @@ https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/templates/gi
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/templates/git-root/settings.json
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/templates/global/CLAUDE.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/templates/instrukce-pro-chatove-projekty.md
-https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/templates/mobil-session.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/templates/plan-stranka/README.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/templates/plan-stranka/plan.html
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/templates/prenos-z-konverzace.md

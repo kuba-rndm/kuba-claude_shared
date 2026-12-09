@@ -4,6 +4,15 @@ Každý pátek nový export z originálu. Nejnovější nahoře.
 
 ## 2026-12-09
 
+- **Postav si vlastní pískoviště:** README a ONBOARDING teď říkají, že si stavíš vlastní, okoukáváš moje stavby a půjčuješ si lopatky a hračky; výchozí je „vezmi, co se hodí“, ne kopírovat celé.
+- **Onboarding podle zkušenosti:** bez žargonu pro lidi bez gitu, krátký krok bezpečnosti u čtení odkazem, hned rychlá ukázka na tvém textu, v Coworku volba složky s md soubory nebo Claude Docs a hotový blok do instrukcí projektu, v Claude Code nejdřív porovnání s tvými skilly.
+- **Úklid kopie:** pryč osobní šablony denní a mobilní session, cizí PDF a jedna poznámka z vedení týmu; `scripts/kontrola-odkazu.py` už nepadá bez souboru výjimek; start hook v kopii nemá osobní pravidla v povinném čtení.
+
+- **upravené (9):** `.claude/skills/README.md`, `JAK-TO-FUNGUJE.md`, `ONBOARDING.md`, `PRO-CLAUDA.md`, `README.md`, `SOUBORY.txt`, `ZPETNA-VAZBA.md`, `scripts/kontext-start.sh`, `scripts/kontrola-odkazu.py`
+- **odebrané (4):** `knowledge/branding/zdroje/Pastier, 4 brand fundamentals (Bold Brno 2023).pdf`, `knowledge/z-praxe-apple-notes/vedeni-kreativniho-tymu.md`, `templates/denni-session.md`, `templates/mobil-session.md`
+
+## 2026-12-09
+
 - **Pískoviště místo „systému“:** `README.md` a `ONBOARDING.md` přepsané. Onboarding má tři kroky: bezpečnost a sdílení, asi 5 věcí, k čemu ti repo bude, a k tomu dokument s přehledem, co a jak převzít, s odškrtáváním, nakonec spolu nastavíte rozsah a preference.
 - **Cesta pro Cowork bez GitHubu:** místo logů v gitu pár dokumentů (Claude Docs), které vidí všechny projekty, plus krátká poznámka u každého projektu (`ONBOARDING.md`, How to implement).
 - **Bez tlačení:** kontrola aktualizací je ve výchozím stavu vypnutá; pro novinky si sáhneš sám („co je nového u Kuby“).

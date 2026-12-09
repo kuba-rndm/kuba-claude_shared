@@ -16,13 +16,10 @@ Kubovy vlastní skilly, zkopírované z claude.ai účtu 24. 11. 2026. Claude Co
 | kontrola-dokumentu | vyplnění a nezávislá kontrola dokumentů s penězi, právem nebo osobními údaji (smlouvy, faktury, nabídky, formuláře): zdroj u každé hodnoty, dva čerství kontroloři |
 | thinking-out-loud | krátké echo (cíl, platí, otevřené, domněnky) na dlouhou chaotickou zprávu před velkou prací; jen když hrozí špatný výklad. Převzato z awesome-llm-apps |
 | project-graveyard | proč umřely vedlejší projekty v gitu, vzorce a jeden k oživení. Převzato z awesome-llm-apps |
-| kontrola-dokumentu | smlouvy, faktury, nabídky, rozpočty, formuláře: vyplnit ze zdrojů, pak dva nezávislí kontroloři (fakta a přepočet čísel kódem), rozpory v jedné tabulce |
 | harvesting-know-how | sběr know-how z projektu, konverzace a artefaktů do gitu nebo Vault inboxu |
-| obsidian-vault | zápis do Obsidian vaultu |
 | nano-banana-prompting | prompty pro obraz, prop sheety v `nano-banana-prompting/references/prop-sheet.md` |
 | ai-video-prompting | prompty pro video, reference pro Kling a Seedance |
 
-Mimo repo: `strecha-fve` (klientský skill klient z FVE) žije v `client-fve-klient/skills/strecha-fve`, master je tam, ne tady.
 
 ## Nový klient: co kdy
 - Balík pro claude.ai projekt (instrukce, knowledgebase, ocenění): skill `zakladani-projektu`.

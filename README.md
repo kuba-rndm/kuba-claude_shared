@@ -1,8 +1,8 @@
 # Kubovo pískoviště: začni tady
 
-Tohle je moje pískoviště. Je v něm něco postaveného a nějaké nářadí: jak pracuju s Claudem jako designér a stratég na volné noze (značky, identita, komunikace). Naklonuj si ho na svou zahradu a přestav po svém: hraj si, boř, nos si vlastní hračky a vyhazuj ty staré. Kdykoli se můžeš podívat, jak zrovna vypadá moje pískoviště a jaké mám nové hračky. A neboj, mně nic neukradneš ani nerozbiješ: tvoje kopie je jen tvoje.
+Tohle je moje pískoviště. Je v něm něco postaveného a nějaké nářadí: jak pracuju s Claudem jako designér a stratég na volné noze (značky, identita, komunikace). Postav si vlastní pískoviště na svojí zahradě. Okoukávej moje stavby, půjč si lopatky a hračky, které se ti hodí, a vlastní stavěj, bourej a přestavuj, jak chceš. Kdykoli se můžeš podívat, co jsem zrovna postavil a jaké mám nové hračky. A neboj, mně nic neukradneš ani nerozbiješ: co si vezmeš, je jen tvoje.
 
-**Co v něm je:** 17 skillů, 132 poznámek know-how (branding, řemeslo, práce s Claudem, zakázky), 17 postupů a 4 rutiny, které systém udržují. Přehled je i na https://git.kubanovak.cz (najeď na položky).
+**Co v něm je:** 17 skillů, 131 poznámek know-how (branding, řemeslo, práce s Claudem, zakázky), 17 postupů a 4 rutiny, které systém udržují. Přehled je i na https://git.kubanovak.cz (najeď na položky).
 
 **Jak začít (nemusíš nic klonovat):**
 1. **Dej svému Claudovi odkaz.** Zkopíruj text z https://git.kubanovak.cz a vlož ho do Coworku nebo Claude Code. Text vede na `PRO-CLAUDA.md`, rozcestník s přímými odkazy na každý soubor: Claude s přístupem na web si repo přečte sám (samotný odkaz na repo nestačí, GitHub složky automatickému čtení nepustí).
@@ -18,7 +18,7 @@ Podle toho, kde jsi:
 
 **Nic se neposílá ven.** Repo zpracovává jen tvůj Claude. Zpětnou vazbu vybíráš a posíláš sám, jen když chceš.
 
-**Zpětná vazba a vlastní hračky.** Co fungovalo a co ne, mi napiš přes mini dotazník https://git.kubanovak.cz/zpetna-vazba, s GitHubem jako issue (`ZPETNA-VAZBA.md`). Máš skill nebo postup, který ti funguje? Pošli ho jako issue se šablonou Skill nebo workflow, nebo pull request z forku do `prispevky/`. Co převezmu, bude v dalším exportu s odkazem na tebe. Do sdíleného repa přímo nepushuj.
+**Zpětná vazba a vlastní hračky.** Co fungovalo a co ne, mi napiš přes mini dotazník https://git.kubanovak.cz/zpetna-vazba, s GitHubem jako issue (`ZPETNA-VAZBA.md`). Máš skill nebo postup, který ti funguje? Pošli ho jako issue se šablonou Skill nebo workflow, nebo pull request z forku (soubory do nové složky `prispevky/<tvoje-jméno>/`). Co převezmu, bude v dalším exportu s odkazem na tebe. Do sdíleného repa přímo nepushuj.
 
 Co se s tím dá dělat: `USE-CASES.md`.
 
@@ -39,7 +39,7 @@ Celý systém technicky, s diagramem ke každé kapitole, nebo jako ilustrovaná
 - **routines/**, **scripts/**, **.claude/settings.json**: automatika, která systém drží při životě: večerní správce (doplní log, uklidí, zapíše poučení, z konverzací vytáhne úkoly a připomínky), autosync do gitu, hlídač logu projektu, kontrola odkazů, mapa.
 - **memory/**: prázdná kostra, vyplní se při onboardingu.
 - **onboarding/**: dotazník „jak spolu pracovat“ a čtyři vzhledy stránek (`vzhled/`), které Claude používá pro dashboardy a dokumenty.
-- **_mapa/** a `scripts/mapa.py`: mapa všech tvých rep; otevři složku s repy v Obsidianu a máš graf jako okno do gitu.
+- `scripts/mapa.py`: vygeneruje složku `_mapa/`, mapu všech tvých rep; otevři složku s repy v Obsidianu a máš graf jako okno do gitu.
 - **.github/**: šablony issue pro zpětnou vazbu, posudek a sdílení skillů.
 - **ukazky/**: ukázky výstupů skillu na střechy FVE (izometrie, obrázky z prezentace), bez značky klienta.
 

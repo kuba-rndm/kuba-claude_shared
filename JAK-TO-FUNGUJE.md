@@ -41,7 +41,7 @@ flowchart LR
 | hodiny s kukačkou | plánované úlohy, většina zadání v `routines/` | zadání ano (ne všech), naplánovat si je musíš sám |
 | dílna ve sklepě, skřítci specialisté | skilly: `.claude/skills/<název>/SKILL.md` + šablony a skripty | ano, nejcennější část |
 | skřítka s lupou | čerstvý agent, který práci neviděl vznikat; `workflows/smycka-na-projektu.md` | ano |
-| skřítek s perem, deník | `LOG.md` projektu, hook `scripts/projekt-log.py` (zastaví odpověď, když se změnily soubory a deník ne, nejvýš jednou za 30 minut) | ano, hook běží |
+| skřítek s perem, deník | `LOG.md` projektu, hook `scripts/projekt-log.py` (zastaví odpověď, když se změnily soubory a deník ne, nejvýš jednou za 30 minut) | skript ano, hook vypnutý (zapisuje mimo složku); zapni si ho ve vlastním repu |
 | Přestavbář, přesýpací hodiny | pravidlo v `CLAUDE.md`: práce před systémem, nejvýš 2 hodiny ladění bez výsledku | ano, jako pravidlo |
 | stolek s kartičkami | appka fronta ke schválení na claude.ai (artefakt s databází) | ne, jen popis |
 | dopis ven z domu | nic ke klientovi ani ven bez výslovného ano v chatu | ano, pravidlo v `CLAUDE.md` |
@@ -53,7 +53,7 @@ flowchart LR
 ## Po kapitolách
 
 1. **Složky, které si pamatují (Představení).** Claude Code pracuje se soubory přímo v počítači. Co se nezapíše, zmizí, proto pravidla, paměť a deníky žijí v souborech a každé repo má kopii s historií na GitHubu.
-2. **Začátek rozhovoru (Kapitola 1).** Hooky v `.claude/settings.json` se spouštějí samy: na startu vypíšou povinné čtení (`memory/ja.md`, `standards/spoluprace-s-kubou.md`, `standards/fakta-a-cisla.md`, `standards/kvalita-prace.md`, `memory/kalibrace.md`, `knowledge/pasti.md`), aby Claude nezačínal naslepo. Plánované úlohy ráno připraví plán dne (nejvýš pět věcí).
+2. **Začátek rozhovoru (Kapitola 1).** Hooky v `.claude/settings.json` se spouštějí samy: na startu vypíšou povinné čtení (`memory/ja.md`, `standards/fakta-a-cisla.md`, `standards/kvalita-prace.md`, `memory/kalibrace.md`, `knowledge/pasti.md`), aby Claude nezačínal naslepo. Plánované úlohy ráno připraví plán dne (nejvýš pět věcí).
 3. **Skilly (Kapitola 2).** Claude zná jen krátký popis každého skillu a celý návod si otevře, až když úkol sedí. Co se skill naučí, zapíše se do jeho souboru, takže to příště umí každý rozhovor.
 4. **Projekty a kontrola (Kapitola 3).** Každý projekt má `LOG.md` se „Stav teď“ nahoře. Jeden Claude staví, čerstvý agent bez historie kontroluje; delší práce běží v kolech plán, tvůrce, kritik.
 5. **Strop na ladění (Kapitola 4).** Systém je lákavější než práce. Pravidlo: klientská práce má přednost, agent po dvou hodinách bez výsledku končí.

@@ -14,7 +14,6 @@ Začni `ONBOARDING.md` (jak vést uživatele) a `README.md`.
 - [JAK-TO-FUNGUJE.md](https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/JAK-TO-FUNGUJE.md)
 - [USE-CASES.md](https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/USE-CASES.md)
 - [ZPETNA-VAZBA.md](https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/ZPETNA-VAZBA.md)
-- [CHANGELOG.md](https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/CHANGELOG.md)
 - [KONTAKT.md](https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/KONTAKT.md)
 - [.claude/skills/README.md](https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/.claude/skills/README.md)
 - [memory/ja.md](https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/memory/ja.md)

@@ -42,7 +42,8 @@ def looks_like_path(t):
     return "/" in t and t.lower().endswith(EXT)
 
 
-EXC = [l.strip() for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "odkazy-vyjimky.txt"), encoding="utf-8") if l.strip() and not l.startswith("#")]
+_exc = os.path.join(os.path.dirname(os.path.abspath(__file__)), "odkazy-vyjimky.txt")
+EXC = [l.strip() for l in open(_exc, encoding="utf-8") if l.strip() and not l.startswith("#")] if os.path.exists(_exc) else []
 SKIP_WHOLE = [e[len("soubor:"):].strip() for e in EXC if e.startswith("soubor:")]
 broken = []
 for r, ds, fs in os.walk(ROOT):
