@@ -5,7 +5,7 @@ Tohle repo je pokus a roste podle toho, jak ho používají ostatní. Tvoje zpě
 **Nic se neposílá ven.** Všechno zpracovává jen tvůj Claude. Co sdílíš, vybíráš sám, vidíš to celé a posíláš sám.
 
 **Jak to probíhá:**
-1. **Jsi s Claudem na začátku?** Po týdnu se Claude zeptá sám: pět klikacích otázek a pár vět vlastními slovy, asi 2 minuty. V chatu na claude.ai si to nepamatuje, tak ho po týdnu požádej sám: „zpětná vazba“.
+1. **Jsi s Claudem na začátku?** Po týdnu se Claude zeptá sám: pět otázek na výběr a pár vět vlastními slovy, asi 2 minuty. V chatu na claude.ai si to nepamatuje, tak ho po týdnu požádej sám: „zpětná vazba“.
 2. **Jsi s Claudem dál?** Hned po onboardingu ti Claude dá jednu otázku, co chceš sdílet: podrobný posudek repa, příklady tvých workflow, tvoje skilly, zápisky z knowledgebase. Připraví jen to, co zaškrtneš.
 3. **Kdykoli:** napiš Claudovi „chci dát zpětnou vazbu“.
 
@@ -25,7 +25,8 @@ Feedback goes to the author of the shared system. You prepare it; the user reads
 ### A. One week in (everyone, mainly people new to Claude)
 Trigger: the SessionStart hook says `ZPETNA VAZBA`, or (no hooks, e.g. claude.ai) `memory/ja.md` has `Začátek: <date>` at least 7 days ago and no `Zpětná vazba:` line. Ask once at a natural pause, not mid-task. "Later" is fine: ask again after 3 days, at most twice in all.
 
-Ask all at once as clickable questions (AskUserQuestion in Claude Code, numbered options in chat):
+**First rule for every question:** clickable choices only where you really have a question widget (Claude: AskUserQuestion in Claude Code, the choice cards in claude.ai). Everywhere else (ChatGPT, Gemini, any AI or Claude without the widget) ask in plain text: numbered options 1, 2, 3, your recommendation marked, and the user answers with a number. In ChatGPT clickable questions flash and disappear, so never rely on them there.
+Ask all at once:
 1. Jak se ti procházel onboarding? plynule / místy jsem tápal / někde jsem se zasekl / nedokončil jsem ho
 2. Pomohlo ti repo za ten týden? hodně, dělám věci jinak / trochu / zatím ne / nevím
 3. Co jsi použil? (multiple choice) build the options from what they really used: skills that ran, the questionnaire and page look, routines, templates; check `LOG.md`, `git log` and the files; plus "skoro nic"

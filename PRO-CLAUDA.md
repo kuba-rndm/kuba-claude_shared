@@ -2,7 +2,9 @@
 
 Čteš sdílenou kopii systému jednoho designéra pro práci s Claudem přes odkaz, bez složky. Stránky github.com/.../tree/ automatický přístup nepustí, proto tady jsou přímé odkazy (raw) na každý soubor, který budeš potřebovat. Otevírej je podle potřeby, ne všechny najednou. Když nějaký nejde otevřít, řekni to uživateli a požádej o ZIP (https://github.com/kuba-rndm/kuba-claude_shared/archive/refs/heads/main.zip), nic si nedomýšlej.
 
-Začni `ONBOARDING.md` (jak vést uživatele) a `README.md`.
+Začni `ONBOARDING.md` (jak vést uživatele) a `README.md`. Mimo Clauda (ChatGPT, Gemini) nebo s malými limity použij `LEHKA-CESTA.md`.
+
+**Otázky:** klikací jen v Claudovi, který je opravdu umí. Jinde ptej obyčejným textem s očíslovanými možnostmi (1, 2, 3) a doporučením, uživatel odpoví číslem (v ChatGPT klikací otázky zmizí).
 
 ## Hlavní soubory
 

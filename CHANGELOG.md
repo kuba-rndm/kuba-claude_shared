@@ -4,6 +4,12 @@ Každý pátek nový export z originálu. Nejnovější nahoře.
 
 ## 2026-12-09
 
+- **Otázky mimo Clauda:** ChatGPT a Gemini se teď ptají obyčejným textem s očíslovanými možnostmi a doporučením, odpovídá se číslem; klikací otázky jen v Claudovi (v ChatGPT mizely).
+
+- **upravené (4):** `LEHKA-CESTA.md`, `ONBOARDING.md`, `PRO-CLAUDA.md`, `ZPETNA-VAZBA.md`
+
+## 2026-12-09
+
 - **Lehká cesta pro jakoukoli AI:** `LEHKA-CESTA.md` je celý onboarding v jednom textu k vložení (ChatGPT, Gemini, Claude), bez prohlížení webu a bez souborů, po malých krocích se shrnutím po každém kroku, takže jde pokračovat zítra nebo v novém chatu, když dojdou limity.
 
 - **upravené (6):** `CLAUDE.md`, `ONBOARDING.md`, `PRO-CLAUDA.md`, `README.md`, `SOUBORY.txt`, `knowledge/pasti.md`
