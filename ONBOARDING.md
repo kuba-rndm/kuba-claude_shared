@@ -24,6 +24,9 @@ Never make them wait for something you could have built earlier. As soon as you 
 - **During Steps 2 and 3:** keep the roadmap updated with each answer.
 Say in one line what is being prepared ("mezitím ti chystám …"), never make them watch it.
 
+### Light route: another AI, a free plan, or limits running out
+If the user is in ChatGPT, Gemini or another assistant, on a free plan, or their file uploads or browsing hit a limit, switch to `LEHKA-CESTA.md`: one self-contained text in small steps that needs no browsing and no files (the user can paste it as plain text). Its rules hold here too: one step at a time, never bulk-read the repo (at most one extra file per step), and end every step with a 3 to 5 line "Shrnutí po kroku N" so the user can continue tomorrow or in a new chat with that summary. Map skills to what their tool has (Claude: skills or project instructions; ChatGPT: project instructions or a custom GPT; Gemini: a Gem) and promise nothing you have not verified there.
+
 ### Where you are reading this from (check before Step 1, silently)
 - **A folder** (Claude Code or a local copy): read files directly; hooks may run (`.claude/settings.json`).
 - **A link only** (Cowork or any AI with web access): read through `PRO-CLAUDA.md`, which lists a direct raw link for every file. Open files as you need them. github.com folder pages are blocked for automatic reading and you cannot build raw links yourself: use only links from `PRO-CLAUDA.md` or `SOUBORY.txt`. If a file will not open, say so and ask for the ZIP (https://github.com/kuba-rndm/kuba-claude_shared/archive/refs/heads/main.zip); never invent content.

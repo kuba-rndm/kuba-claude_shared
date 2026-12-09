@@ -8,6 +8,7 @@ https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/.gitignore
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/CLAUDE.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/JAK-TO-FUNGUJE.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/KONTAKT.md
+https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/LEHKA-CESTA.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/ONBOARDING.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/README.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/USE-CASES.md

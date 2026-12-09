@@ -7,6 +7,7 @@ Začni `ONBOARDING.md` (jak vést uživatele) a `README.md`.
 ## Hlavní soubory
 
 - [README.md](https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/README.md)
+- [LEHKA-CESTA.md](https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/LEHKA-CESTA.md)
 - [ONBOARDING.md](https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/ONBOARDING.md)
 - [CLAUDE.md](https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/CLAUDE.md)
 - [.claude/settings.json](https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/.claude/settings.json)

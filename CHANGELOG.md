@@ -4,6 +4,13 @@ Každý pátek nový export z originálu. Nejnovější nahoře.
 
 ## 2026-12-09
 
+- **Lehká cesta pro jakoukoli AI:** `LEHKA-CESTA.md` je celý onboarding v jednom textu k vložení (ChatGPT, Gemini, Claude), bez prohlížení webu a bez souborů, po malých krocích se shrnutím po každém kroku, takže jde pokračovat zítra nebo v novém chatu, když dojdou limity.
+
+- **upravené (6):** `CLAUDE.md`, `ONBOARDING.md`, `PRO-CLAUDA.md`, `README.md`, `SOUBORY.txt`, `knowledge/pasti.md`
+- **nové (1):** `LEHKA-CESTA.md`
+
+## 2026-12-09
+
 - **Postav si vlastní pískoviště:** README a ONBOARDING teď říkají, že si stavíš vlastní, okoukáváš moje stavby a půjčuješ si lopatky a hračky; výchozí je „vezmi, co se hodí“, ne kopírovat celé.
 - **Onboarding podle zkušenosti:** bez žargonu pro lidi bez gitu, krátký krok bezpečnosti u čtení odkazem, hned rychlá ukázka na tvém textu, v Coworku volba složky s md soubory nebo Claude Docs a hotový blok do instrukcí projektu, v Claude Code nejdřív porovnání s tvými skilly.
 - **Úklid kopie:** pryč osobní šablony denní a mobilní session, cizí PDF a jedna poznámka z vedení týmu; `scripts/kontrola-odkazu.py` už nepadá bez souboru výjimek; start hook v kopii nemá osobní pravidla v povinném čtení.

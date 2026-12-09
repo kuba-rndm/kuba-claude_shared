@@ -6,8 +6,9 @@ Tohle je moje pískoviště. Je v něm něco postaveného a nějaké nářadí: 
 
 **Jak začít (nemusíš nic klonovat):**
 1. **Dej svému Claudovi odkaz.** Zkopíruj text z https://git.kubanovak.cz a vlož ho do Coworku nebo Claude Code. Text vede na `PRO-CLAUDA.md`, rozcestník s přímými odkazy na každý soubor: Claude s přístupem na web si repo přečte sám (samotný odkaz na repo nestačí, GitHub složky automatickému čtení nepustí).
-2. **Nedaří se přístup ke GitHubu?** Stáhni ZIP (https://github.com/kuba-rndm/kuba-claude_shared/archive/refs/heads/main.zip, bez účtu) a přilož ho ke stejnému textu.
-3. **Claude Code:** `git clone https://github.com/kuba-rndm/kuba-claude_shared`, otevři složku a vlož stejný text.
+2. **ChatGPT, Gemini nebo ti dochází limity?** Vlož svému AI jen jeden text: `LEHKA-CESTA.md` (https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/LEHKA-CESTA.md). Nepotřebuje prohlížení ani soubory a jde po malých krocích se shrnutím.
+3. **Nedaří se přístup ke GitHubu?** Stáhni ZIP (https://github.com/kuba-rndm/kuba-claude_shared/archive/refs/heads/main.zip, bez účtu) a přilož ho ke stejnému textu.
+4. **Claude Code:** `git clone https://github.com/kuba-rndm/kuba-claude_shared`, otevři složku a vlož stejný text.
 
 Claude repo projde s tebou: nejdřív bezpečnost a co se sdílí, pak asi 5 věcí, k čemu ti bude, a nakonec spolu nastavíte, kolik toho převzít a jak s tebou má mluvit a dělat dokumenty. Celý přehled, co a jak můžeš převzít, ti založí jako dokument s odškrtáváním. Jak to vede, je v `ONBOARDING.md`.
 
