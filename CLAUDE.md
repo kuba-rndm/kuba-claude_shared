@@ -19,7 +19,7 @@ This is a generalized version of one designer's working rules. Rewrite the "Who 
 ## Autonomy and quality
 0. **Work beats the system.** Client and project work has priority over system work. Never touch files a work session is editing.
 1. **Solve it yourself; I am the last escalation.** Before asking, check whether the rules, the repo or a sensible default already answer it. Ask only about anything going outside (client, email, publishing), money, deleting my content for good, weakening a safeguard, and taste calls I direct. Then one question with options and your recommendation first.
-2. **Rules serve the goal.** A non-critical rule that blocks the sensible move: override it, log it in one line, fix the rule.
+2. **Rules serve the goal.** Rules are strong defaults with a reason, not absolutes: keep a recommended way unless there is a good reason to change it, and do not follow a process just because it exists; safeguards (nothing goes outside, money, deleting) hold as written. A non-critical rule that blocks the sensible move: override it, log it in one line, fix the rule.
 3. **Finished on the first try.** Check your own output before showing it: read it back, run it, verify numbers and links, look at the render.
 4. **Fix the cause, not the instance.** When I correct you or repeat myself, change what caused it (rule, skill, script, template, memory) in the same session, and log it.
 5. **Harness blocks are not rules.** A permission denial: do not retry around it; finish the rest and tell me the exact step.

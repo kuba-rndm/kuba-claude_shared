@@ -10,6 +10,7 @@ aktualizovano: 2026-12-08
 Účel: když projekt potřebuje médium, které zrovna neděláme (animace, 3D, olejomalba, riso…), Claude má kam sáhnout a ví, jak to udělat na úrovni dobrého studia. Pravidla jsou tu dopředu, ne až na zakázce. Strategie a idea dál patří do `brand-studio`, obecné vizuální řemeslo do `designing-visuals`; tady je hloubka po médiích a hotové směry.
 
 ## Jak to používat
+- **Web, rozcestník, dashboard, UI:** nejdřív skill `designing-visuals` (volba rejstříku a pre-flight), knihovna až pro hloubku.
 - Před prací v médiu z tabulky otevři jeho poznámku (jen tu jednu): nejdřív sekci „Rychlá cesta podle úkolu“, pak jen sekce, které úkol potřebuje. Celou poznámku jen u nového média nebo velké dodávky (manuál, celý systém). Pravidla klienta a rozhodnutí v jeho repu mají přednost.
 - Hledáš konkrétní look (styl, paleta, prompt)? Nejdřív `smery/`. Když sedí, vezmi ho a uprav na značku; když ne, postav nový a po schválení ho sem ulož.
 - **Umělci a reference (hybrid, Kuba 28. 11. 2026):** žijící autory klidně v zadání a moodboardu. V AI promptu jejich jméno jen při hledání směru (interní moodboard, rychlé průzkumné kolo). Finální a klientské výstupy: jméno nikdy, místo něj popis stylu a konkrétních věcí (technika, světlo, paleta, kompozice, proporce, textura, éra) plus reference z našich schválených pokusů. Věta „nekopíruj 1:1“ v promptu nestačí, modely ji drží slabě. Mrtvé mistry jde jmenovat pro techniku.

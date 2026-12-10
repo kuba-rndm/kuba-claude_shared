@@ -10,13 +10,8 @@ description: Runs any of Kuba's projects (client, book, podcast, product, side p
 
 Takes a topic from a raw note to something that exists and is used. Creates the fewest documents that do the job. Output in Czech, no em or en dashes.
 
-## Quality bar (before anything else)
-- Pick the mode first, by project phase and the problem: exploring (fast, many, raw, widely different ideas, no polishing) or delivering (few, finished, checked). Unsure: start fast, say it is a quick round, switch on his reaction. If `kuba-claude/memory/kalibrace.md` is available, it overrides this default.
-- Understand the goal first: what the output is for, who decides, what should happen after, how Kuba will judge it done. One clickable question only if a missing piece changes the result; otherwise state your assumption and go.
-- When delivering: finished work, not a sketch or a description of options. Check it yourself before showing (against the brief, decisions, brand rules, craft: read it, render it, recount numbers). Never hand Kuba a check you can do.
-- Make craft calls yourself and say why in one line; leave taste and strategy to Kuba. Every comment from him is a lesson about the bar: fix the output and the cause (rule, skill, decision), so it never comes back.
-- Avoid useless rounds (errors you could have caught, polishing when he wanted breadth). Style rules come after content and craft.
-- Long or looping work (overnight, "keep going until it is good", many rounds): run it as a loop per `kuba-claude/workflows/smycka-na-projektu.md` (prompt `templates/prompts/dlouha-smycka.md`). Each round: plan from the goal, verified state and failure evidence; one bounded step by a fresh subagent; audit by a fresh read-only critic; only audited work counts as done. Stop on bar met, score plateau, the same objection failing twice, or the budget. Collect Kuba's decisions instead of asking.
+## Quality bar
+Kuba's bar for work is `kuba-claude/standards/kvalita-prace.md`: pick explore or deliver by phase, understand the goal, check delivered work concretely before showing, offer one variant as your own pick, learn from every comment. Long or looping work runs per `kuba-claude/workflows/smycka-na-projektu.md`.
 
 ## House rules
 - One home per thing (table below). Link, never copy. Exception: the meeting file is a frozen record of that day, Zápis is the live state and wins. Update the existing document, never create a new version of it.

@@ -1,6 +1,6 @@
 # Pasti, které už stály čas
 
-Každý řádek: co se pokazilo → pravidlo (zdroj, datum). Bez klientských údajů. Tenhle soubor jsou **obecné pasti, čtou se vždy celé** (povinné čtení). Pasti z oborů jsou ve složce `pasti/` a čtou se, jen když úkol do oboru spadá. Nová past: obecná sem, oborová do svého souboru (na konec).
+Každý řádek: co se pokazilo → pravidlo (zdroj, datum). Bez klientských údajů. Tenhle soubor jsou **obecné pasti**; čtou se, když na ně ukáže vstupní stránka oboru (`obory/`) nebo brief z podkladů. Pasti z oborů jsou ve složce `pasti/` a čtou se, jen když úkol do oboru spadá. Nová past: obecná sem, oborová do svého souboru (na konec).
 
 ## Pasti podle oboru (otevřít, když úkol sedí)
 

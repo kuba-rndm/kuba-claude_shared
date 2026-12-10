@@ -28,25 +28,6 @@
             "timeout": 25
           }
         ]
-      },
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "bash \"${CLAUDE_PROJECT_DIR}\"/scripts/kontext-start.sh",
-            "timeout": 10
-          }
-        ]
-      },
-      {
-        "matcher": "compact",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "bash \"${CLAUDE_PROJECT_DIR}\"/scripts/kontext-start.sh",
-            "timeout": 10
-          }
-        ]
       }
     ]
   }

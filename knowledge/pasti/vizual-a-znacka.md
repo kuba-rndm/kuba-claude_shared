@@ -2,7 +2,7 @@
 tema: Pasti: Vizuál, značka, manuály, AI obrazy, UI
 zdroj: knowledge/pasti.md (rozděleno 30. 11. 2026 po testu knowledgebase), původní zdroje u řádků
 jistota: podle řádků
-aktualizovano: 2026-12-06
+aktualizovano: 2026-12-09
 ---
 
 # Pasti: Vizuál, značka, manuály, AI obrazy, UI
@@ -38,3 +38,4 @@ aktualizovano: 2026-12-06
 - 2026-12-03 · dashboardy: na „předělej a udělej trochu zábavnější“ jsem změnil celý vzhled (barevné pásy, velké kolo, jiné písmo) i u Peněz, které Kuba měl rád; „ošklivé, chci lepší hierarchii a UX, ne jinak vypadající“ → u věci, kterou má rád, držet vzhled a měnit informační design (pořadí, co nahoře, co na ťuknutí); hravost jen jako drobnost uvnitř kitu, a před stavbou ukázat varianty hierarchie v původním vzhledu.
 - 2026-12-03 · dashboardy: při redesignu zmizel pruh rezervy s barevnou kuličkou, Kubův oblíbený prvek („tak si mě naštval“) → před odebráním vizuálního prvku z věci, kterou Kuba má rád, vypsat seznam toho, co mizí, a oblíbené prvky zamknout.
 - 2026-12-08 · git.(osobní web): po odebrání linek zůstal obsah levého bloku nalepený nahoře a pod ním prázdno, Kuba: „musí začínat stejně a být vycentrovaný, wtf, zamysli se“ → po každé úpravě bloku zkontrolovat celý blok proti sousedovi: začíná obsah na stejné výšce jako v sousední kartě, je volné místo rozložené rovnoměrně (ne všechno dole), nezůstala díra po odebraném prvku. Kontrolu dělat na screenshotu před odesláním, ne až po komentáři.
+- 2026-12-09 · skritek /novy/ a git.(osobní web), jeden den sedm základních chyb: rozcestník rovnou bez 3 směrů (koláž tří pruhů), „mapa“ jako kruhy s mnoha čarami místo oddělených objektů s popisky kolem, kolečko daleko od nadpisu, obrázky roztažené atributy width a height, pohádka scrollující v poloviční obrazovce, „bento“ postavy jako tři orámované náhledy místo postav bez pozadí kolem odkazu, stejný skřítek v hero i v kartě. Příčina: pravidla byla rozházená v šesti souborech po tisících slov, skill tlačil „bohatou“ stránku z dat oceněných webů a kalibrace u webu radila koláž; žádné krátké hradlo před ukázáním → skill `designing-visuals` teď začíná volbou rejstříku (klidný, nebo bohatý) a sedmibodovým pre-flightem, kontrola skriptem `scripts/web-preflight.js` na 1440, 1024 a 390.

@@ -42,6 +42,8 @@ Navazuje na, neopakuje: `designing-visuals` (role a velikosti písma, display as
 | Nadpis a jeho text | nad nadpisem ≥ 2× víc než pod ním | [praxe] skill (2×); Butterick jen směr: pod nadpisem méně než nad ním, kolem nadpisu víc než mezi odstavci, bez násobku (ověřeno 2026-12-09 proti zdroji) |
 | Jedna obrazovka | landing pro cizí lidi: celé ve 1440 × 790 a 1280 × 720 | [praxe, Kuba 8. 12., `kompozice-a-layout.md` §13b] |
 
+- **Velký monitor:** zkontrolovat i 1920 × 1080 a 2560 × 1440, ale ne v každém kole: zhruba v 80 % práce a na konci (Kuba, 9. 12. 2026). Průběžně stačí laptop a mobil. Výškově pružné bloky (flex: 1, stretch) se tam roztáhnou do prázdných ploch; obsah centrovat svisle i vodorovně a nechat kompaktní šířku (Kuba: „nemusí to být fullscreen responzivní“). [praxe, git.(osobní web) 9. 12. 2026]
+
 ## 2. Harmonie sousedních velikostí
 
 - **Vyber velikosti ze škály, pak přeskakuj.** Škála dává kandidáty, kus používá 2 až 3 z nich s mezerou mezi sebou. Sousední role (nadpis a perex, perex a body) jsou aspoň jeden krok od sebe, nadpis a body na landing page aspoň pět až šest kroků při poměru 1,25. [praxe]
@@ -95,7 +97,7 @@ Detail v `typografie.md` §9. Při kontrole stránky skriptem hlídat: nezlomite
 
 ## 8. Jak ověřit v kódu
 
-Spouštět v Playwrightu (`page.evaluate`) na renderu při 1440 × 790, 1280 × 720 a 390 × 844. Každá kontrola vrací čísla; výsledek zapsat do kritiky, ne „vypadá dobře“.
+Hotový souhrn hlavních kontrol je `scripts/web-preflight.js` (vložit do javascript_tool ve vestavěném prohlížeči na každé šířce 1440, 1024 a 390; pro jednu obrazovku i 1280 × 720). Jednotlivé kontroly níže jdou spustit stejně (nebo v Playwrightu přes `page.evaluate`, když je nainstalovaný). Každá kontrola vrací čísla; výsledek zapsat do kritiky, ne „vypadá dobře“.
 
 1. **Znaky na řádek** (cíl 45 až 75, perex do 45, nadpis 20 až 30):
    ```js
@@ -139,4 +141,3 @@ Původně vše z výtahů vyhledávače. 2026-12-09 ověřeno proti originálům
 - Slidy: https://www.nyc.gov/site/mopd/publications/guides/accessible-slidedecks-guide.page, https://sc.edu/about/offices_and_divisions/digital-accessibility/toolbox/documents_pdfs/microsoft_powerpoint/other_tips_powerpoint/, https://digitalaccessibility.leeds.ac.uk/how-to-create-accessible-content/documents-presentations/create-accessible-powerpoint-presentations
 - Velikost podle vzdálenosti: https://www.signs.com/blog/?p=16381, https://www.studiomatrx.org/students/wayfinding-and-environmental-graphics/legibility-size-and-viewing-distance, https://www.nist.gov/node/1756276
 
-- **Velký monitor:** zkontrolovat i 1920 × 1080 a 2560 × 1440, ale ne v každém kole: zhruba v 80 % práce a na konci (Kuba, 9. 12. 2026). Průběžně stačí laptop a mobil. Výškově pružné bloky (flex: 1, stretch) se tam roztáhnou do prázdných ploch; obsah centrovat svisle i vodorovně a nechat kompaktní šířku (Kuba: „nemusí to být fullscreen responzivní“). [praxe, git.(osobní web) 9. 12. 2026]

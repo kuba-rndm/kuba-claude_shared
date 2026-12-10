@@ -22,7 +22,8 @@ REPOS = [d for d in os.listdir(ROOT) if os.path.isdir(os.path.join(ROOT, d, ".gi
 
 
 def candidates(ref, fdir, repo):
-    ref = ref.split("#")[0].split("?")[0].rstrip("/.,:;")
+    ref = ref.split("#")[0].split("?")[0]
+    ref = re.sub(r":\d+(-\d+)?$", "", ref).rstrip("/.,:;")  # file.md:24 or file.md:10-20 is a line pointer
     if not ref: return []
     out = [os.path.normpath(os.path.join(ROOT, ref))]
     d = fdir

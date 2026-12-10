@@ -1,11 +1,8 @@
 #!/usr/bin/env bash
-# SessionStart (and post-compact) hook: tells the session which files it must read whole before real work.
-# Run from kuba-claude or from ~/ja/git; prints paths relative to the session's project dir.
+# SessionStart (and post-compact) hook: names the must-read and the domain entry pages, then hours to approve.
+# Runs from any folder under ~/ja/git; prints paths relative to the session's project dir when possible.
 here="$(cd "$(dirname "$0")/.." && pwd)"
 base="${CLAUDE_PROJECT_DIR:-$PWD}"
-case "$here" in "$base") pre="" ;; *) pre="${here#$base/}/" ;; esac
-files="memory/ja.md standards/fakta-a-cisla.md standards/kvalita-prace.md memory/kalibrace.md knowledge/pasti.md"
-echo "POVINNÉ ČTENÍ: než uděláš první skutečnou práci, přečti tyhle soubory celé nástrojem Read (bez offset a limit, ne head, grep ani výtah). Po zkrácení kontextu znovu."
-for f in $files; do
-  [ -f "$here/$f" ] && echo "- ${pre}$f ($(wc -w < "$here/$f" | tr -d ' ') slov)"
-done
+case "$here" in "$base") pre="" ;; "$base"/*) pre="${here#$base/}/" ;; *) pre="$here/" ;; esac
+echo "POVINNÉ ČTENÍ: jádro kuba-claude/CLAUDE.md (když není načtené, přečti ho) a tabulka vzorců ${pre}memory/kalibrace.md ($(wc -w < "$here/memory/kalibrace.md" | tr -d ' ') slov), celé, před první prací a znovu po zkrácení kontextu. Hodně podkladů z gitu = skill brief-z-podkladu."
+echo "PŘED PRVNÍ AKCÍ V OBORU otevři jeho stránku v ${pre}obory/ (pravidla oboru jsou jen tam, jádro je neopakuje): mail nebo zpráva → maily-a-zpravy.md; kalendář, úkol, připomínka → ukoly-kalendar-pripominky.md; peníze, smlouva, faktura, formulář → penize-a-dokumenty.md; web, vizuál, deck → design.md; copy, text → texty.md; klient, schůzka, rozhodnutí → projekty-a-klienti.md; artefakt, přehled → artefakty-a-prehledy.md; repo, hook, rutina, skill → system-a-sessions.md."

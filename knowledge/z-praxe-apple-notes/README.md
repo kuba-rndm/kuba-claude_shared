@@ -1,7 +1,7 @@
 ---
 tema: Know-how z Kubových starých Apple Notes (2015 až 2026), výběr toho nejlepšího
 jistota: střední (vlastní praxe; 28 vybraných Kuba schválil 7. 12. 2026 jako nářadí, ne pravdu)
-aktualizovano: 2026-12-07
+aktualizovano: 2026-12-09
 ---
 
 # Z praxe: Apple Notes
@@ -24,7 +24,7 @@ aktualizovano: 2026-12-07
 | Poznámka | Kdy ji číst | Položek |
 |---|---|---|
 | `good-enough.md` | dotahování práce v čase, kdy je hotovo, nejistota (Kubova přednáška) | 8 |
-| `vedeni-kreativniho-tymu.md` | ownership, rytmus týmu, kreativní proces, 1:1, retro, krize, nábor, model studia | 24 |
+| `vedeni-kreativniho-tymu.md` | ownership, rytmus týmu, kreativní proces, 1:1, retro, krize, nábor, model studia | 22 |
 | `brief-a-debrief.md` | otázky klientovi, brief na značku, debrief před tendrem, co v zadání chybí | 12 |
 | `nabidky-pitche-a-feedback.md` | před pitchem, struktura nabídky, co ukázat v které fázi, prezentace konceptů, feedback klienta, sebeprezentace | 19 |
 | `strategie-komunikace-a-copy.md` | Kubovo krédo, činy místo reklamy, positioning, výzkum, kampaně a sítě, claimy, naming, tonalita | 20 |

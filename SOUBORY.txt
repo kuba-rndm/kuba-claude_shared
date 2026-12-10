@@ -181,6 +181,7 @@ https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/scripts/prip
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/scripts/projekt-log.py
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/scripts/spotreba.py
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/scripts/start-ctenare.py
+https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/scripts/web-preflight.js
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/standards/decisions.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/standards/fakta-a-cisla.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/standards/kvalita-prace.md
@@ -246,6 +247,7 @@ https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/workflows/no
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/workflows/novy-lead.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/workflows/oponentura-studie.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/workflows/prace-na-zakazce.md
+https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/workflows/sber-a-pripominani.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/workflows/smycka-na-projektu.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/workflows/start-spoluprace.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/workflows/zmena-struktury.md

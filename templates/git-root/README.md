@@ -1,6 +1,8 @@
 # Šablona pro kořen ~/ja/git
 
 Kopie `CLAUDE.md` a `.claude/settings.json` patří do `~/ja/git/` (ten není repo, proto master žije tady).
+
+**Od 10. 12. 2026:** start, prompt a stop hooky (kontrola rozcestníku, povinné čtení, log projektu, připomínky, hlídač kontextu) žijí globálně v `~/.claude/settings.json` s absolutními cestami a ochranou, že mimo `~/ja/git` mlčí. Tahle `settings.json` má už jen SessionEnd (mapa a autosync) a deny pravidla. Popisy hooků níž platí dál, jen místo instalace se změnilo.
 - `CLAUDE.md` jen importuje `workflows/git-root-router.md`. Pravidla se mění tam, ne v kořeni.
 - `.claude/settings.json`: SessionEnd hook spustí `autosync.sh` v každém repu ve složce. `timeout: 60` je nutný: výchozí limit SessionEnd hooku je 1,5 s a push se nestihne.
 - SessionStart hook spustí `scripts/check-registry.sh`: porovná repa na GitHubu a na disku, skilly a plánované úlohy s rozcestníkem a nesoulad pošle rovnou do kontextu session. Proto nový Claude chybějící zápis opraví jako první.
@@ -11,4 +13,4 @@ Kopie `CLAUDE.md` a `.claude/settings.json` patří do `~/ja/git/` (ten není re
 - `obsidian-app.json` → `~/ja/git/.obsidian/app.json`: Obsidian otevřený nad celou složkou ukazuje jen poznámky (bez HTML, CSS, JS, JSON) a ze hledání a grafu vyřazuje kód webů a fotky. Měnit při zavřeném Obsidianu, jinak ho přepíše.
 - `obsidian-graph.json` → `~/ja/git/.obsidian/graph.json`: graf obarvený po projektech (klient z FVE žlutá, klient A fialová, [minulý projekt] zelená, klient B červená, prace šedá, osobni modrá, kuba-claude černá), bez osamocených poznámek a příloh.
 - Rozcestníky `_mapa/` v každém repu generuje `scripts/mapa.py`: střed `kuba-claude/_mapa/Kuba × Claude.md`, z něj klienti a Kubovy věci, z každého projektu témata (AI, značka, nabídky po zakázkách, rozhodnutí, schůzky). Graf má filtr `path:_mapa`, takže ukazuje jen tenhle strom (smazáním filtru uvidíš všechny poznámky). Obnovuje je večerní správce.
-- Hlídač kontextu (`scripts/kontext-hlidac.py`, UserPromptSubmit, Kuba 2. 12. 2026): od 350 tisíc tokenů kontextu (a pak po každých dalších 150 tisících) připomene session zapsat LOG.md, novou session kvůli velikosti nenavrhuje. Auto-compact je výchozí (skoro 1M); strop 700 tisíc zrušen 3. 12. 2026, session ztrácely souvislosti.
+- Hlídač kontextu (`scripts/kontext-hlidac.py`, UserPromptSubmit, Kuba 2. 12. 2026): od 350 tisíc tokenů kontextu (a pak po každých dalších 150 tisících) připomene session zapsat LOG.md, novou session kvůli velikosti nenavrhuje. Auto-compact je nastavený natvrdo na 1M (`autoCompactWindow: 1000000` v `~/.claude/settings.json`, výchozí hodnota aplikace je nižší); strop 700 tisíc zrušen 3. 12. 2026, session ztrácely souvislosti.

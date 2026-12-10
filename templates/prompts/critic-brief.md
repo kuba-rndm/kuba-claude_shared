@@ -30,7 +30,7 @@ OBJECTIONS (max 3, purpose criteria first, each tied to a criterion number and a
 ```
 
 ## Doplněk 28. 11. 2026 (Anthropic, harness design a evaly)
-- Před kritérii vlož 2 až 4 příklady Kubových verdiktů z `kuba-claude/memory/kalibrace.md` (co vrátil, proč), ať kritik soudí jeho měřítkem.
+- Před kritérii vlož 2 až 4 příklady Kubových verdiktů z `kuba-claude/memory/kalibrace-signaly.md` (co vrátil, proč), ať kritik soudí jeho měřítkem.
 - Kritéria piš jako ověřitelná tvrzení k odškrtnutí, ne jako dojem. Skóre jen doplňkově.
 - Do briefu: „Když najdeš problém, nerozmlouvej ho sám sobě. Nahlas ho a nech rozhodnout autora.“
 - Od 3. kola: hodnoť jen změny, hlas celou třídu chyby, neopakuj nic, co už bylo hlášené.

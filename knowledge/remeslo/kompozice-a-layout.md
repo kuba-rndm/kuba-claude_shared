@@ -20,6 +20,7 @@ Přečti jen řádek svého úkolu a uvedené sekce; celou poznámku jen u nové
 | Pitch deck nebo prezentace | §3 Hierarchie, §6 Mřížky, §8 Negativní prostor |
 | Logo a značka v ploše, optické korekce | §11 Optické zarovnání, §5 Proporce (bez mýtů) |
 | Revize cizího layoutu, co nesedí | §2 Gestalt, §3 Hierarchie, §13 Kontrolní seznam |
+| Webová stránka, rozcestník, landing | nejdřív skill `designing-visuals`: „Pick the register“ a „Web pages: pre-flight“; pak §13b |
 | Web, deck nebo UI: čísla, poměry velikostí, zarovnání a kontrola skriptem | `pomery-a-hierarchie.md` (tahák a „Jak ověřit v kódu“) |
 
 Kdy použít: před každým plakátem, obalem, prezentací, postem nebo webem, když se rozhoduje mřížka, mezery, okraje, hierarchie a umístění. Cíl: kompozice postavená na ověřených principech, ne na pocitu ani na mýtech.
@@ -172,16 +173,14 @@ Review Wagemans a kol. 2012 shrnuje sto let výzkumu: klasické principy (blízk
 - **Online:** every-layout.dev (layout pro web jako algoritmy); NN/g články o F-pattern a skenování; m3.material.io (layout a spacing); modularscale.com (Tim Brown); Wikipedia, Canons of page construction.
 - **Česky jako doplněk:** typografické výtahy v `typografie.md`; žádný český zdroj k mřížkám a spacingu jsem nehledal, nebyl potřeba.
 
-## 13b. Jednostránková stránka pro cizí lidi (praxe, Kuba 8. 12. 2026)
-Z ladění git.(osobní web) (text pro cizího Clauda) v deseti kolech za jeden večer. [praxe, jeden projekt, Kubovy komentáře doslova v `LOG.md` 8. 12.]
-- **Jedna akce, minimum textu.** „Moc infa na té stránce a moc dlouhý prompt.“ Počty, karty a nody navíc stránku zhoršily; „pushni design“ neznamená přidat obsah.
-- **Vejde se na jednu obrazovku laptopu** (1440 × 790 s lištou prohlížeče, ověřit i 1280 × 720). Kontrolovat výšku dokumentu skriptem při každém kroku, ne až na konci.
-- **Vršek zarovnaný na mřížku bloků pod ním.** Nadpis na jeden řádek přesně na šířku levého sloupce (dopočítat písmo skriptem podle šířky), doprovodný text nad pravým sloupcem.
-- **Text vedle velkého nadpisu zmenšit, až „vychází harmonicky“:** zhruba 14 px u nadpisu kolem 64 px, dva až tři řádky končící u spodní linky nadpisu.
-- **Tóny ve vrstvách:** pozadí stránky téměř bílé, bloky v jemném tónu značky (béžová), pole s hlavním obsahem (prompt, formulář) nejsvětlejší, bílé. Bez stínů, když bloky nesou tón.
-- **Odkazy v jednom pásu,** ne čtyři samostatné dlaždice; uvnitř předěly a ikony ze stejného systému jako odrážky výš (barevné čtverečky se stejnou kresbou).
-- **Jeden výrazný motiv jednou** (duhové kolečko jako velký prvek u nadpisu, interaktivní), ne tři malé kopie: malé přestanou být čitelné jako motiv.
-- **Názvy pro lidi:** „Pod kapotou“ místo „technický dokument“, slovníkové heslo místo podtitulu; v technickém pohledu skutečné pojmy, ne pohádková jména.
+## 13b. Klidná stránka pro cizí lidi (praxe, Kuba 8. a 9. 12. 2026)
+Rejstřík (klidný, nebo bohatý) a kontrola před ukázáním jsou ve skillu `designing-visuals` (oddíly „Pick the register“ a „Web pages: pre-flight“, skript `scripts/web-preflight.js`); čísla k nadpisu a doprovodnému textu v `pomery-a-hierarchie.md` §3. Tady jen kompoziční zbytek, který tam není:
+- **Vršek zarovnaný na mřížku bloků pod ním:** nadpis na šířku nebo hranu sloupce, doprovodný text nad dalším sloupcem.
+- **Tóny ve vrstvách místo stínů a rámečků:** pozadí, bloky o tón jinak, hlavní pole (prompt, formulář) nejsvětlejší.
+- **Souvisící odkazy v jednom pásu,** ne jako samostatné dlaždice.
+- **Jeden výrazný motiv jednou,** velký a u svého prvku; tři malé kopie přestanou být motivem.
+- **Bloky v řadě začínají na stejné výšce** a volné místo se rozkládá rovnoměrně; po odebrání prvku zavřít díru.
+Důkaz: git.(osobní web), `LOG.md` 8. 12. 2026 (deset kol) a `knowledge/pasti/vizual-a-znacka.md`.
 
 ## Neověřeno a otevřené
 - Plné texty studií a knih nešly stáhnout (síť blokovaná pro pmc, nngroup, yorku, uniklinikum-jena); vše z abstraktů, výtahů a citací. Před citací klientovi ověřit.

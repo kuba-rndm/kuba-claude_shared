@@ -96,8 +96,7 @@ Run on the render, alongside SKILL.md's Critique passes.
 - Author demonstration material at full fidelity and label it as a concept; refusing a bold direction because demo content does not exist yet is timidity wearing honesty's clothes. Claims stay uninventable.
 
 ### Motion
-- **Durations by consequence:** 100 to 150 ms immediate feedback, 150 to 300 ms state change, 300 to 500 ms layout, overlay or scene change, 500 to 800 ms one authored focal entrance. Exits faster than entrances.
-- Confident arrivals decelerate: cubic-bezier(0.16, 1, 0.3, 1). Long feedback feels like latency.
+- Durations and the default curve: SKILL.md Motion. Long feedback feels like latency.
 - Choose the property by meaning: continuity (shared element morphs), focus (bounded blur), reveal (mask, crop), energy (colour, texture). One material idea carried through, not stacked techniques.
 - Hover: the hovered element stays still and a child moves, so it never slides from under the pointer; preview reveals wait on enter only, leaving is instant.
 - Cap the total stagger; a list staggers as a list, sections are not lists.

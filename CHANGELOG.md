@@ -2,6 +2,23 @@
 
 Každý pátek nový export z originálu. Nejnovější nahoře.
 
+## 2026-12-10
+
+- **Přestavba instrukcí:** `CLAUDE.md` je teď krátké jádro (základy, brzdy, jak pracovat) a vše ostatní se čte na požádání. Podle auditu a srovnání před/po (dva nezávislí kontroloři) jsem vrátil pár omylem vypadlých pravidel a opravil visící odkazy.
+- **Stránky oborů `obory/`:** každý obor (design, texty, mail, projekty, peníze, úkoly, artefakty, systém) má vstupní stránku se zásadami a krátkým výčtem dokumentů; před první akcí v oboru se otevře ta jeho a start hook na to připomene.
+- **Pravidla jsou silný default s důvodem, ne absolutno:** nekritické pravidlo, které blokuje rozumný krok, se přebije, zapíše a opraví; brzdy (ven jen s výslovným ano, peníze, mazání) platí vždy. K tomu příklady „špatně / správně“ přímo v jádru.
+- **Jak pravidlo vzniká a stárne:** první výskyt je signál, pravidlo až u druhého (jedna věta, jedno místo, nahradí starší); `workflows/zivotni-cyklus-pravidel.md` dvakrát týdně posoudí pravidla podle důsledku porušení a důkazů, nespouštěná sjíždějí níž.
+- **Skill `brief-z-podkladu`:** před prací nad mnoha zdroji čte podklady podřízený agent a vrátí krátký brief s pravidly doslova a odkazy; ukládá se per projekt a obnovuje podle změn v gitu.
+- **Globální hooky:** log projektu a připomínky fungují z každé podsložky; stop hook počítá i LOG zapsaný shellem a ignoruje soubory, které session jen četla nebo spustila; hlídač kontextu upozorní ve 500 až 800 tis. tokenů.
+- **Navazující sessions:** boční session si follow-up spustí sama a jen to oznámí; kopírovatelný prompt zbývá jen pro hlavní session dne.
+- **Designová knihovna:** webová pre-flight brána a volba klidného nebo bohatého rejstříku ve skillu `designing-visuals`, plus kontrolní skript `scripts/web-preflight.js`.
+- **Zeptat se, jak schůzka dopadla:** připomínku z libovolné session hlídá správce, aby žádná nezapadla.
+- **Odkazy a texty:** odkazy jako karta nebo pojmenovaný odkaz, SMS texty v bloku kódu; kontrola odkazů umí `soubor.md:24`.
+- **Past:** konektor Disku ořezává dlouhé buňky tabulek; HTTPS certifikát na GitHub Pages se po změně domény musí přidat znovu.
+
+- **upravené (35):** `.claude/settings.json`, `.claude/skills/README.md`, `.claude/skills/brand-studio/SKILL.md`, `.claude/skills/designing-visuals/SKILL.md`, `.claude/skills/designing-visuals/references/diagrams.md`, `.claude/skills/designing-visuals/references/impeccable.md`, `.claude/skills/running-projects/SKILL.md`, `.claude/skills/writing-copy/SKILL.md`, `CLAUDE.md`, `LEHKA-CESTA.md`, `PRO-CLAUDA.md`, `README.md` a dalších 23
+- **nové (3):** `.claude/skills/brief-z-podkladu/SKILL.md`, `scripts/web-preflight.js`, `workflows/sber-a-pripominani.md`
+
 ## 2026-12-09
 
 - **Otázky mimo Clauda:** ChatGPT a Gemini se teď ptají obyčejným textem s očíslovanými možnostmi a doporučením, odpovídá se číslem; klikací otázky jen v Claudovi (v ChatGPT mizely).

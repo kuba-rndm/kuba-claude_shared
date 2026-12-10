@@ -59,7 +59,7 @@ Prompt `templates/prompts/dlouha-smycka.md`: doplní se cíl, laťka, režim, ro
 ## Poučení z Anthropicu (28. 11. 2026, výpisky `knowledge/claude-workflow/Anthropic blog a engineering, výpisky (2026-11).md`)
 - **Kritéria kritika patří i do briefu tvůrce.** Před kolem se tvůrce a kritik shodnou, co je hotovo (kontrakt kola). Hlídat přídavná jména v laťce: jedno („muzejní“) stáhne všechny verze k jedné estetice.
 - **Rubrika místo jednoho čísla.** Kritik odškrtává ověřitelná tvrzení (sedí na zadání, dodržuje rozhodnutí, nic neověřeného…), skóre 1 až 10 jen doplňkově. Rozdíl 0,5 může být šum, plató proto posuzovat podle rubriky.
-- **Kritik je ke Claudovi shovívavý.** Brief dostane příklady Kubových verdiktů z `memory/kalibrace.md` (co vrátil a proč). Kde to jde, oponent jiným modelem (skill `gemini-oponent`).
+- **Kritik je ke Claudovi shovívavý.** Brief dostane příklady Kubových verdiktů z `memory/kalibrace-signaly.md` (co vrátil a proč). Kde to jde, oponent jiným modelem (skill `gemini-oponent`).
 - **Strop 3 kola, pak přehodnotit přístup,** ne další leštění. Od 3. kola kritik čte jen změny a hlásí celou třídu chyby, ne jednotlivosti, a neopakuje už hlášené.
 - **Finále naslepo:** nejlepší předchozí verze proti poslední, v náhodném pořadí. Prostřední verze bývá lepší než poslední.
 - **„Nejde to“ z prvního kola nebrat.** Agenti brzy podceňují, co zvládnou; do `stav.md` psát zbývající rozpočet.

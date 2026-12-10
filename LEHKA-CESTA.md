@@ -40,10 +40,11 @@ Navrhni jednu poznámku nebo dokument „O mně a jak spolu pracujeme“ (kdo je
 ### Krok 6: konec
 Vypiš finální shrnutí a seznam, co si vzal a kam to dal. Pak jednou větou nabídni zpětnou vazbu pro autora: https://git.kubanovak.cz/zpetna-vazba (2 minuty). Dál nic netlač: zbytek repa je inspirace na později.
 
-## Skilly (17)
+## Skilly (18)
 
 - **ai-video-prompting**: prompty pro video, reference pro Kling a Seedance
 - **brand-studio**: strategie, positioning, naming, claimy, identita, art direction, manuály, review
+- **brief-z-podkladu**: před prací s hodně podklady z gitu: subagent přečte knowledge, kalibraci, pasti a historii projektu, vrátí krátký brief s pravidly doslova a odkazy; u projektu se ukládá a obnovuje při změně
 - **designing-visuals**: vizuální craft: typografie, barva, layout, self-critique
 - **first-reader**: simulovaní beta čtenáři: kde přestanou číst, co si zapamatují
 - **gemini-oponent**: Gemini jako nezávislý druhý autor a kritik: nejdřív naslepo z briefu, pak v oddělené konverzaci iterace, Claude porovná a udělá finál

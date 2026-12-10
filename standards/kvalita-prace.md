@@ -2,7 +2,7 @@
 tema: Laťka kvality pro práci (značka, copy, vizuály, nabídky, výstupy), ne jen pro systém
 zdroj: Kuba, 26. 11. 2026 ("neprodukovat shit a zbytečné iterace je mnohem důležitější než jakou píšeš pomlčku"; "hlavně u práce jako takové")
 jistota: vysoká
-aktualizovano: 2026-12-03
+aktualizovano: 2026-12-09
 ---
 
 # Kvalita práce
@@ -44,7 +44,7 @@ Kolik práce a tokenů úkolu dát. **Top výstup má přednost, šetření až 
 ## 3. Zkontroluj sám, než to ukážeš
 - Proti zadání: odpovídá to na otázku, kterou Kuba položil, ne na podobnou?
 - Proti rozhodnutím a manuálu: zakázaná slova, schválené claimy doslova, barvy, písmo, tón.
-- Řemeslo: přečti text nahlas v hlavě, otevři render nebo screenshot, přepočítej čísla, proklikni odkazy, zkontroluj češtinu.
+- Řemeslo: přečti text nahlas v hlavě, otevři render nebo screenshot, přepočítej čísla, proklikni odkazy, zkontroluj češtinu. Web, stránka nebo UI: pre-flight ze skillu `designing-visuals` (rejstřík, 3 směry, jedna obrazovka, obrázky, 1440, 1024 a 390, skript).
 - Výstup ke klientovi navíc `standards/vystupy-ke-klientovi.md`.
 - Co jsi zkontrolovat nemohl, napiš jednou větou. Nikdy nepředávej Kubovi kontrolu, kterou zvládneš sám.
 
@@ -54,7 +54,7 @@ Kolik práce a tokenů úkolu dát. **Top výstup má přednost, šetření až 
 - **Kubův vkus je výchozí bod, ne strop.** Pracuj jeho stylem a přístupem (kalibrace, komentáře), ale měj vlastní názor z odborného knowhow (knowledge, skilly, řemeslo, studie): u sady variant aspoň jedna označená „můj tip“ s jednou větou proč, a když jde jeho směr proti doloženému řemeslu, řekni to. Kalibrace neznamená kopírovat jeho poslední reakci do všeho. (Kuba, 2. 12. 2026)
 
 ## 5. Z každého komentáře se pouč
-- Sleduj hlavně tohle: chce víc variant, nebo lepší zpracování? Kde se točíme v kruhu? Kdy chce rychlost a kdy hloubku? Signál zapiš do `memory/kalibrace.md` i s kontextem, ne jen komentář: datum, projekt, zadání a cíl, výchozí stav (co dostal k posouzení a v jaké fázi), jeho komentář doslova, jak dopadla další iterace a jak byl s ní spokojený (pochvala, další kolo, mlčení), poučení, důkaz. Komentář bez zadání a výsledku se špatně zobecňuje. (Kuba, 2. 12. 2026)
+- Sleduj hlavně tohle: chce víc variant, nebo lepší zpracování? Kde se točíme v kruhu? Kdy chce rychlost a kdy hloubku? Signál zapiš do `memory/kalibrace-signaly.md` i s kontextem, ne jen komentář: datum, projekt, zadání a cíl, výchozí stav (co dostal k posouzení a v jaké fázi), jeho komentář doslova, jak dopadla další iterace a jak byl s ní spokojený (pochvala, další kolo, mlčení), poučení, důkaz. Komentář bez zadání a výsledku se špatně zobecňuje. (Kuba, 2. 12. 2026)
 - Komentář od Kuby je informace o laťce, ne jen o tomhle kusu. Oprav výstup a zapiš poučení tam, kde zabrání opakování: rozhodnutí, pravidlo v CLAUDE.md projektu, skill, `knowledge/pasti.md`.
 - Stejná výtka podruhé = chyba systému. Oprav příčinu ve stejné session.
 

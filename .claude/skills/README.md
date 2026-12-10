@@ -4,6 +4,7 @@ Kubovy vlastní skilly, zkopírované z claude.ai účtu 24. 11. 2026. Claude Co
 
 | Skill | K čemu |
 |---|---|
+| brief-z-podkladu | před prací s hodně podklady z gitu: subagent přečte knowledge, kalibraci, pasti a historii projektu, vrátí krátký brief s pravidly doslova a odkazy; u projektu se ukládá a obnovuje při změně |
 | running-projects | jakýkoliv projekt od nápadu k výstupu: log pro Clauda, jaký dokument kdy, zápis, citace, roadmapa, fáze témat |
 | brand-studio | strategie, positioning, naming, claimy, identita, art direction, manuály, review |
 | designing-visuals | vizuální craft: typografie, barva, layout, self-critique |

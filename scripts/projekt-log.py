@@ -11,7 +11,7 @@ CLI (run from anywhere):
   projekt-log.py --nadpisy                       give every LOG.md the heading "# Log: <projekt>" (Obsidian shows it)
   projekt-log.py --instaluj-globalne             add the hooks to ~/.claude/settings.json (sessions opened in any repo)
 
-Where logs live (rule in CLAUDE.md, Repo rules, "Log:"):
+Where logs live (rule in obory/system-a-sessions.md, "Logs"):
   client repo shared or prepared for sharing, or with a prace folder -> prace/<client>/LOG.md
   other client repo -> <repo>/LOG.md; own repo with CLAUDE.md -> <repo>/LOG.md
   public repo without CLAUDE.md -> prace/<client>/ or osobni/50 Projekty/<repo>/ (never inside it)
@@ -351,12 +351,68 @@ def scan(since, deadline):
                 continue
             if e.name == "LOG.md":
                 last_log = max(last_log, m)
-            else:
-                changed.append((m, e.path))
+            changed.append((m, e.path))
     return last_log, changed
 
 
+def own_touches(transcript):
+    """Files this session wrote with edit tools, and the text of its shell commands (to catch shell edits)."""
+    files, cmds = set(), []
+    try:
+        with open(transcript, errors="ignore") as f:
+            for line in f:
+                if '"tool_use"' not in line:
+                    continue
+                try:
+                    e = json.loads(line)
+                except ValueError:
+                    continue
+                if e.get("isSidechain"):
+                    continue
+                for c in (e.get("message") or {}).get("content") or []:
+                    if not isinstance(c, dict) or c.get("type") != "tool_use":
+                        continue
+                    inp = c.get("input") or {}
+                    if c.get("name") in ("Write", "Edit", "MultiEdit", "NotebookEdit") and inp.get("file_path"):
+                        files.add(str(Path(inp["file_path"]).expanduser().resolve()))
+                    elif c.get("name") == "Bash" and inp.get("command"):
+                        cmds.append(inp["command"])
+    except OSError:
+        pass
+    return files, "\n\x00".join(cmds)
+
+
+WRITE_MARK = re.compile(r"\.write\(|\.write_text\(|>>?\s*\S|sed -i|\btee\b|\bcp\b|\bmv\b|\brm\b|presun\.py|cat\s*>")
+RUN_ONLY = ("python3", "python", "bash", "sh", "cat", "head", "tail", "grep", "wc", "less", "-f", "-e")
+
+
+def mine(path, files, cmds):
+    """True when this session changed the file: an edit tool named it, or a shell command that writes
+    names its path. Running or reading a file does not count (10. 12. 2026)."""
+    if path in files:
+        return True
+    rel = Path(path).relative_to(ROOT)
+    tail = str(Path(*rel.parts[1:])) if len(rel.parts) > 1 else str(rel)
+    names = [str(rel)] + ([tail] if len(rel.parts) > 2 else [])
+    for cmd in cmds.split("\n\x00"):
+        if not WRITE_MARK.search(cmd):
+            continue
+        for n in names:
+            k = cmd.find(n)
+            while k != -1:
+                start = k
+                while start > 0 and cmd[start - 1] not in " \t\n\"'=(<>|;&":
+                    start -= 1
+                before = cmd[max(0, start - 12):start].rstrip("\"' ")
+                if not any(before.endswith(r) for r in RUN_ONLY):
+                    return True
+                k = cmd.find(n, k + 1)
+    return False
+
+
 def hook_stop(data, sid):
+    """Block once per REMIND_EVERY when THIS session changed files after its last LOG.md write.
+    Changes by other sessions in the same folders do not count (Kuba, 10. 12. 2026)."""
     if data.get("stop_hook_active"):
         return
     st = load(sid)
@@ -369,18 +425,22 @@ def hook_stop(data, sid):
     last_log, changed = scan(st["start"], now + SCAN_BUDGET)
     if changed is None:
         return
-    ref = max(st["start"], last_log or 0) + 1
-    late = sorted((c for c in changed if c[0] > ref), reverse=True)
+    files, cmds = own_touches(data.get("transcript_path") or "")
+    # The session's LOG writes count whether made by an edit tool or a shell command; any LOG.md
+    # written after the start that this session names counts, else the latest LOG write anywhere.
+    own_logs = [p for p in files if p.endswith("/LOG.md")] + [p for m, p in changed if p.endswith("/LOG.md") and mine(p, files, cmds)]
+    log_m = max([Path(p).stat().st_mtime for p in own_logs if Path(p).exists()] or [last_log or 0])
+    ref = max(st["start"], log_m) + 1
+    late = sorted((c for c in changed if c[0] > ref and not c[1].endswith("/LOG.md") and mine(c[1], files, cmds)), reverse=True)
     if not late:
         return
     st["last_block"] = now
     save(sid, st)
     sample = ", ".join(str(Path(p).relative_to(ROOT)) for _, p in late[:3])
     print(json.dumps({"decision": "block", "reason": (
-        f"Od posledního zápisu do LOG.md se změnily soubory ({sample}). Než skončíš: "
+        f"Tahle session změnila soubory ({sample}) a od té doby nezapsala do LOG.md. Než skončíš: "
         f"`python3 \"{SCRIPT}\" <projekt nebo cesta> --zaloz`, zapiš do LOG.md záznam (co, rozhodnutí a proč, "
-        "co je ověřené) a přepiš „Stav teď“. Práce na systému jde do kuba-claude/LOG.md. "
-        "Když ty soubory změnila jiná session, jen to jednou větou řekni a skonči.")}, ensure_ascii=False))
+        "co je ověřené) a přepiš „Stav teď“. Práce na systému jde do kuba-claude/LOG.md.")}, ensure_ascii=False))
 
 
 def hook(mode):

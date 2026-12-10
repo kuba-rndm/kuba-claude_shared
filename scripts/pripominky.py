@@ -96,7 +96,7 @@ def weekend_title(day):
 
 
 def weekend_nudge(today):
-    """Friday after 17:00: once, ask the session to start the weekend main session."""
+    """Friday after 17:00: once, ask the main session to hand Kuba a copyable prompt for the weekend session."""
     if today.weekday() != 4 or today.hour < 17:
         return
     sat = today + timedelta(days=1)
@@ -104,10 +104,11 @@ def weekend_nudge(today):
         return
     (DAILY / f"{sat:%Y-%m-%d}.offered").write_text("")
     print(
-        f"VÍKENDOVÁ SESSION: je pátek po 17:00. Jsi-li dnešní hlavní session, založ „{weekend_title(today)}“ "
-        "(start_session user_asked, fresh, Opus, brief podle `kuba-claude/templates/denni-session.md`, odstavec Weekend, "
-        "s předávkou otevřených úkolů, běžících sessions a připomínek) a spusť `pripominky.py den-start --vikend`. "
-        "Jinak ji Kubovi nabídni jednou větou jako kartu. Pak normálně odpověz."
+        f"VÍKENDOVÁ SESSION: je pátek po 17:00. Jsi-li dnešní hlavní session nebo session pod ní, dej Kubovi jeden "
+        f"kopírovatelný prompt pro „{weekend_title(today)}“ (code blok: název, fresh, Opus, auto, cwd ~/ja/git, předávka "
+        "otevřených úkolů, běžících sessions a připomínek, podle `kuba-claude/templates/denni-session.md`, odstavec Weekend) "
+        "a spusť `pripominky.py den-start --vikend`. Nikdy start_session ani kartu: nová session by se vnořila pod dnešek. "
+        "Jinak to jen jednou větou připomeň. Pak normálně odpověz."
     )
 
 

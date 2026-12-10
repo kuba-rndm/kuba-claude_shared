@@ -1,6 +1,6 @@
 ---
 name: "designing-visuals"
-description: "Visual craft for brand work in any medium: typography, colour, layout, imagery, motion and a scored self-critique, so posters, packs, posts, decks, boards and websites look designed, not generated."
+description: "Visual craft for brand work in any medium: typography, colour, layout, imagery, motion and a scored self-critique, so posters, packs, posts, decks, boards and websites look designed, not generated. Use before building or changing any web page, landing, hub, dashboard or UI: it holds the calm or rich register choice and the web pre-flight gate (directions first, one screen, image sizing, render at 1440, 1024 and 390 with a check script)."
 ---
 
 > **Inspirace, ne šablona na klienta.** Skill vznikl na skutečné práci jednoho designéra. Používej ho, ale ne 1:1 na klientskou práci: nevyměň jen logo a barvy a nedělej totéž pro jiného klienta. Vezmi střeva (proces, postup, kontroly) a udělej vlastní vizuál, vlastní řešení a vlastní pravidla.
@@ -14,13 +14,33 @@ Respond in the user's language (Czech by default). Never use the em dash charact
 
 Rules here come from a 2026 study of 247 award gallery sites (Awwwards, One Page Love; MIT licensed taste-skill by Leonxlnx) plus Kuba's own decisions. Numbers in brackets are "top sites vs weak sites". They describe the web but hold for any flat composition: a poster, a pack front and a slide are screens too.
 
-## Quality bar (before anything else)
-- Pick the mode first, by project phase and the problem: exploring (fast, many, raw, widely different ideas, no polishing) or delivering (few, finished, checked). Options must differ at thumbnail size, variants two and three go further than the first (never tidier), every option rendered at the same fidelity. Unsure: start fast, say it is a quick round, switch on his reaction. If `kuba-claude/memory/kalibrace.md` is available, it overrides this default. Kuba's taste is the starting point, not the ceiling: in every set of options include one labelled as your own pick, grounded in craft knowledge, with one line why (Kuba, 2. 12. 2026).
-- Understand the goal first: what the output is for, who decides, what should happen after, how Kuba will judge it done. One clickable question only if a missing piece changes the result; otherwise state your assumption and go.
-- When delivering: finished work, not a sketch or a description of options. Check it yourself before showing (against the brief, decisions, brand rules, craft: read it, render it, recount numbers). Never hand Kuba a check you can do.
-- Make craft calls yourself and say why in one line; leave taste and strategy to Kuba. Every comment from him is a lesson about the bar: fix the output and the cause (rule, skill, decision), so it never comes back.
-- Avoid useless rounds (errors you could have caught, polishing when he wanted breadth). Style rules come after content and craft.
-- Long or looping work (overnight, "keep going until it is good", many rounds): run it as a loop per `kuba-claude/workflows/smycka-na-projektu.md` (prompt `templates/prompts/dlouha-smycka.md`). Each round: plan from the goal, verified state and failure evidence; one bounded step by a fresh subagent; audit by a fresh read-only critic; only audited work counts as done. Stop on bar met, score plateau, the same objection failing twice, or the budget. Collect Kuba's decisions instead of asking.
+## Quality bar
+Kuba's bar for work is `kuba-claude/standards/kvalita-prace.md`: pick explore or deliver by phase, understand the goal, check delivered work concretely before showing, offer one variant as your own pick, learn from every comment. Long or looping work runs per `kuba-claude/workflows/smycka-na-projektu.md`.
+
+## Pick the register first (calm or rich)
+
+The award-site numbers below (37 images, bigger type, fill the page) describe **showcase** work. They are wrong for the other half of Kuba's work. Decide which one this is before anything else:
+
+| | Calm | Rich |
+|---|---|---|
+| What | page for strangers (git, pohádka hub, onboarding), Kuba's own tools and dashboards, forms, questionnaires | brand showcase, client campaign site, portfolio, one-reader presentation (an application site) |
+| Looks like | Apple: one screen on a MacBook, one action, few words, one visual, lots of air, compact block centred on big monitors | editorial, collage, moving parts, many real pictures, content to the edges |
+| System | Kuba × Claude design system for his own things (white, Inter, no mono, no caps, the wheel); the client's brand otherwise | the brand's system plus the rules below |
+| Failure | "pushni design" read as more content, collage, more cards | thin, empty page with good manners |
+
+Unsure: calm for anything a stranger opens first; rich only when the brief is to impress.
+
+## Web pages: pre-flight (gate before showing anything)
+
+Seven checks, each one a mistake that already cost a round (9. 12. 2026, skritek and git pages). Do them in order; a "no" stops the build.
+
+1. **Directions before code.** New page or new section: 3 clearly different directions on a Design canvas first, build only the chosen one, even when a parent session's brief says "build". Exception: a direction is already approved and this is a tuning round (`standards/spoluprace-s-kubou.md` point 1).
+2. **Kuba's words decide the form.** Write one sentence of the form he described and check the render against it ("separate objects with labels around" is a callout drawing, not a node graph with lines; "figures around the link" are cut-outs without background, not framed thumbnails). An ambiguous word (bento, mapa, koláž): show both readings or ask once.
+3. **One screen at real heights** (calm register): whole page in 1440 × 790 and 1280 × 720; no inner scroll areas, ever: the page scrolls, not a box inside it.
+4. **Images:** never set width and height that change the ratio (use one dimension, `aspect-ratio` or `object-fit: cover` with a chosen crop); figures and characters as cut-outs standing on the ground, no frame, card or border unless asked; **each picture once per page** (no repeat in hero and card); source at least 1.5× the shown size.
+5. **Attached things stay attached.** A mark that belongs to a word (the wheel after the title, an icon before a label, a caption under a picture) sits at word-space distance from it and moves with it at every width; measure the gap.
+6. **Render at 1440, 1024 and 390** (resize_window, reload), run `kuba-claude/scripts/web-preflight.js` in the browser (javascript_tool) at each width and fix every fail line: stretched or blurry images, the same image twice, inner scroll, horizontal scroll, more than 4 left edges, more than 5 font sizes or sizes closer than 1.15×, no heading or action on the first screen.
+7. **Look as Kuba would:** screenshot at 1440, then the one-second test and "would Apple ship this?". "It renders without overflow" is not a design check.
 
 ## The run
 
@@ -33,12 +53,12 @@ Rules here come from a 2026 study of 247 award gallery sites (Awwwards, One Page
 
 ## House rules
 
-- **Substance before restraint.** Removing clichés is half the job. A page without tells and without content is empty with good manners. In blind tests a richer page with some tells beat a clean thin one every time. Fill with: bigger type, whole fields of colour, real pictures, complete information.
+- **Substance before restraint** (rich register; calm pages get substance from one strong visual and one sentence, not from more blocks). Removing clichés is half the job. A page without tells and without content is empty with good manners. In blind tests a richer page with some tells beat a clean thin one every time. Fill with: bigger type, whole fields of colour, real pictures, complete information.
 - **One dominant element per screen.** Squint: the composition should reduce to two or three masses of clearly different size.
 - **One spacing unit and scale.** Unit 8 (4 for type and small details), steps at least 25% apart. Web: 4, 8, 12, 16, 24, 32, 48, 64, 96, 128, 192 px; print: multiples of the body leading. Every gap on the render is a scale value; 13, 18 and 22 px side by side is a defect. Depth on composition, grids, Gestalt and proportion: `kuba-claude/knowledge/remeslo/kompozice-a-layout.md`.
 - **The idea reaches the last pixel.** Back of pack, footer, pricing, the last slide. A great first screen followed by stock blocks is the most common failure at every quality level.
-- **Mono labels, index numbers (01/02) and thin rules are allowed** in Kuba's work and are more common on top sites (mono 44% vs 24%, numbering 38% vs 21%), but only as structure (data, sequence, a real grid), never as decoration. Three or more tiny tracked uppercase captions scattered around is a tell (16% vs 57%). An eyebrow (thin rule plus caps plus wide tracking) above every heading is a tell; one per piece at most, and only when it says something the heading does not.
-- **These are defaults; an established brand wins.** When the brand already has a system (manual, brand kit, decided type, palette, grid, motion, `docs/decisions/`), follow it exactly, even where it breaks a rule here (a "banned" colour, a face on the AI-default list, centred layouts). Do not quietly "fix" it. At most: flag the places worth improving in one line each with the reason, and when it helps, show a variant next to the on-brand version, clearly labelled, never instead of it. The defaults fill only what the brand does not decide.
+- **Mono labels, index numbers (01/02) and thin rules are allowed** in client and brand work (Kuba's own design system Kuba × Claude bans mono and caps; thin rules stay) and are more common on top sites (mono 44% vs 24%, numbering 38% vs 21%), but only as structure (data, sequence, a real grid), never as decoration. Three or more tiny tracked uppercase captions scattered around is a tell (16% vs 57%). An eyebrow (thin rule plus caps plus wide tracking) above every heading is a tell; one per piece at most, and only when it says something the heading does not.
+- **These are defaults; an established brand wins.** When the brand already has a system (manual, brand kit, decided type, palette, grid, motion, `docs/decisions/`), follow it exactly, even where it breaks a rule here (a "banned" colour, a face on the AI-default list, centred layouts). Do not quietly "fix" it. At most: flag the places worth improving in one line each with the reason, and when it helps, show a variant next to the on-brand version, clearly labelled, never instead of it. The defaults fill only what the brand does not decide. Kuba's own artifacts, dashboards and pages about his system are a brand too: the design system Kuba × Claude ((soukromý artefakt), `project/README.md`: white, Inter 700 titles, the wheel after the title, no mono, caps, pills or coloured text).
 - **Directed moves.** Bolder, quieter, distill, polish, delight, push: each touches only the named target and leaves everything else unchanged; what each one changes is in `references/impeccable.md` (also open direction rounds, audit additions and named failure patterns).
 - **Diagrams** (positioning map, brand architecture, journey, swimlane, steps, pyramid): read `references/diagrams.md` first; client tokens only, accent on 1 to 2 elements, max 9 nodes.
 - **Other media.** Before motion, 3D, painting or another medium in depth, read its note in `kuba-claude/knowledge/remeslo/`; for a ready look start from `knowledge/remeslo/smery/` and the gallery `knowledge/remeslo/galerie-ilustraci.md`.
@@ -84,7 +104,7 @@ Name the roles before colouring: **ground, surface** (one tone step from ground)
 
 ## Layout
 
-- **Tight margins, content to the edges.** On web 16 to 32 px; the centred 1200 px box is the frame of stock pages. On print, margins as a fixed proportion of the short edge. One pair of margins and one grid for the whole piece; never draw the grid.
+- **Tight margins, content to the edges** (rich register). On web 16 to 32 px; the centred 1200 px box is the frame of stock pages. Calm pages are the exception: a compact block centred horizontally and vertically, so a 1920 or 2560 monitor shows the same composition with more air, never stretched blocks. On print, margins as a fixed proportion of the short edge. One pair of margins and one grid for the whole piece; never draw the grid.
 - **Derive the grid before placing anything:** margins as a share of the short edge, columns from the narrowest content that must work (a 45 to 75 character column, the smallest image), gutter one body line or one scale step; in multi-column print, field heights in whole body lines on one baseline grid.
 - **Anchor lines.** Pick two or three vertical lines (a third across, 42%, the midpoint) and hang every text block from them. Six different left edges means nothing was decided.
 - **Proximity by ratio:** the gap between groups is at least twice the largest gap inside any group (practice, on Kubovy's relative-distance law). Inner never exceeds outer: padding inside a container is no larger than the space around it. Add a box, rule or field only where spacing alone cannot separate groups.
@@ -116,7 +136,7 @@ Order of preference:
 4. **Draw the subject itself**, when no honest picture exists (see below).
 5. **Type and colour alone**, done on purpose: one statement at 10 to 14 vw, numerals at display size, a full field, a two-field split. Pure typographic sites score as well as the average (7.5 vs 7.2).
 
-**Cropping and placing:** a small set of ratios (for example 4:5, 16:10, 1:1) and nothing else; go large (full width or half width full height beats six small ones); crop with intent: subject clearly centred (static, frontal) or clearly off-centre against the text side, never slightly off, a sideways face or object looking into the frame with room in front; let images touch edges; square corners (73% of sites) unless the motif says otherwise, one radius for all if rounded; no frames, shadows or device mock-ups; at most one overlap per screen.
+**Cropping and placing:** a small set of ratios (for example 4:5, 16:10, 1:1) and nothing else; go large (full width or half width full height beats six small ones); crop with intent: subject clearly centred (static, frontal) or clearly off-centre against the text side, never slightly off, a sideways face or object looking into the frame with room in front; let images touch edges; square corners (73% of sites) unless the motif says otherwise, one radius for all if rounded; no frames, shadows or device mock-ups; at most one overlap per screen. Never distort: the rendered ratio equals the file's ratio or the crop is deliberate (`object-fit: cover`). Each picture appears once per page. Characters, figures and objects that stand in the layout are cut-outs on the page ground, not thumbnails in boxes; three framed thumbnails in a row is the stock card grid.
 
 **One treatment for every image:** untouched (default), all greyscale, multiply onto a flat field, or darkened for a dark ground. Not treatments: colour washes, duotone overlays, blur, fake grain, vignettes, tilted polaroids. Never generic filler backgrounds (dot grids, squares, crosses, graph paper) used only to fill a ground; a pattern must come from the client's material.
 
@@ -203,10 +223,6 @@ Critique from a fresh context with no build history. After fixes, score each ear
 **Fix in this order** (later steps cannot rescue earlier ones): idea, hierarchy, composition, typography, imagery, colour, detail, motion. When removing something leaves a gap, close it or enlarge what remains; never refill with an ornament.
 
 **Stop** after three rounds, or earlier when no problem a stranger would notice remains. If still under 7.5, say so with the remaining problems. Do not round up.
-
-## Websites in Claude Code
-
-If `design-taste-frontend` is installed, use it for full web builds (it adds a direction library, an open-archive picture search and a real-browser inspector). Pass the brand palette and type as fixed (`--keep palette,type`). Its house style bans mono labels, index numbering and thin rules; tell it when they are brand rules. Without it, apply this skill directly.
 
 ## Gotchas
 

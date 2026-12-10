@@ -14,6 +14,7 @@ Ask first (source): *would the reader learn more from this than from a well-writ
 - Data with real numbers (shares, budgets, trends): a chart, follow the `dataviz` skill if installed, not this file.
 - Two types seem useful: pick the dominant axis, never two layout grammars in one figure.
 - Over budget (below): split into an overview plus a detail diagram.
+- **"A map" or "how it works" for strangers is usually not a node graph.** If Kuba describes separate objects with labels around them, draw exactly that: a few pictured objects (or one drawing) with short callout labels beside them, no connecting lines unless a flow must be read. Circles plus many lines is the default rendition of "system" and reads as clutter (skritek hub, 9. 12. 2026). Pick the form from his words, not from this file's type list.
 
 Before drawing, state the plan in one line: type, output size, and what the budget forces out. In Kuba's sessions do not wait for a reply unless the type choice changes the argument; put the line in the report.
 
@@ -54,7 +55,7 @@ Never ship the source's default skin (or any default) into client work. Map the 
 - Translucent fills are measured after compositing over paper; text inside a tinted box is checked against the tint, not the paper (source).
 - **Type:** the brand's own families, exact names and weights, verified in the render (`getComputedStyle`), fallbacks disclosed. Node names in the brand text face; numbers, codes and axis words may use the brand mono if it has one. No third family added for the diagram.
 - **Size floor:** compute the scale from viewBox to final output (slide 1920 px wide, A4 at 300 dpi, doc column). The smallest label must render at 13 px or more on screen, 7 pt or more in print. If it does not fit, cut the words, never shrink the type.
-- Client diagrams use client tokens; Kuba's own artifacts use the Kuba × Claude design system (`CLAUDE.md`, How to work 7).
+- Client diagrams use client tokens; Kuba's own artifacts use the Kuba × Claude design system (`obory/artefakty-a-prehledy.md`).
 - No brand decided yet (early strategy work): neutral ink on a plain ground plus one accent, and label the figure as unbranded.
 
 ## Types

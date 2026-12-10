@@ -42,6 +42,13 @@ fi
 if [ -d "$HOME/.claude/scheduled-tasks" ]; then
   for t in "$HOME"/.claude/scheduled-tasks/*/; do
     n=$(basename "$t"); grep -q "$n" "$KC/routines/README.md" 2>/dev/null || OUT+=("Plánovaná úloha $n chybí v routines/README.md.")
+    # Drift: the master in routines/ changed after the installed prompt was last written.
+    sk="$t/SKILL.md"; m="$KC/routines/$n.md"; [ -f "$m" ] || m=$(grep -l -- "$n" "$KC"/routines/*.md 2>/dev/null | grep -v '/README.md$' | head -1)
+    # A prompt that only points to its master (no rules of its own that override it) cannot drift.
+    if [ -f "$sk" ] && [ -n "$m" ] && grep -qiE 'always hold|even if (that|the) file changed|regardless of the file' "$sk"; then
+      mt=$(git -C "$KC" log -1 --format=%ct -- "$m" 2>/dev/null); st=$(stat -f %m "$sk" 2>/dev/null || stat -c %Y "$sk")
+      [ -n "$mt" ] && [ "$mt" -gt "$((st + 300))" ] && OUT+=("Plánovaná úloha $n: master ${m#$KC/} se změnil po poslední úpravě nainstalovaného promptu. Porovnej ~/.claude/scheduled-tasks/$n/SKILL.md s masterem a sjednoť (update_scheduled_task).")
+    fi
   done
 fi
 
@@ -72,7 +79,7 @@ mkdir -p "$ROOT/.claude"
 } > "$ROOT/.claude/registry-status"
 
 if [ ${#OUT[@]} -gt 0 ]; then
-  echo "Kontrola rozcestníku našla nesoulad. Oprav ho jako první věc (workflows/zmena-struktury.md) a řekni to Kubovi jednou větou:"
+  echo "Kontrola rozcestníku našla nesoulad. Oprav ho po rozdělané práci (CLAUDE.md, Work beats the system; postup workflows/zmena-struktury.md) a řekni to Kubovi jednou větou:"
   printf -- '- %s\n' "${OUT[@]}"
 fi
 exit 0

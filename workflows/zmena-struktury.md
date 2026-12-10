@@ -5,7 +5,7 @@ Kdykoli vznikne nebo se přejmenuje repo, přibude typ složky, skill, plánovan
 | Co se změnilo | Kam to zapsat |
 |---|---|
 | nové repo (i to, co založila jiná session nebo cloud) | `memory/projekty.md`: tabulka Repozitáře + řádek v Projekty; `CLAUDE.md` v novém repu (z `templates/`); u klientského repa i `workflows/novy-klient.md` |
-| nový typ repa nebo nové pravidlo „co kam patří“ | `workflows/git-root-router.md` (Where things go), `CLAUDE.md` tady (Repo rules, Map) |
+| nový typ repa nebo nové pravidlo „co kam patří“ | `workflows/git-root-router.md` (Where things go), `obory/projekty-a-klienti.md` (Where things live) a `CLAUDE.md` tady (Map) |
 | klientské repo se připravuje ke sdílení | jeho `CLAUDE.md` (věta „This repo is shared / prepared to be shared“), interní věci do `prace/<klient>/`, řádek do tabulky v `prace/README.md`, sloupec „Kdo ho vidí“ v Repozitářích |
 | nový projekt bez repa (hra, fotokniha, side projekt) | složka s `LOG.md` v `osobni/` (klient bez repa: `prace/<klient>/LOG.md`), řádek v `memory/projekty.md` |
 | nový skill | `.claude/skills/README.md` a `START-HERE.md`, když se mění přehled; na claude.ai se nenahrává (od 30. 11. 2026) |

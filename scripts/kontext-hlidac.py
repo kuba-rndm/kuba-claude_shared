@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""UserPromptSubmit hook: when a session's context grows big, remind Claude to write LOG.md (no push to a new session since 3. 12. 2026).
+"""UserPromptSubmit hook: when a session's context grows big, remind Claude to log and, later, to move on.
 
 Context is the main token cost (every step re-reads the whole conversation, measured 2. 12. 2026).
-From THRESHOLD tokens on, and again every STEP tokens more, the hook prints one instruction:
-write LOG.md, then offer Kuba to continue in a fresh session (hand off the running task, or
-start a fresh side session for the next topic). Reads the last main-chain usage from the transcript.
+From THRESHOLD tokens on, and again every STEP tokens more, the hook prints one instruction.
+Below MOVE: keep the LOG current. From MOVE on (Kuba, 10. 12. 2026: a big session of about 500 to
+800 thousand moves to a new one): finish a meaningful step or leave the work cleanly logged, then
+continue in a fresh session with a handover brief. Reads the last main-chain usage from the transcript.
 State: ~/ja/git/.claude/kontext-hlidac/<session>.json
 
 Usage: kontext-hlidac.py --hook prompt   (JSON on stdin)
@@ -15,6 +16,7 @@ import sys
 from pathlib import Path
 
 THRESHOLD = 350_000
+MOVE = 500_000
 STEP = 150_000
 STATE = Path.home() / "ja" / "git" / ".claude" / "kontext-hlidac"
 
@@ -57,11 +59,18 @@ def hook(data):
     if last and size < last + STEP:
         return
     sf.write_text(json.dumps({"warned_at": size}))
-    print(
-        f"KONTEXT: tahle session má asi {size // 1000} tisíc tokenů kontextu. Odpověz na Kubovu zprávu normálně "
-        "a mimochodem zapiš LOG.md projektu (Stav teď a záznam), ať se nic neztratí při zkrácení kontextu. "
-        "Rozpracovaný úkol dokonči tady, novou session nenavrhuj kvůli velikosti (Kuba, 3. 12. 2026: kvalita před šetřením)."
-    )
+    if size < MOVE:
+        print(
+            f"KONTEXT: tahle session má asi {size // 1000} tisíc tokenů kontextu. Odpověz na Kubovu zprávu normálně "
+            "a mimochodem zapiš LOG.md projektu (Stav teď a záznam), ať se nic neztratí."
+        )
+    else:
+        print(
+            f"KONTEXT: tahle session má asi {size // 1000} tisíc tokenů, je velká. Dodělej smysluplný krok "
+            "(nebo aspoň nech práci v čistém, zapsaném stavu), zapiš LOG.md a pokračuj v nové session s předávacím "
+            "briefem: novou session založ a spusť sám (start_session nebo hand_off_to_session) a Kubovi to jen oznam; kopírovatelný prompt "
+            "dostane jen hlavní session dne, kterou založit neumíš. Úkol nemusí doběhnout celý."
+        )
 
 
 def main():
