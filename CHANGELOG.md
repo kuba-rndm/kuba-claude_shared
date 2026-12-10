@@ -4,6 +4,22 @@ Každý pátek nový export z originálu. Nejnovější nahoře.
 
 ## 2026-12-10
 
+**Přestavba instrukcí: krátké jádro a stránky oborů.**
+- `CLAUDE.md` je nově krátké jádro (základ a brzdy). Povinné čtení je jen jádro, `memory/ja.md` a tabulka vzorců `memory/kalibrace.md`; zbytek si Claude otevírá podle druhu práce.
+- `obory/`: jedna vstupní stránka na obor (design, texty, maily, projekty, úkoly a kalendář, artefakty, systém). Jsou to autorovy stránky jako ukázka tvaru, přepiš si je na svoje obory.
+- Pravidla jsou silný default s důvodem, ne zákon; brzdy (nic ven, peníze, mazání) platí vždy. Pravidlo vzniká až při druhém výskytu a pravidelně se hodnotí, jestli jde nahoru nebo dolů: `workflows/zivotni-cyklus-pravidel.md`.
+- Nový skill `brief-z-podkladu`: když úkol potřebuje hodně poznámek, přečte je subagent a vrátí krátký brief s pravidly doslova.
+- Paměť: nové kostry `memory/kalibrace-signaly.md` (jednotlivé výtky), `memory/pravidla-pouziti.md` (kdy pravidlo pomohlo nebo překáželo), `memory/vkus.md`, `memory/glosar.md`.
+- Hook na startu teď připomene povinné čtení a stránky oborů (`scripts/kontext-start.sh`, čte jen tuhle složku).
+- Onboarding se nedívá do připojených nástrojů (kalendář, Drive, jiná repa), dokud to neodsouhlasíš.
+
+**Řemeslo tisku a výroby** (`knowledge/remeslo/`): tisková data a předtisk, tiskové techniky a materiály, velikost písma a množství informací podle vzdálenosti a formátu.
+
+- **upravené (59):** `.claude/agents/README.md`, `.claude/settings.json`, `.claude/skills/README.md`, `.claude/skills/ai-video-prompting/SKILL.md`, `.claude/skills/brand-studio/SKILL.md`, `.claude/skills/brand-studio/references/ai-production.md`, `.claude/skills/brief-z-podkladu/SKILL.md`, `.claude/skills/designing-visuals/SKILL.md`, `.claude/skills/nano-banana-prompting/SKILL.md`, `.claude/skills/plan-stranka/SKILL.md`, `.claude/skills/project-graveyard/SKILL.md`, `.claude/skills/running-projects/SKILL.md` a dalších 47
+- **nové (7):** `knowledge/remeslo/tisk-a-predtisk.md`, `knowledge/remeslo/tiskove-techniky-a-materialy.md`, `knowledge/remeslo/velikost-a-mnozstvi-informaci.md`, `memory/glosar.md`, `memory/kalibrace-signaly.md`, `memory/pravidla-pouziti.md`, `memory/vkus.md`
+
+## 2026-12-10
+
 - **upravené (7):** `README.md`, `SOUBORY.txt`, `knowledge/vypisky/README.md`, `routines/README.md`, `routines/vecerni-spravce.md`, `scripts/kontext-start.sh`, `workflows/git-root-router.md`
 - **nové (10):** `"knowledge/vypisky/X JaroslavBeck, SOUL.md a v\303\275pisky (2026-12-10).md"`, `obory/README.md`, `obory/artefakty-a-prehledy.md`, `obory/design.md`, `obory/maily-a-zpravy.md`, `obory/projekty-a-klienti.md`, `obory/system-a-sessions.md`, `obory/texty.md`, `obory/ukoly-kalendar-pripominky.md`, `workflows/zivotni-cyklus-pravidel.md`
 

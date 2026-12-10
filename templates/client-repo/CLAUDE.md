@@ -6,18 +6,18 @@ Client repo for <Client>. General methodology, tone and rules come from `kuba-cl
 - Client: <Client>, <one line on what they do>
 - Scope: <brand cleanup / rebrand / communication / ...>
 - Decider on the client side: <role, not personal details>
-- Current phase: <0 to 6, see kuba-claude/workflows/brand-projekt-faze.md>
+- Current phase: <0 to 6, see workflows/brand-projekt-faze.md>
 - Next step: <when X, then Y>
 
 ## Before you propose anything
-Quality bar (`kuba-claude/standards/kvalita-prace.md`): pick the mode by phase (fast and raw while exploring, finished when delivering), understand the goal before producing, deliver finished work when it is a deliverable, check it yourself against the brief, decisions and craft before showing, make craft calls yourself, turn every comment from Kuba into a fix of the cause. Kuba is the last escalation.
+Quality bar (`standards/kvalita-prace.md`): pick the mode by phase (fast and raw while exploring, finished when delivering), understand the goal before producing, deliver finished work when it is a deliverable, check it yourself against the brief, decisions and craft before showing, make craft calls yourself, turn every comment from Kuba into a fix of the cause. Kuba is the last escalation.
 Read `LOG.md` first (Stav teď, newest entries). Write to it at each decision with the reason and rejected options, not only at the end.
 Read `docs/decisions/` (why things are the way they are). Do not reopen an accepted decision; if you think it is wrong, say so and propose a new decision that supersedes it.
 
 ## Files
 - `brief.md` scope, goals, deadlines
 - `brand-context.md` what we know about the brand (category, customer, competitors, assets, positioning)
-- `docs/decisions/` one decision per file (standard: `kuba-claude/standards/decisions.md`)
+- `docs/decisions/` one decision per file (standard: `standards/decisions.md`)
 - `LOG.md` project memory for the next context window
 - `docs/schuzky/` meeting notes and quotes, see skill `running-projects`
 - `open-questions.md` what we do not know yet
@@ -25,8 +25,8 @@ Read `docs/decisions/` (why things are the way they are). Do not reopen an accep
 - `DESIGN.md` only after the identity core is approved
 
 ## Rules for this client
-- Money: the client's price lists, approved budgets and work reports live here; Kuba's rates, hours and estimates only in `prace/<client>/` (`kuba-claude/standards/penize-v-projektech.md`).
+- Money: the client's price lists, approved budgets and work reports live here; Kuba's rates, hours and estimates only in `prace/<client>/` (`standards/penize-v-projektech.md`).
 - <client-specific constraints. Quote approved brand rules word for word.>
 - Mark every claim about the client: [od klienta], [od Kuby], [web], [hypotéza].
 - Live progress and to-dos belong in the Zápis document. Meeting files only record what was agreed that day.
-- At the end of every session: new decisions as files, update `open-questions.md` and `LINKS.md`, then commit and push (routine writes need no approval; run `kuba-claude/scripts/autosync.sh` from this repo if no hook fired).
+- At the end of every session: new decisions as files, update `open-questions.md` and `LINKS.md`, then commit and push (routine writes need no approval; run `scripts/autosync.sh` from this repo if no hook fired).

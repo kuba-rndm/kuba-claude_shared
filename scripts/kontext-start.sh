@@ -1,7 +1,6 @@
 #!/usr/bin/env bash
-# SessionStart (and post-compact) hook: names the must-read and the domain entry pages, then hours to approve.
-# Runs from any folder under ~/ja/git; prints paths relative to the session's project dir when possible.
+# SessionStart (and post-compact) hook: names the must-read and the domain entry pages.
 here="$(cd "$(dirname "$0")/.." && pwd)"
-base="${CLAUDE_PROJECT_DIR:-$PWD}"
-case "$here" in "$base") pre="" ;; "$base"/*) pre="${here#$base/}/" ;; *) pre="$here/" ;; esac
-echo "POVINNÉ ČTENÍ: jádro kuba-claude/CLAUDE.md (když není načtené, přečti ho) a tabulka vzorců ${pre}memory/kalibrace.md ($(wc -w < "$here/memory/kalibrace.md" | tr -d ' ') slov), celé, před první prací a znovu po zkrácení kontextu. Hodně podkladů z gitu = skill brief-z-podkladu."
+echo "MUST-READ: CLAUDE.md (the core), memory/ja.md and the pattern table memory/kalibrace.md, whole, before the first real work and again after compaction. Many sources at once: skill brief-z-podkladu."
+echo "BEFORE THE FIRST ACTION IN A DOMAIN open its entry page in obory/ (domain rules live only there):"
+ls "$here/obory" 2>/dev/null | grep -v README | sed "s/^/- obory\//"

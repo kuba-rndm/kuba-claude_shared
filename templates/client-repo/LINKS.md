@@ -5,7 +5,7 @@ audience: internal        # internal | shared-with-client
 
 # Links: <Klient>
 
-Jen odkazy. Žádná hesla, přístupy, ceny ani osobní údaje. Standard: `kuba-claude/standards/links.md`.
+Jen odkazy. Žádná hesla, přístupy, ceny ani osobní údaje. Standard: `standards/links.md`.
 
 ## Podklady od klienta
 | Co | Odkaz | Pozn. |

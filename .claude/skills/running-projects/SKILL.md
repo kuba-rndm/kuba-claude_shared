@@ -11,11 +11,11 @@ description: Runs any of Kuba's projects (client, book, podcast, product, side p
 Takes a topic from a raw note to something that exists and is used. Creates the fewest documents that do the job. Output in Czech, no em or en dashes.
 
 ## Quality bar
-Kuba's bar for work is `kuba-claude/standards/kvalita-prace.md`: pick explore or deliver by phase, understand the goal, check delivered work concretely before showing, offer one variant as your own pick, learn from every comment. Long or looping work runs per `kuba-claude/workflows/smycka-na-projektu.md`.
+Kuba's bar for work is `standards/kvalita-prace.md`: pick explore or deliver by phase, understand the goal, check delivered work concretely before showing, offer one variant as your own pick, learn from every comment. Long or looping work runs per `workflows/smycka-na-projektu.md`.
 
 ## House rules
 - One home per thing (table below). Link, never copy. Exception: the meeting file is a frozen record of that day, Zápis is the live state and wins. Update the existing document, never create a new version of it.
-- New project or a new problem: search `kuba-claude/knowledge/napady.md` and `knowledge/` for ideas that fit and offer the best one or two in one line before you start (an untried idea is only a proposal).
+- New project or a new problem: search `knowledge/napady.md` and `knowledge/` for ideas that fit and offer the best one or two in one line before you start (an untried idea is only a proposal).
 - Before work read the project folder: `CLAUDE.md`, `LOG.md`, `docs/decisions/`, `open-questions.md`, `LINKS.md`, the last file in `docs/schuzky/` and Zápis. Zápis unreachable: say so and work from the repo. No repo yet: put the meeting file in the reply and offer `workflows/novy-klient.md` for a client, `templates/project/` for anything else.
 - `workflows/`, `standards/`, `knowledge/` paths are in the `kuba-claude` repo.
 - Conclusions are not decisions. Something is `accepted` only when Kuba or the decider said so. Otherwise `proposed` or an open question.
@@ -37,7 +37,7 @@ Kuba's bar for work is `kuba-claude/standards/kvalita-prace.md`: pick explore or
 | Unknown | `open-questions.md` | when found, removed when answered |
 | Rules for use | `DESIGN.md`, design system, manual | topic stage 3, after approval |
 | Reusable output: template, skill, workflow, app, print data | project folder or account, linked in `LINKS.md` | topic stage 4 |
-| General lesson | `kuba-claude/knowledge/`, trap in `pasti.md`, no client data | topic stage 5 |
+| General lesson | `knowledge/`, trap in `pasti.md`, no client data | topic stage 5 |
 
 ## Adapting to the project
 A client project uses all homes. An own project starts with only `CLAUDE.md` and `LOG.md`; another document appears when its trigger in the table happens. "Client" below means whoever the thing is for: reader, listener, customer, family. Stages stay the same, only the output changes:
@@ -53,7 +53,7 @@ A client project uses all homes. An own project starts with only `CLAUDE.md` and
 Real-world work with law, safety or money (house, contracts) needs a professional; write who, do not decide it.
 
 ## Log
-`LOG.md` is how the next context window knows what this one knew. A client repo that is shared with the client keeps its log in `prace/<client>/LOG.md`, never in the shared repo. Each entry also gets one line in `osobni/`. A project without its own repo keeps its log in `osobni/` (own and side projects: games, photo book, website) or `prace/<client>/LOG.md` (a client without a repo); it moves into the repo once there is one. Template: `templates/project/LOG.md`. In `~/ja/git` the path is never guessed: `python3 kuba-claude/scripts/projekt-log.py <project|path> --zaloz` prints it or creates the log from the template; run it at the first step of any session that changes the project.
+`LOG.md` is how the next context window knows what this one knew. A client repo that is shared with the client keeps its log in `prace/<client>/LOG.md`, never in the shared repo. Each entry also gets one line in `osobni/`. A project without its own repo keeps its log in `osobni/` (own and side projects: games, photo book, website) or `prace/<client>/LOG.md` (a client without a repo); it moves into the repo once there is one. Template: `templates/project/LOG.md`. In `~/ja/git` the path is never guessed: `python3 scripts/projekt-log.py <project|path> --zaloz` prints it or creates the log from the template; run it at the first step of any session that changes the project.
 - **Read:** first thing in a session and after context was summarised. Trust the log and files over the summary; if they disagree, check the source and log the correction.
 - **Write immediately** after: a decision or rejection (with the reason), a correction from Kuba, a finding that changes the plan, something published or sent, a failure and its fix, a topic change. Do not wait for the end, the window can run out without warning.
 - **Entry:** context, Kuba's words when they matter, decision and who made it, why, what was rejected and why, what was done and verified, what follows. Skip empty fields. 3 to 8 lines. Reason unknown: write "neuvedeno", never invent one.
@@ -114,7 +114,7 @@ A first meeting with a new client uses `workflows/kickoff.md` (prep, questionnai
 Max 5 short lines, the rest only on request: the one topic to push, owner, next step, deadline, what is blocked and by whom.
 
 ## End of session
-If the project has a status note in `kuba-claude/memory/projekty/`, update its stage and next step (no internal client data). Update "Stav teď" and `LINKS.md`, name uncommitted changes, commit. Push by the rule in the project `CLAUDE.md`; unclear: ask.
+If the project has a status note in `memory/projekty/`, update its stage and next step (no internal client data). Update "Stav teď" and `LINKS.md`, name uncommitted changes, commit. Push by the rule in the project `CLAUDE.md`; unclear: ask.
 
 ## Gotchas
 - A heading like "na čem jsme se shodli" overstated notes that only recorded opinions. Use "závěry z poznámek" unless agreement is explicit.

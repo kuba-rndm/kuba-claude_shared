@@ -113,7 +113,7 @@ Add a row when a new failure repeats twice.
 ## 9. Disclosure and ethics
 
 - No likeness of real people without rights and consent.
-- No imitation of a living artist's signature style for commercial work; commission them instead. Their names may appear in prompts only while exploring a direction; final prompts use a translated description plus our own approved references (`kuba-claude/knowledge/remeslo/README.md`).
+- No imitation of a living artist's signature style for commercial work; commission them instead. Their names may appear in prompts only while exploring a direction; final prompts use a translated description plus our own approved references (`knowledge/remeslo/README.md`).
 - Undisclosed AI that looks like real proof (food, results, testimonials, before/after, a real place) is never acceptable, law or not.
 - **EU AI Act Article 50 (applies from 2 August 2026):** whoever publishes a deepfake (AI image, audio or video that closely resembles real people, places, objects or events and could pass as authentic) must disclose it. For clearly artistic, satirical or fictional work the disclosure can be light and must not spoil the work [verify against the final Commission guidelines]. AI text published to inform the public on matters of public interest needs a label unless a named expert really reviewed it. Tool providers must watermark outputs. Practical default: a photoreal AI person, product in use or real-looking location in an ad gets a visible "AI" note; stylised, obviously synthetic visuals get a note in the caption or credits. Decide this per project and write it into `brand-context.md`.
 

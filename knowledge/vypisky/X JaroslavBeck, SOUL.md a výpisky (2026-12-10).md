@@ -19,7 +19,7 @@ Soubor „kdo jsi“ pro jeho agenta BoB (lokální cluster, ovládá ho z Teleg
 - Vlákno o BoB (5. 11. 2026): bezpečnost je v SOUL dokumentu; jediný návrh nebezpečné akce (agent navrhl „dostat se do“ Starlinku kvůli rychlosti) = celý systém smazán, od té doby nic. Paměť „CML“ (vše se přepíše, roztřídí, shrne lokálně), proaktivita přes cron a smyčky. „It's not about local vs cloud. It's about what you need for what use.“
 
 ## Co z toho pro Kubu
-- `[praxe]` Většina jeho SOUL.md už u nás je, jen rozesetá: stručnost, „řeš sám, ptej se až nakonec“, nic ven bez ano, soukromí, oponovat (jádro CLAUDE.md, brzdy). **Chybí jedna věc: hodnoty a přístup k práci a životu** samotného člověka. Beckův soubor je o povaze agenta; Kuba chce svoje hodnoty, ze kterých agent pochopí, *proč* pravidla jsou. Návrh: `kuba-claude/soul.md` (draft, 10. 12. 2026).
+- `[praxe]` Většina jeho SOUL.md už u nás je, jen rozesetá: stručnost, „řeš sám, ptej se až nakonec“, nic ven bez ano, soukromí, oponovat (jádro CLAUDE.md, brzdy). **Chybí jedna věc: hodnoty a přístup k práci a životu** samotného člověka. Beckův soubor je o povaze agenta; Kuba chce svoje hodnoty, ze kterých agent pochopí, *proč* pravidla jsou. Návrh: `soul.md` (draft, 10. 12. 2026).
 - `[praxe]` Dvě formulace stojí za převzetí doslova: „bold internally, careful externally“ (sedí na Kubovo „be bold“ s hranicí) a „before changing this file, ask the user“ (soul.md mění jen Kuba).
 - `[hypotéza]` Krátký soubor hodnot může pomoct u rozhodnutí, která pravidla nepokrývají (taste calls, kdy porušit pravidlo). Ověřit po pár týdnech na signálech.
 

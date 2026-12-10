@@ -37,7 +37,8 @@ OWN_NOREPO = ROOT / "osobni" / "50 Projekty"
 PUBLIC_TO = {"firma-web": "prace/firma"}  # public repos keep their log elsewhere
 SYSTEM_DIRS = {"_skill-balicky": "kuba-claude"}  # non-repo folders that belong to a project
 PRUNE = {".git", "node_modules", ".obsidian", ".claude", "__pycache__", "dist", "build",
-         ".venv", "venv", ".next", "_mapa", ".first-reader"}
+         ".venv", "venv", ".next", "_mapa", ".first-reader",
+         "kuba-claude_shared"}  # generated public copy (export-sdileni.py): its changes are never a session's work
 REMIND_EVERY = 30 * 60  # Stop hook: at most one block per 30 minutes
 SCAN_BUDGET = 4.0  # seconds; past this the Stop hook gives up silently
 

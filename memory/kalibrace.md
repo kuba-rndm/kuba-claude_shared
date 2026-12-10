@@ -7,7 +7,7 @@ aktualizovano: YYYY-MM-DD
 
 # Kalibrace
 
-Přednost před obecným pravidlem v `standards/kvalita-prace.md`. Vzorec, který se potvrdí třikrát, se přenese do standardu nebo do CLAUDE.md projektu; tady zůstane jako důkaz.
+Přednost před obecným pravidlem v `standards/kvalita-prace.md`. Tady jsou jen vzorce (povinné čtení). Jednotlivé signály s citáty patří do `kalibrace-signaly.md`: nový signál se zapisuje tam, a když se potvrdí podruhé, přibude nebo zpřesní se řádek tady (jedna věta, jedno místo). Jak vysoko vzorec sedí, se pravidelně hodnotí: `workflows/zivotni-cyklus-pravidel.md`.
 
 Formát signálu: `datum · projekt · zadání a cíl · výchozí stav · komentář doslova · jak dopadla další iterace a spokojenost · poučení · důkaz`.
 
@@ -15,6 +15,3 @@ Formát signálu: `datum · projekt · zadání a cíl · výchozí stav · kome
 | Situace (fáze, typ práce) | Chci | Důkazy | Jistota |
 |---|---|---|---|
 | vizuální zadání, i ledabylé | 3 až 5 skoro hotových verzí, ne popis ani šedou skicu | (ukázka z původního systému) | vysoká |
-
-## Signály (nejnovější nahoře)
-- YYYY-MM-DD · projekt · zadání · výchozí stav · „komentář doslova“ · iterace · poučení · důkaz

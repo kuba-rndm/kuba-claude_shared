@@ -2,7 +2,7 @@
 tema: Typografie ve značce
 zdroj: viz Zdroje na konci
 jistota: střední (česká pravidla a čitelnostní studie vysoká až střední; čísla Apple HIG a čeština free písem vysoká; pravidla praxe střední; ČSN čtena jen z výtahů; na zakázce jako celek zatím nevyzkoušeno)
-aktualizovano: 2026-12-08
+aktualizovano: 2026-12-10
 ---
 
 # Typografie ve značce
@@ -17,7 +17,8 @@ Přečti jen řádek svého úkolu a uvedené sekce; celou poznámku jen u nové
 | Typografická kapitola manuálu | §4 Systém rolí, §6 Škála a hierarchie, §16 Typografický manuál |
 | Šablony postů, bannery, malé obrazovky | §6 Škála, §10 Tisk vs. obrazovka, §13 Čitelnost; formáty v `socialni-site.md` |
 | Pitch deck nebo prezentace | §5 Kombinace v praxi, §6 Škála, §8 Stavba textových bloků |
-| Obal, signage, malé velikosti | §12 Písmo na obalu a v malých velikostech, §13 Čitelnost |
+| Obal, signage, malé velikosti | §12 Písmo na obalu a v malých velikostech, §13 Čitelnost; velikost podle vzdálenosti a formátu `velikost-a-mnozstvi-informaci.md` |
+| Tiskovina (minima písma a linek) | §10 Tisk vs. obrazovka; data pro tiskárnu `tisk-a-predtisk.md` |
 | Web a UI | §8 Stavba textových bloků, §11 Variabilní písma a web |
 | Korektura české sazby | §9 Česká typografická pravidla, §17 Typické chyby |
 | Free písmo místo placeného | §15 Kvalitní free písma, §14 Licence |
@@ -36,7 +37,7 @@ Navazuje na, neopakuje: `designing-visuals` (sekce Typography: škála, display 
 **Kritéria** (v tomhle pořadí vyřazovat):
 1. **Jazyková podpora:** celá čeština (ěščřžýáíéúůďťň a verzálky, svislý háček u ď ť), slovenština, plus trhy klienta (polština, maďarština, případně cyrilice). Bez toho konec. Test řetězců v `lettering.md` sekce 6. [důkaz pro tvary, praxe pro postup]
 2. **Licence a cena** pro všechna použití: desktop, web (počet zobrazení), aplikace, video, logo, obal, Office u klienta. Přehled v sekci 14. [praxe]
-3. **Rozsah:** řezy (aspoň regular, medium nebo designove-studio, bold, kurzíva), šířky, optické velikosti nebo textová a displejová verze, tabulkové a proporcionální číslice, kapitálky, šipky a symboly, které značka potřebuje (€, Kč, %, ×, šipky). [praxe]
+3. **Rozsah:** řezy (aspoň regular, medium nebo semi-bold, bold, kurzíva), šířky, optické velikosti nebo textová a displejová verze, tabulkové a proporcionální číslice, kapitálky, šipky a symboly, které značka potřebuje (€, Kč, %, ×, šipky). [praxe]
 4. **Funkce v malé velikosti a na médiu:** výška x, otevřené tvary, rozlišení Il1 a O0, chování v tisku a na displeji. [praxe, viz sekce 13]
 5. **Charakter:** sedí na strategii značky a na předmět (impeccable: „písmo jako předmět ze světa klienta“). Popsat třemi slovy z positioningu a porovnat. [praxe]
 6. **Odlišitelnost:** co používá konkurence v kategorii (projít 10 až 20 značek, Fonts In Use) a AI defaultní seznam v `designing-visuals`. Písmo, které má půlka kategorie, nenese značku. [praxe]
@@ -93,7 +94,7 @@ Navazuje na sekci 4 (kontrast v jedné ose, příbuznost v jiné). Pět modelů,
 4. **Serif text, sans UI:** čtení v antikvě, ovládání, štítky a data v grotesku. Typické pro nakladatele, média, e-shop s obsahem.
 5. **Mono jako funkční vrstva:** jen čísla, kódy, časy, technické údaje; ideálně mono ze stejné rodiny jako sans (`designing-visuals`: mono jen jako struktura).
 
-**Kolik stylů na jeden kus:** 1 až 2 rodiny, 2 až 3 velikosti (strop 5, skill), 2 až 3 řezy (regular, medium nebo designove-studio, bold) plus kurzíva. V celém brand systému 6 až 8 pojmenovaných rolí (sekce 8, tokeny). Když je třeba víc, chybí hierarchie prostorem a pozicí, ne písmo. [praxe]
+**Kolik stylů na jeden kus:** 1 až 2 rodiny, 2 až 3 velikosti (strop 5, skill), 2 až 3 řezy (regular, medium nebo semi-bold, bold) plus kurzíva. V celém brand systému 6 až 8 pojmenovaných rolí (sekce 8, tokeny). Když je třeba víc, chybí hierarchie prostorem a pozicí, ne písmo. [praxe]
 
 | Vzor (podle druhu) | Příklad | Kdy |
 |---|---|---|
@@ -164,7 +165,7 @@ Velikosti, poměry, proklad a prostrkání jsou v `designing-visuals`; tahák č
 - Vytažený citát (pull quote): jen skutečná věta z textu, krátká, o 1 až 2 kroky škály větší, visící uvozovky; nejvýš jeden na obrazovku nebo dvoustranu. [praxe]
 
 **Tlačítka a UI text**
-- Text tlačítka: velikost body nebo o krok menší, medium nebo designove-studio, malá písmena kromě prvního (sentence case), sloveso. Dotyková plocha 44 px (skill, Apple), Material uvádí 48 dp. [praxe, 48 dp ověřit]
+- Text tlačítka: velikost body nebo o krok menší, medium nebo semi-bold, malá písmena kromě prvního (sentence case), sloveso. Dotyková plocha 44 px (skill, Apple), Material uvádí 48 dp. [praxe, 48 dp ověřit]
 - Minimum: Apple iOS výchozí 17 pt, minimum 11 pt; Material body medium 14, label small 11. Skill drží sekundární text na webu od 13 px; pro hustou aplikační UI viz rozpor dole. [důkaz pro systémy]
 
 **Vertikální rytmus**
@@ -191,7 +192,7 @@ Velikosti, poměry, proklad a prostrkání jsou v `designing-visuals`; tahák č
 - Preferovaná hodnota musí obsahovat `rem` (např. `calc(1rem + 0.5vw)`), čisté `vw` nereaguje na zoom a ohrozí WCAG 1.4.4 (zvětšení na 200 %). [praxe, WCAG důkaz]
 
 **UI type tokeny**
-- Material 3: role display, headline, title, body, label, každá large, medium, small (15 stylů; Expressive přidává zdůrazněné varianty). Hodnoty mimo uvedené ověřit v m3.material.io. Apple iOS (výchozí velikost): large title 34/41, title 1 28/34, title 2 22/28, title 3 20/25, headline 17/22 designove-studio, body 17/22, callout 16/21, subhead 15/20, footnote 13/18, caption 1 12/16, caption 2 11/13. [důkaz]
+- Material 3: role display, headline, title, body, label, každá large, medium, small (15 stylů; Expressive přidává zdůrazněné varianty). Hodnoty mimo uvedené ověřit v m3.material.io. Apple iOS (výchozí velikost): large title 34/41, title 1 28/34, title 2 22/28, title 3 20/25, headline 17/22 semi-bold, body 17/22, callout 16/21, subhead 15/20, footnote 13/18, caption 1 12/16, caption 2 11/13. [důkaz]
 - Pro značku stačí 6 až 8 tokenů podle role (display, headline, title, lead, body, small, label, data), každý = velikost, proklad, řez, prostrkání, případně osa `opsz`. Pojmenování podle role (sekce 6). [praxe]
 
 ## 9. Česká typografická pravidla
@@ -231,7 +232,17 @@ Opora: ČSN 01 6910:2014 (úprava dokumentů; samotný text normy jsem nečetl, 
 **Verzálky a diakritika:** v sazbě verzálkami se diakritika nikdy nevynechává (ŽLUŤOUČKÝ, ne ZLUTOUCKY). Kontrolovat kolize akcentů s řádkem nad při těsném prokladu (`designing-visuals`, `lettering.md`). [praxe]
 
 ## 10. Tisk vs. obrazovka
-- **Tisk:** písmo se v tisku roztéká (nárůst tiskového bodu), na nenatíraném papíře a v novinovém tisku víc. Jemné serify a vlasové tahy pod zhruba 7 pt mizí; inverzní (světlé na tmavém) malé písmo slévá. Pro malé a inverzní texty volit řez o stupeň silnější nebo písmo s nízkým kontrastem tahu. [praxe, čísla jsem z ověřeného zdroje nemám]
+- **Tisk:** písmo se v tisku roztéká (nárůst tiskového bodu), na nenatíraném papíře a v novinovém tisku víc. Jemné serify a vlasové tahy mizí; inverzní (světlé na tmavém) malé písmo slévá. Pro malé a inverzní texty volit řez o stupeň silnější nebo písmo s nízkým kontrastem tahu. [praxe]
+- **Minima v tisku (výchozí, platí specifikace tiskárny):**
+  | Co | Výchozí minimum | Zdroj |
+  |---|---|---|
+  | Text ke čtení z 30 až 40 cm (brožura, menu na stole, leták) | 9 až 12 pt podle výšky x; pro starší čtenáře a přístupné tiskoviny 12 pt, ideálně 14 pt; nadpisy aspoň o 20 % větší | [praxe] Butterick 10 až 12 pt; [směrnice] RNIB a UKAAF (clear print) |
+  | Spodní hranice plynulého čtení | výška x 1,4 mm při 40 cm (úhel 0,2°); knihy sedí kolem 0,24° | [důkaz] Legge a Bigelow 2011 |
+  | Drobný text pozitivně (ofset) | natíraný papír od 6 pt, nenatíraný od 8 pt | [praxe, návody tiskáren] |
+  | Inverzní drobný text | o stupeň větší a silnější než pozitivní; 6 pt je agresivní mez, 8 pt a víc v polotučném grotesku je bezpečné i na nenatíraném | [praxe, návody tiskáren] |
+  | Vlasová linka | ofset 0,25 pt (0,09 mm), digitál 0,4 pt, inverzní tah 0,3 pt | [praxe, návody tiskáren] |
+  | Technologie s hrubším bodem (sítotisk, riso, knihtisk, flexo, polep) | vlastní minima | `tiskove-techniky-a-materialy.md`, flexo `obalove-materialy.md` §3 |
+- **Výpočet výšky x z bodů:** 1 pt = 0,3528 mm; výška x bývá 0,28 až 0,58 velikosti písma (průměr 0,46 přes 1049 písem, Legge a Bigelow). 12 pt s průměrnou výškou x dá asi 1,9 mm. [důkaz pro rozsah, výpočet]
 - **Malý text jednou barvou:** drobný text a vlasové linky ne v CMYK skladbě ani v rich black (soutisk je posune); jedna barva, ideálně 100 K nebo přímá barva. [praxe]
 - **Obrazovka:** vykreslování závisí na OS a hustotě pixelů. Tenké řezy (Thin, Light) na běžných displejích a ve videu po kompresi mizí; text pod 300 až 400 váhy jen ve velkých velikostech. Tmavý režim: o stupeň lehčí řez nebo mírně víc prostrkat. [praxe]
 - **Prezentace a video:** velikost podle vzdálenosti a plochy, ne podle bodů. Titulky a texty ve videu držet mimo okraje 9:16 a ověřit po exportu (`motion.md`). [praxe]
@@ -255,7 +266,8 @@ Opora: ČSN 01 6910:2014 (úprava dokumentů; samotný text normy jsem nečetl, 
 **Signage a orientační systémy**
 - Pozitivní kontrast (světlé na tmavém) s retroreflexní fólií vytváří záři (halation). Clearview byl navržen proti ní a v pozitivním kontrastu měl v testech Penn State a TxDOT delší vzdálenost čitelnosti než Highway Gothic; v negativním kontrastu (tmavé na světlém) prostá výměna písma vyšla hůř a pomohl až silnější řez. FHWA dočasné schválení později změnila; aktuální stav jsem neověřil. Poučení: řez volit podle směru kontrastu. [důkaz, americké silnice, přenos na jinou signage je hypotéza]
 - Reimer, Mehler a kol. (MIT AgeLab, 2014): na displeji v autě humanistický grotesk (Frutiger) zkrátil u mužů celkovou dobu pohledů o 10,6 % proti hranatému grotesku (Eurostile); u žen menší nebo žádný efekt. Pro text čtený letmým pohledem volit otevřené humanistické tvary. [důkaz, jedna skupina autorů, simulátor]
-- Na dálku pomáhá větší prostrkání a rozlišitelné tvary (Il1, 6 a 8, ů a ú). Pravidlo „výška písmene na metr vzdálenosti“ z ověřeného zdroje nemám; vzít z normy nebo od výrobce systému pro konkrétní projekt. [neověřeno]
+- Na dálku pomáhá větší prostrkání a rozlišitelné tvary (Il1, 6 a 8, ů a ú); samé verzálky potřebují o 15 % vyšší písmo než malá písmena se zvětšeným prvním (USSC). [praxe; důkaz pro 15 %]
+- **Výška písma podle vzdálenosti** (vzorce USSC, MUTCD, ADA, DGUV a tabulka po metrech): `velikost-a-mnozstvi-informaci.md` §1.
 
 ## 13. Čitelnost a přístupnost (co říkají studie)
 - **Neexistuje nejčitelnější písmo pro všechny.** Wallace a kol. 2022: rozdíl mezi nejrychlejším a nejpomalejším písmem pro konkrétního čtenáře byl zhruba 35 % rychlosti při stejném porozumění, ale nejlepší písmo se lišilo člověk od člověka a preference rychlost nepředpovídala. Pro značku: nevolit podle „čitelnosti“ jako marketingového argumentu, ale vyřadit zjevně špatné tvary a pak rozhodnout charakterem. [důkaz]
@@ -380,7 +392,7 @@ Psát pro toho, kdo ho otevře (`brand-studio`, „Guidelines people actually us
 ## Neověřeno a otevřené
 - Text ČSN 01 6910:2014 jsem nečetl, jen výtahy; detaily výpustky, času a pomlčky na začátku řádku ověřit v IJP nebo normě.
 - Pravidlo opakování spojovníku při dělení podle paměti a praxe, v IJP neověřeno.
-- Čísla pro tisk (minimální síla tahu, nárůst bodu podle papíru) a pravidlo velikosti písma podle vzdálenosti u signage nemám z ověřeného zdroje.
+- Minima pro tisk (§10) jsou z návodů tiskáren a směrnic RNIB, ne z normy; vzdálenost řeší `velikost-a-mnozstvi-informaci.md`. DIN 1450 (tabulka velikostí podle vzdálenosti) je placená, nečtena.
 - Aktuální stav schválení Clearview u FHWA neověřen. Logo podmínky českých písmolijen viz `lettering.md` (neověřeno).
 - Material 3: ověřeny jen display large 57/64, headline large 32/40, body large 16/24 a velikosti title large 22, body medium 14, label small 11; zbytek a dotyková plocha 48 dp z paměti. Refactoring UI a Utopia jen z výtahů vyhledávání (weby nedostupné).
 - Čeština Fontshare, Velvetyne, Collletttivo a retail písem ze sekce 19 neověřena; Google Fonts ověřeny jen na přítomnost znaků, ne na kvalitu akcentů.
@@ -403,3 +415,4 @@ Psát pro toho, kdo ho otevře (`brand-studio`, „Guidelines people actually us
 - Stavba bloků a UI: Apple HIG Typography (https://developer.apple.com/design/human-interface-guidelines/typography, tabulky Dynamic Type a prostrkání SF Pro čteny); Material 3 type scale podle Android Compose Typography (https://developer.android.com/reference/kotlin/androidx/compose/material3/Typography, m3.material.io nedostupné); Refactoring UI, Line-height is proportional (https://refactoringui.com/previews/line-height-is-proportional, jen výtah z vyhledávání); Every Layout, Axioms (https://every-layout.dev/rudiments/axioms/); Butterick, Line spacing (https://practicaltypography.com/line-spacing.html); Utopia (https://utopia.fyi/type/, https://utopia.fyi/blog/clamp/, npm utopia-core-scss a postcss-utopia, jen výtah z vyhledávání); Tim Brown, More Meaningful Typography, A List Apart 2011 (https://alistapart.com/article/more-meaningful-typography/); WCAG 2.2 SC 1.4.4.
 - Free písma: Google Fonts Knowledge, Choosing reliable typefaces (https://fonts.google.com/knowledge/choosing_type/choosing_reliable_typefaces); metadata rodin z https://github.com/google/fonts; test češtiny přes Google Fonts CSS API s parametrem text a kontrolou cmap (28. 11. 2026); ITF, Introducing Fontshare (https://www.indiantypefoundry.com/news/introducing-fontshare); Velvetyne FAQ a Libre Friends (https://velvetyne.fr/about/faq/, https://velvetyne.fr/velvetyne-libre-friends); Collletttivo (https://collletttivo.it/licensing).
 - Písmolijny, doplněk: https://fonts.adobe.com/foundries/suitcase-type-foundry, https://typographica.org/typeface-reviews/bc-liguria, https://fontsinuse.com/foundry/2366/displaay-type-foundry, https://typewolf.com/pano, https://www.walkerart.org/reader/type-designers-qa-heavyweight/, https://fonts.adobe.com/foundries/rosetta, https://www.type-together.com/info, https://www.myfonts.com/foundry/Storm, https://fonts.floriankarsten.com/fk-grotesk, https://fontstand.com/news/foundry-profiles/superiortype-searching-for-the-perfect-curve, https://typenetwork.com/articles/petra-dočekalová-joins-type-network, https://en.wikipedia.org/wiki/Typotheque, https://www.myfonts.com/foundry/Borutta, https://luc.devroye.org/poland.html.
+- Tisk a vzdálenost (doplněno 10. 12. 2026): Legge a Bigelow 2011 (https://legge.dl8.umn.edu/sites/legge.psych.umn.edu/files/2020-08/Legge%20Bigelow%202011%20Does%20size%20matter%20for%20reading%3F%20A%20review%20of%20findings%20from%20vision%20science%20and%20typography.pdf, čteno); RNIB clear print přes Sensory Trust (https://www.sensorytrust.org.uk/information/factsheets/access-information-print.html, čteno); minima tiskáren jen z výtahů vyhledávání (https://v2.4over4.com/guide/how-to-choose-and-set-up-fonts-for-printing, https://help.tradeprint.co.uk/hairlines, https://support.jukeboxprint.com/en/articles/4214205-what-is-the-smallest-font-size-i-should-use); USSC 2018 (https://usscfoundation.org/wp-content/uploads/2018/03/USSC-Guideline-Standards-for-On-Premise-Signs-2018.pdf, čteno).

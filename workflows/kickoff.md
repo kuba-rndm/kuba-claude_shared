@@ -106,6 +106,6 @@ Postup skillu `running-projects`, část After a meeting. Navíc u první schůz
 3. **`open-questions.md`:** co zůstalo, s vlastníkem.
 4. **`docs/decisions/`:** jen co klient výslovně řekl (`accepted`), zbytek `proposed`.
 5. **`prace/<klient>/docs/ceny.md`:** rozpočet a vše o penězích, nikdy do klientského repa ani `kuba-claude`.
-6. **`LOG.md`** projektu a řádek do `kuba-claude/memory/projekty.md`.
-7. Úkoly a termíny Kubovi (úkolník, kalendář) podle `kuba-claude/CLAUDE.md`.
+6. **`LOG.md`** projektu a řádek do `memory/projekty.md`.
+7. Úkoly a termíny Kubovi (úkolník, kalendář) podle `CLAUDE.md`.
 8. Další krok: nabídka podle `start-spoluprace.md` a `../standards/oceneni.md`; claude.ai projekt podle skillu `zakladani-projektu`; repo podle `novy-klient.md`, až je jasné, že se jede.

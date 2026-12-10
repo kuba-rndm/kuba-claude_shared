@@ -1,6 +1,6 @@
 ---
 tema: Životní cyklus pravidel, pastí a vzorců: co se loguje, jak se dvakrát týdně hodnotí, kdy jde pravidlo nahoru a kdy dolů
-zdroj: Kuba, 10. 12. 2026 (doslova v `prace/podklady/2026-12-10-pravidla-a-soul.md`): „logovat použití a výsledky a ty pravidelně vyhodnocovat … jen málo z toho je důležitého a 100% pravdivého“
+zdroj: Kuba, 10. 12. 2026: „logovat použití a výsledky a ty pravidelně vyhodnocovat … jen málo z toho je důležitého a 100% pravdivého“
 jistota: střední (nový postup, vyhodnotit po měsíci)
 aktualizovano: 2026-12-10
 ---

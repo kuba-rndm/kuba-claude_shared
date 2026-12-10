@@ -28,5 +28,5 @@ Na začátku projektu i nového problému projdi `knowledge/napady.md`: nápad, 
 
 ## Na konci každé session
 1. Nová rozhodnutí jako soubory v `docs/decisions/`, aktualizuj `open-questions.md` a `LINKS.md`.
-2. Obecné poučení (bez klientských dat) navrhni do `kuba-claude/knowledge/`, past do `knowledge/pasti.md`.
+2. Obecné poučení (bez klientských dat) navrhni do `knowledge/`, past do `knowledge/pasti.md`.
 3. Commit a push (autosync, běžné zápisy bez schvalování).

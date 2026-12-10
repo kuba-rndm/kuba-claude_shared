@@ -2,10 +2,10 @@
 
 Tohle je moje pískoviště. Je v něm něco postaveného a nějaké nářadí: jak pracuju s Claudem jako designér a stratég na volné noze (značky, identita, komunikace). Postav si vlastní pískoviště na svojí zahradě. Okoukávej moje stavby, půjč si lopatky a hračky, které se ti hodí, a vlastní stavěj, bourej a přestavuj, jak chceš. Kdykoli se můžeš podívat, co jsem zrovna postavil a jaké mám nové hračky. A neboj, mně nic neukradneš ani nerozbiješ: co si vezmeš, je jen tvoje.
 
-**Co v něm je:** 18 skillů, 132 poznámek know-how (branding, řemeslo, práce s Claudem, zakázky), 19 postupů a 4 rutiny, které systém udržují. Přehled je i na https://git.kubanovak.cz (najeď na položky).
+**Co v něm je:** 18 skillů, 135 poznámek know-how (branding, řemeslo, práce s Claudem, zakázky), 19 postupů a 4 rutiny, které systém udržují. Přehled je i na https://git.kubanovak.cz (najeď na položky).
 
 **Jak začít (nemusíš nic klonovat):**
-1. **Dej svému Claudovi odkaz.** Zkopíruj text z https://git.kubanovak.cz a vlož ho do Coworku nebo Claude Code. Text vede na `PRO-CLAUDA.md`, rozcestník s přímými odkazy na každý soubor: Claude s přístupem na web si repo přečte sám (samotný odkaz na repo nestačí, GitHub složky automatickému čtení nepustí).
+1. **Dej svému Claudovi odkaz.** Zkopíruj text z https://git.kubanovak.cz a vlož ho do Coworku nebo Claude Code (nebo mu rovnou napiš „Projdi se mnou onboarding podle https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/PRO-CLAUDA.md“). Text vede na `PRO-CLAUDA.md`, rozcestník s přímými odkazy na každý soubor: Claude s přístupem na web si repo přečte sám (samotný odkaz na repo nestačí, GitHub složky automatickému čtení nepustí).
 2. **ChatGPT, Gemini nebo ti dochází limity?** Vlož svému AI jen jeden text: `LEHKA-CESTA.md` (https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/LEHKA-CESTA.md). Nepotřebuje prohlížení ani soubory a jde po malých krocích se shrnutím.
 3. **Nedaří se přístup ke GitHubu?** Stáhni ZIP (https://github.com/kuba-rndm/kuba-claude_shared/archive/refs/heads/main.zip, bez účtu) a přilož ho ke stejnému textu.
 4. **Claude Code:** `git clone https://github.com/kuba-rndm/kuba-claude_shared`, otevři složku a vlož stejný text.
@@ -17,7 +17,9 @@ Podle toho, kde jsi:
 - **Máš vlastní repo a systém:** udělá posudek a konkrétní kusy převede do tvého repa (po tvém ano).
 - **Máš GitHub, systém zatím ne:** nabídne ti vlastní soukromé repo z kostry (CLAUDE.md, memory, vybrané skilly) a tohle repo jako `upstream`, ze kterého si kdykoli sáhneš pro novinky.
 
-**Nic se neposílá ven.** Repo zpracovává jen tvůj Claude. Zpětnou vazbu vybíráš a posíláš sám, jen když chceš.
+**Nic se neposílá ven.** Repo zpracovává jen tvůj Claude. Zpětnou vazbu vybíráš a posíláš sám, jen když chceš: Claude se po týdnu jednou zeptá a když to sedí, jednou nabídne kontakt na autora, víc nic.
+
+**Tvoje kopie je soukromá.** Onboarding zapisuje tvůj profil do `memory/`; když si repo kopíruješ nebo forkuješ, drž ho jako soukromé.
 
 **Zpětná vazba a vlastní hračky.** Co fungovalo a co ne, mi napiš přes mini dotazník https://git.kubanovak.cz/zpetna-vazba, s GitHubem jako issue (`ZPETNA-VAZBA.md`). Máš skill nebo postup, který ti funguje? Pošli ho jako issue se šablonou Skill nebo workflow, nebo pull request z forku (soubory do nové složky `prispevky/<tvoje-jméno>/`). Co převezmu, bude v dalším exportu s odkazem na tebe. Do sdíleného repa přímo nepushuj.
 
@@ -33,7 +35,8 @@ Co se s tím dá dělat: `USE-CASES.md`.
 Celý systém technicky, s diagramem ke každé kapitole, nebo jako ilustrovaná pohádka v kyanotypii: https://skritek.kubanovak.cz/technicky/ a https://skritek.kubanovak.cz. Technický popis s diagramem je i tady v repu: `JAK-TO-FUNGUJE.md`.
 
 - **Skilly** (`.claude/skills/`): skřítci s jednou specialitou. Claude si skill otevře sám, když úkol sedí na jeho popis. Nejcennější část, funguje i bez zbytku.
-- **CLAUDE.md**: domácí řád, který Claude čte vždy. Tady je obecný vzor, přepiš si ho na sebe.
+- **CLAUDE.md**: krátké jádro (domácí řád), které Claude čte vždy: základ a brzdy. Tady je obecný vzor, přepiš si ho na sebe.
+- **obory/**: jedna vstupní stránka na druh práce (design, texty, maily, projekty, úkoly, systém). Claude ji otevře před první akcí v oboru, takže jádro zůstane krátké. Jsou to moje stránky jako ukázka, přepiš si je na svoje obory.
 - **standards/**: laťka a pravidla spolupráce (jak mluvit, jak ověřovat fakta, jak nedělat polotovary). Soubor `spoluprace-s-kubou.md` je ukázka, jak vypadají pravidla psaná pro jednoho konkrétního člověka.
 - **knowledge/**: knihovna know-how (branding, řemeslo, práce s Claudem). Každá poznámka říká, odkud je a jak moc se jí dá věřit.
 - **workflows/** a **templates/**: postupy a kostry (fáze brand projektu, první schůzka, dlouhé smyčky agentů, kostra repa pro klienta).
@@ -47,7 +50,7 @@ Celý systém technicky, s diagramem ke každé kapitole, nebo jako ilustrovaná
 ## Jak vypadá moje pískoviště teď
 Originál se každý pátek přegeneruje z toho, co jsem se za týden naučil; co je nového, je nahoře v `CHANGELOG.md`. Nic se ti samo nemění. Kdykoli chceš, řekni Claudovi „co je nového u Kuby“ (v Claude Code `python3 scripts/start-ctenare.py stahni`, s vlastním repem `git fetch upstream`) a vyber si, co si vezmeš. Kontrolu při startu session si můžeš zapnout: `python3 scripts/start-ctenare.py nastav tydne|mesicne|vypnout`.
 
-Svoje úpravy dělej klidně přímo v souborech; při konfliktu se aktualizace zastaví a Claude ti pomůže je sloučit. Chceš vlastní repo s vlastní historií? Udělej si soukromou kopii a originál přidej jako `upstream` (`git remote add upstream https://github.com/kuba-rndm/kuba-claude_shared`).
+Svoje úpravy dělej klidně přímo v souborech (přesuny a přejmenování přes `scripts/presun.py`, ať se nerozbijí odkazy); při konfliktu se aktualizace zastaví a Claude ti pomůže je sloučit. Chceš vlastní repo s vlastní historií? Udělej si soukromou kopii a originál přidej jako `upstream` (`git remote add upstream https://github.com/kuba-rndm/kuba-claude_shared`).
 
 ## Tři rady, které ušetřily nejvíc času
 1. Fakta oddělit od domněnek. Neznámé číslo piš jako XY, ne odhad.

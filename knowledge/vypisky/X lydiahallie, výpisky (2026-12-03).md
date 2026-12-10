@@ -9,7 +9,7 @@ aktualizovano: 2026-12-03
 ## Co z toho pro Kubu
 - **Auto-compact 400k se zavádí jako výchozí** u většiny 1M modelů (post 2. 12.). Celé 1M okno se vrací přes `/autocompact 1m` nebo `/config`. Dnes jsi 700k strop odebral: stojí za kontrolu, jestli ti nový default okno znovu nezkrátil. https://x.com/lydiahallie/status/2127937350835806672
 - **Idle compaction** (post 14. 10.): dlouho nečinná session se před vypršením cache (asi 1 h) sama shrne, výchozí práh 200k; vypíná `"idleCompaction": false`. Možná příčina ztracených souvislostí [hypotéza]. https://x.com/lydiahallie/status/2110484840256819380
-- **Stop hook musí končit kódem 2**, s kódem 1 Claude skončí, i když kontrola neprošla (post 13. 11. a talk). Projít `kuba-claude/scripts/` a hooky.
+- **Stop hook musí končit kódem 2**, s kódem 1 Claude skončí, i když kontrola neprošla (post 13. 11. a talk). Projít `scripts/` a hooky.
 - **`/doctor prompt-audit`** (dřív `/checkup prompt-audit`): najde v CLAUDE.md a skillech pokyny, které novější modely nepotřebují nebo si odporují.
 
 ## Talk: co se mění v best practices (přepis)

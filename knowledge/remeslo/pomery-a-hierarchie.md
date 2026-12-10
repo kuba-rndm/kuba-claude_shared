@@ -31,11 +31,11 @@ Navazuje na, neopakuje: `designing-visuals` (role a velikosti písma, display as
 | Nadpis : body, landing | display ≥ 4× body (median dobrých webů 4,7×) | [praxe, data skillu] |
 | Nadpis : body, dashboard | nadpis stránky 1,5 až 2× body (Material headline small 24 : body large 16 = 1,5) | [praxe; důkaz pro čísla Material] (ověřeno 2026-12-09 proti zdroji*) |
 | Nadpis : body, deck | text 24 až 28 pt, titulek 36 až 44 pt, tedy asi 1,5×; minimum textu 24 pt (širokoúhlý slide v sále spíš 28 až 32) | [praxe, přístupnostní průvodci NYC, USC, Leeds] |
-| Plakát podle vzdálenosti | výška verzálek asi 2,5 cm na 3 m čtení (průmyslové pravidlo, rozptyl zdrojů velký) | [praxe, slabé] |
+| Plakát podle vzdálenosti | výška verzálek v mm = vzdálenost v m × 3 (minimum) až × 5 až 8 (veřejnost); „2,5 cm na 3 m“ je horní konec | [norma a směrnice, výpočet] `velikost-a-mnozstvi-informaci.md` §1 |
 | Sousední stupně hierarchie | aspoň 1,2× od sebe; 1 až 2 px rozdílu nikdo nepřečte jako úroveň | [praxe] Toptal, skill |
 | Doprovodný text vedle velkého nadpisu | velikost body nebo o krok menší, nikdy mezistupeň; blok vysoký jako výška verzálek nadpisu (sekce 3) | [praxe, odvozeno, Kuba 8. 12.] |
 | Počet velikostí na kus | 2 až 3, strop 5 | [praxe] skill, NN/g (malá, střední, velká) |
-| Počet řezů | 2 až 3 (regular, medium nebo designove-studio, bold), pod 400 jen velký display | [praxe] Refactoring UI podle výtahů |
+| Počet řezů | 2 až 3 (regular, medium nebo semi-bold, bold), pod 400 jen velký display | [praxe] Refactoring UI podle výtahů |
 | Spacing škála web (px) | 4, 8, 12, 16, 24, 32, 48, 64, 96, 128, 192; Carbon 2, 4, 8, 12, 16, 24, 32, 40, 48, 64, 80, 96, 160 | [praxe] skill; [praxe pro Carbon, střední: z přepisu tokenů, carbondesignsystem.com nešel otevřít] |
 | Okraj obrazovky | telefon 16, tablet a desktop 24 a víc | [praxe] Material přes SAP Fiori; m3.material.io (window size classes) nešlo přečíst, neověřeno |
 | Vnitřní ≤ vnější | padding kontejneru ≤ mezera kolem něj; mezi skupinami ≥ 2× největší mezera uvnitř | [praxe] skill, Cieden, Uxcel; opřeno o Kubovyho zákon blízkosti |

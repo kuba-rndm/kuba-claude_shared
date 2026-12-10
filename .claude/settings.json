@@ -28,6 +28,15 @@
             "timeout": 25
           }
         ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "f=\"${CLAUDE_PROJECT_DIR}/scripts/kontext-start.sh\"; [ -f \"$f\" ] && bash \"$f\"; true",
+            "timeout": 10
+          }
+        ]
       }
     ]
   }

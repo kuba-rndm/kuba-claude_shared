@@ -2,7 +2,7 @@
 tema: Knihovna řemesla
 zdroj: Kuba, zadání 28. 11. 2026 („musíme si dělat knihovnu postupů, pravidel, best practices a konkrétních art directions“)
 jistota: vysoká (účel a struktura)
-aktualizovano: 2026-12-08
+aktualizovano: 2026-12-10
 ---
 
 # Knihovna řemesla
@@ -30,6 +30,8 @@ aktualizovano: 2026-12-08
 | `lettering.md` | wordmark a logotyp, konstrukce a optické korekce, česká diakritika, ruční looky, AI jen na průzkum, licence písem |
 | `kolaz.md` | koláž a mixed media: historie jako nástroje, principy, poctivá textura, zdroje a práva, výroba, systém, pohyb, AI |
 | `obalove-materialy.md` | materiály, tiskové technologie, zušlechtění, barva a nátisky, předtisková příprava, čárové kódy, PPWR a recyklovatelnost, spolupráce s tiskárnou |
+| `tisk-a-predtisk.md` | tisková data: profily (FOGRA39, 51, 52), TAC, RGB vs CMYK, sytá černá a přetisk, spadávka a bezpečný okraj podle 7 českých tiskáren, PDF/X a boxy, minima linek a textu, Pantone, podklady pro parciální lak, fólii, ražbu a výsek, nátisk, kontrolní seznam, vlastní pipeline (HTML, Figma) |
+| `tiskove-techniky-a-materialy.md` | volba techniky (ofset, digitál, sítotisk, riso, knihtisk, velkoformát), papíry a gramáže, FSC a Modrý anděl, laser, CNC frézování, plotr a polepy (litá vs kalandrovaná fólie), kašírování a bannery, 3D tisk, merch, otázky na dodavatele |
 | `typografie.md` | výběr a párování písma pro značku, systém rolí, česká typografická pravidla, tisk a obrazovka, variabilní písma, čitelnost podle studií, typografický manuál |
 | `kompozice-a-layout.md` | Gestalt prakticky, hierarchie a váha, rovnováha, proporce (zlatý řez a třetiny bez mýtů), mřížky a jejich odvození, spacing systém, okraje, pohyb oka, optické korekce, adaptace na formáty |
 | `pomery-a-hierarchie.md` | operativní tahák: výchozí čísla (velikosti, poměry škál podle média, proklad, prostrkání, mezery), harmonie sousedních velikostí, text vedle velkého nadpisu, zarovnání vršků, kontroly v kódu (Playwright) |
@@ -42,7 +44,7 @@ Související jinde: `../branding/Ilustrace a motion, poučení z praxe.md`, `..
 - `ai-znaky-v-prispevcich.md`: 12 znaků AI vzhledu v postech a slidech (Blažek) mapovaných na naše pravidla, test na Kubových textech; rychlý screen před odesláním.
 
 ## Další média (doplnit, až budou potřeba nebo při volné kapacitě)
-piktogramy a ikonografie, data vizualizace pro web a dashboardy (tisková infografika už je), prostor a signage.
+piktogramy a ikonografie, data vizualizace pro web a dashboardy (tisková infografika už je), prostor a interiér (signage a čitelnost na dálku už jsou ve `velikost-a-mnozstvi-informaci.md`).
 
 ## Směry (`smery/`)
 Kurátorované art directions: hotový look s pravidly, paletou, promptem a známými chybami. Šablona a seznam v `smery/README.md`.

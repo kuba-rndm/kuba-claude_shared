@@ -1,5 +1,7 @@
 # Obory: vstupní stránky
 
+> **Ve sdílené kopii:** tyhle stránky jsou autorovy, jako ukázka tvaru. Artefakty, dashboardy, stálá session v cloudu, složky `osobni/` a `prace/`, autosync a skript exportu jsou jeho, ve tvé kopii nejsou. Stránka o penězích a dokumentech se nesdílí. Přepiš si stránky na svoje obory.
+
 Každý obor má jednu vstupní stránku do zhruba jedné normostrany: zásady, pak 1 až 5 klíčových dokumentů se shrnutím, pak tabulka dalších zdrojů s doporučením, kdy je číst. Jádro (`CLAUDE.md`) na ně odkazuje; session čte jen obor, který úkol potřebuje. Shrnutí klíčových dokumentů žije tady v tabulce, ne v každém dokumentu zvlášť, ať je na jednom místě.
 
 | Obor | Stránka |

@@ -29,4 +29,4 @@ Repo je hlavně sbírka vývojářských šablon (RAG, agenti, hlasoví agenti, 
 - self-improving-agent-skills: optimalizace skillů přes Gemini a ADK, backend a frontend appka, ne skill.
 
 ## Instalace (až bude potřeba)
-- `npx skills add <url složky>` nebo ručně zkopírovat složku do `~/.claude/skills/`. Před instalací přečíst SKILL.md i všechny skripty (autoři to sami doporučují; skill běží s našimi právy). Lepší cesta pro nás: převzít do `kuba-claude/.claude/skills/` přes `making-skills`, s českými spouštěči a licencí Apache-2.0 v hlavičce.
+- `npx skills add <url složky>` nebo ručně zkopírovat složku do `~/.claude/skills/`. Před instalací přečíst SKILL.md i všechny skripty (autoři to sami doporučují; skill běží s našimi právy). Lepší cesta pro nás: převzít do `.claude/skills/` přes `making-skills`, s českými spouštěči a licencí Apache-2.0 v hlavičce.

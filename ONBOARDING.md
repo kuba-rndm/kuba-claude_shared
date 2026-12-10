@@ -33,14 +33,16 @@ If the user is in ChatGPT, Gemini or another assistant, on a free plan, or their
 - **An attached ZIP**: unzip it if you can run code; if you cannot, say so and ask for the link route or the few files you need.
 
 ### Before Step 1: what you already know (silently)
-Check your memory and their profile or preferences (claude.ai memory, `~/.claude/CLAUDE.md`, memory files), earlier conversations you can see, connected tools (calendar, mail, Figma, Drive, GitHub, docs) and the folder this repo sits in (their other repos and projects). Use it in Step 2; mark guesses as guesses and say where each thing came from ("z tvých repozitářů", "z paměti").
+Use only what is already in your context: your memory and their profile or preferences (claude.ai memory, `~/.claude/CLAUDE.md`), this conversation and the folder this repo sits in. Connected tools (calendar, mail, Drive, Figma, other repos) only after you ask in Step 1 and they say yes; never read mail or calendar content for this. Use it in Step 2; mark guesses as guesses and say where each thing came from ("z tvých repozitářů", "z paměti").
 
 ### Step 1: security and sharing (first message)
 Greet them in one line. In a link or ZIP route (nothing runs) keep this step to 2 or 3 lines: nothing runs, nothing goes out, what is in and what is not. In Claude Code, 4 to 6 short bullets:
-- **What runs:** in a link or ZIP route nothing runs. In Claude Code: the hooks in `.claude/settings.json` (name each in a few words: what it reads, what it writes, all inside this folder), nothing runs without their yes, autosync is off.
+- **What runs:** in a link or ZIP route nothing runs. In Claude Code: the hooks in `.claude/settings.json` (two SessionStart hooks run when the folder opens: `scripts/start-ctenare.py` checks onboarding and, only if they switched it on, updates, writing just `.claude/aktualizace.json`; `scripts/kontext-start.sh` prints the must-read list), nothing else runs without their yes, autosync is off.
 - **What goes out:** nothing. No telemetry, no calls home; feedback only if they choose to send it.
 - **What is in the repo and what is not:** skills, rules, know-how, workflows, routines, scripts; no private memory, money, contracts, contacts or client data (clients described by field, not name).
 - **Their own data:** keep it in their own private copy or documents, never in a public fork (their memory would be public).
+- **May I look around?** One yes or no: may you use their connected tools (calendar, Drive, other repos) to tailor Step 2. No means you work from this conversation only.
+- **Two built-in offers, both once and optional:** in about a week you ask for 2 minutes of feedback for the author; if their work fits his, you offer his contact. Nothing is ever sent by you.
 - One line on licence: use and adapt, do not re-share or resell; three borrowed skills are Apache-2.0.
 End with one line: "Teď ti ukážu, k čemu ti to bude."
 
@@ -97,8 +99,8 @@ If they pick their own brand kit, remove the `vzhled` card and the `dalsi` link 
 | Cowork without GitHub | skills as zips, rules in project instructions, the summary docs above instead of git logs |
 | Claude Code | link skills into `~/.claude/skills/` |
 | few skills | stop after the skills; the rest stays in the roadmap as options |
-| skills plus rules | copy `CLAUDE.md` and rewrite it about the user; fill `memory/ja.md` (or the doc "O mně"); `standards/kvalita-prace.md`, `standards/fakta-a-cisla.md` |
-| whole system | everything above, then `.claude/settings.json` hooks, `scripts/` (fix paths from `~/ja/git`), `routines/vecerni-spravce.md` as a scheduled task, `workflows/zmena-struktury.md` |
+| skills plus rules | copy `CLAUDE.md` (the short core) and rewrite it about the user; fill `memory/ja.md` (or the doc "O mně"); `standards/kvalita-prace.md`, `standards/fakta-a-cisla.md`; one or two `obory/` pages rewritten for their main kinds of work |
+| whole system | everything above, all their domains as `obory/` pages, `memory/kalibrace-signaly.md` and `workflows/zivotni-cyklus-pravidel.md` (rules go up and down by evidence), skill `brief-z-podkladu`, then `.claude/settings.json` hooks, `scripts/` (fix paths from `~/ja/git`), `routines/vecerni-spravce.md` as a scheduled task, `workflows/zmena-struktury.md` |
 | generic output | `brand-studio` or `writing-copy`, `standards/kvalita-prace.md`, `knowledge/pasti.md` |
 | forgets context | `running-projects`, `memory/`, `templates/project/` (LOG.md) or the project docs |
 | repeated corrections | `memory/kalibrace.md` pattern, `knowledge/pasti.md`, rule in `CLAUDE.md` Autonomy point 4 (fix the cause, not the instance) |

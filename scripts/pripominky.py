@@ -18,9 +18,9 @@ Usage:
 Nagging limit: each session asks about a reminder once; across sessions at most
 once per 30 minutes per reminder.
 
-The hook only fires when Kuba writes to a session. A calendar event is added only for
-truly top-priority things, once, never a repeating series: the sessions do the nagging
-(Kuba, 2. 12. 2026, CLAUDE.md Calendar).
+The hook only fires when Kuba writes to a session. The calendar takes meetings, hard
+deadlines and important reminders, one event per thing, never a repeating series; the
+sessions do the nagging (rule: kuba-claude/obory/ukoly-kalendar-pripominky.md, Calendar).
 """
 import json
 import os
@@ -150,8 +150,9 @@ def hook_prompt(data):
 
 def calendar_note(r, moved=False):
     print(
-        "KALENDÁŘ: jen když je to opravdu top priorita (schůzka, tvrdý termín s následky), a pak jedna událost, "
-        "nikdy série. Jinak nic: připomínání obstarají session (CLAUDE.md, Calendar)."
+        "KALENDÁŘ: schůzka, tvrdý termín nebo důležitá připomínka (peníze, právo, klient, práce s pevným datem) "
+        "dostane jednu událost, nikdy sérii. Jinak nic: připomínání obstarají session "
+        "(obory/ukoly-kalendar-pripominky.md, Calendar)."
         + (" Pokud k ní už událost existuje, posuň ji." if moved else "")
     )
 

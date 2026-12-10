@@ -16,6 +16,6 @@ description: <kdy ho použít, jedna věta>
 tools: Read, Grep, Glob, WebSearch
 ---
 <role, vstup, postup, výstupní formát, kontrola proti checklistu, co nikdy>
-Read kuba-claude/knowledge/branding/README.md and only the notes it points to.
+Read knowledge/branding/README.md and only the notes it points to.
 You propose, Kuba approves. Never send anything outside.
 ```

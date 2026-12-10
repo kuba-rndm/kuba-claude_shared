@@ -25,7 +25,7 @@ metadata:
 - **Czech, dry humour, short.** Tombstones and epitaphs in Czech; ASCII
   card only for the one resurrection pick.
 - **Where to scan.** Default roots: `~/ja/git` and `~/_random`. Ask once
-  before adding other home folders (Desktop, Documents, designové studio, Sites).
+  before adding other home folders (Desktop, Documents, Sites).
   Client repos (`client-*`) and `kuba-*` are work and system, not side
   projects: report them only if they look dead, never as corpses to joke
   about. Pass `--me` with the email from `git config user.email`.
@@ -33,7 +33,7 @@ metadata:
   (`memory/ja.md`); the H2 risk is tinkering with the system instead of
   shipping. Patterns go to `memory/kalibrace.md` only if he confirms them.
 - **Resurrection = a task, not a lecture.** A committed pick becomes one
-  task in his task list (rule in `kuba-claude/CLAUDE.md`), step 1 doable
+  task in his task list (rule in `CLAUDE.md`), step 1 doable
   today. State file: `~/.project-graveyard.json` (local, outside git).
 
 

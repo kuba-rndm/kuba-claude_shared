@@ -147,7 +147,7 @@ NEGATIVE PROMPT
 - Generate 3 to 4 variants, pick one, check hands, shoes and objects that were not in the source.
 - Kuba's colour bans still apply (`designing-visuals`): a warm off-white ground only with a clear, full palette, never with a rust or terracotta accent.
 
-Before writing a stylized prompt, check the curated looks in `kuba-claude/knowledge/remeslo/smery/` and the gallery of 50 tested prompts `kuba-claude/knowledge/remeslo/galerie-ilustraci.md` (start from one if it fits, but always offer at least one new look too) and the medium note in `kuba-claude/knowledge/remeslo/` (painting, 3D, motion). A look Kuba approves goes back to `smery/` as a new file.
+Before writing a stylized prompt, check the curated looks in `knowledge/remeslo/smery/` and the gallery of 50 tested prompts `knowledge/remeslo/galerie-ilustraci.md` (start from one if it fits, but always offer at least one new look too) and the medium note in `knowledge/remeslo/` (painting, 3D, motion). A look Kuba approves goes back to `smery/` as a new file.
 
 ## Editing prompts (with reference image)
 

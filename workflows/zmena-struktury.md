@@ -18,4 +18,4 @@ Kdykoli vznikne nebo se přejmenuje repo, přibude typ složky, skill, plánovan
 Pak `LOG.md` projektu (u sdíleného klientského repa `prace/<klient>/LOG.md`), řádek do `osobni/` a autosync. Pravidla (CLAUDE.md, `scripts/`, `.claude/`, `standards/`) jdou přes PR.
 
 ## Přesun nebo přejmenování
-Nikdy ručně. `python3 kuba-claude/scripts/presun.py <stará cesta> <nová cesta>` (nejdřív s `--dry`): přesune přes git a přepíše všechny odkazy ve všech repech, pak spustí kontrolu odkazů. Nakonec `python3 kuba-claude/scripts/mapa.py`. Do souborů rozběhnuté práce nesahat.
+Nikdy ručně. `python3 scripts/presun.py <stará cesta> <nová cesta>` (nejdřív s `--dry`): přesune přes git a přepíše všechny odkazy ve všech repech, pak spustí kontrolu odkazů. Nakonec `python3 scripts/mapa.py`. Do souborů rozběhnuté práce nesahat.

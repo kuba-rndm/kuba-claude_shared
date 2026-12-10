@@ -22,7 +22,7 @@ One skill, one reference per model. Pick the model first, then read only its ref
 No model named: Kling for product, brand and image-to-video work, Seedance for narrative scenes. Say which and why in one line.
 
 House rules on top of the references:
-- Motion follows `kuba-claude/knowledge/remeslo/motion.md` (easing, rhythm, one signature move, first second matters on social).
+- Motion follows `knowledge/remeslo/motion.md` (easing, rhythm, one signature move, first second matters on social).
 - Real product truth: never invent product details or claims; generated footage is marked where it could be taken as real (`brand-studio`, AI production).
-- Living artists, directors and DPs: fine in the brief, never by name in a final prompt (rule in `kuba-claude/knowledge/remeslo/README.md`).
+- Living artists, directors and DPs: fine in the brief, never by name in a final prompt (rule in `knowledge/remeslo/README.md`).
 - Respond to Kuba in Czech; prompts themselves in English (Seedance adds Chinese as its reference says).

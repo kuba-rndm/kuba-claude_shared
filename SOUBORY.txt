@@ -120,7 +120,10 @@ https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/re
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/remeslo/smery/soft-3d-matny.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/remeslo/socialni-site.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/remeslo/svycarsky-grid-fotokniha.md
+https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/remeslo/tisk-a-predtisk.md
+https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/remeslo/tiskove-techniky-a-materialy.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/remeslo/typografie.md
+https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/remeslo/velikost-a-mnozstvi-informaci.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/uceni/AI%20education%20playbook.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/uceni/Lessons%20learned%20Claude.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/uceni/Radar%20craft%20a%20n%C3%A1stroje.md
@@ -154,9 +157,13 @@ https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/z-
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/z-praxe-apple-notes/produkce-a-remeslo.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/z-praxe-apple-notes/strategie-komunikace-a-copy.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/memory/README.md
+https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/memory/glosar.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/memory/ja.md
+https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/memory/kalibrace-signaly.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/memory/kalibrace.md
+https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/memory/pravidla-pouziti.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/memory/projekty.md
+https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/memory/vkus.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/obory/README.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/obory/artefakty-a-prehledy.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/obory/design.md
