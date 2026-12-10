@@ -4,6 +4,11 @@ Každý pátek nový export z originálu. Nejnovější nahoře.
 
 ## 2026-12-10
 
+- **upravené (7):** `README.md`, `SOUBORY.txt`, `knowledge/vypisky/README.md`, `routines/README.md`, `routines/vecerni-spravce.md`, `scripts/kontext-start.sh`, `workflows/git-root-router.md`
+- **nové (10):** `"knowledge/vypisky/X JaroslavBeck, SOUL.md a v\303\275pisky (2026-12-10).md"`, `obory/README.md`, `obory/artefakty-a-prehledy.md`, `obory/design.md`, `obory/maily-a-zpravy.md`, `obory/projekty-a-klienti.md`, `obory/system-a-sessions.md`, `obory/texty.md`, `obory/ukoly-kalendar-pripominky.md`, `workflows/zivotni-cyklus-pravidel.md`
+
+## 2026-12-10
+
 - **Přestavba instrukcí:** `CLAUDE.md` je teď krátké jádro (základy, brzdy, jak pracovat) a vše ostatní se čte na požádání. Podle auditu a srovnání před/po (dva nezávislí kontroloři) jsem vrátil pár omylem vypadlých pravidel a opravil visící odkazy.
 - **Stránky oborů `obory/`:** každý obor (design, texty, mail, projekty, peníze, úkoly, artefakty, systém) má vstupní stránku se zásadami a krátkým výčtem dokumentů; před první akcí v oboru se otevře ta jeho a start hook na to připomene.
 - **Pravidla jsou silný default s důvodem, ne absolutno:** nekritické pravidlo, které blokuje rozumný krok, se přebije, zapíše a opraví; brzdy (ven jen s výslovným ano, peníze, mazání) platí vždy. K tomu příklady „špatně / správně“ přímo v jádru.

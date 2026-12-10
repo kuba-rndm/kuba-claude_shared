@@ -25,7 +25,7 @@ Každá úloha na konci zapíše lísteček `~/ja/git/.claude/routine-status/<id
 | ranni-prehled | denně 12:30 a 18:30 | fronta ranní přehled a srovnání karet se stavem úkolů |
 | tydenni-export-sdilene | pá 15:00 | sdílená kopie kuba-claude: novinky týdne, export, nezávislá kontrola, push; zadání `routines/tydenni-export.md` |
 | strycek-zalozky | čt 18:33 | záložky a lajky z X a IG vestavěným prohlížečem do `knowledge/vypisky/`; zadání `routines/strycek-zalozky.md` |
-| vecerni-spravce | denně 22:41 | log dne, souvislosti napříč repy, drobný úklid knowledge, logy projektů, v neděli jedna novinka k vyzkoušení; zadání `routines/vecerni-spravce.md` |
+| vecerni-spravce | denně 22:41 | log dne, souvislosti napříč repy, drobný úklid knowledge, logy projektů, v pondělí a čtvrtek review pravidel, v neděli jedna novinka k vyzkoušení; zadání `routines/vecerni-spravce.md` |
 
 Nová plánovaná úloha dostane řádek sem, jinak ji `scripts/check-registry.sh` nahlásí.
 

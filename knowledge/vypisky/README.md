@@ -13,6 +13,7 @@ Od 7. 12. 2026 jdou jednotlivé reference (portfolia, nástroje, inspirace) rovn
 
 | Soubor | Co v něm je | Kdy se hodí |
 |---|---|---|
+| `X JaroslavBeck, SOUL.md a výpisky (2026-12-10).md` | Jardův SOUL.md pro osobního agenta (core truths, hranice, „bold internally, careful externally“, soubor mění jen člověk) a výběr z ~40 postů (lokální AI, tempo, optimismus) | psaní nebo úprava `soul.md`, nastavení povahy agenta, lokální modely a třídění dat |
 | `Cloudflare DMARC Management (2026-12-06).md` | zdarma DMARC záznam a reporty v Cloudflare, jen hlavní doména, nejspíš potřebuje DNS na Cloudflare | úkol doména a pošta (SPF, DKIM, DMARC) |
 | `Obsidian repa od kepana (2026-11-30).md` | 6 rep (obsidian-skills 7 skillů, defuddle, clipper, jsoncanvas, plugin šablona, téma Minimal): verdikt per repo, co stojí za zkoušku (Bases pohled na výpisky, defuddle na odkazované články) | úprava `obsidian-vault`, rejstřík výpisků jako `.base`, rutina Strýček krok 6 |
 | `GitHub top repa o Claudovi a agentech (2026-11-30).md` | 30 nejhvězdičkovějších rep o Claudovi a agentech, 8 s verdiktem pro Kubu: diagram-design, open-design (brand-extract, creative-director), last30days, office-hours z gstacku, score zakázky z career-ops; zbytek proč ne; potvrzuje, že humanizer, impeccable a taste-skill už má | nový skill nebo vzorec k převzetí, diagram do decku v brandu klienta, hlas zákazníka pro rešerši, screening poptávky |

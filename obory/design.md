@@ -1,0 +1,33 @@
+# Design and visuals
+
+Entry page: principles first, then the few documents that cover the topic, then further sources. Read the principles, then only what the task needs; for a larger job run the skill `brief-z-podkladu`.
+
+## Principles
+- **Register first.** A page for strangers, a hub or onboarding is calm (like Apple: one MacBook screen, one action, little text, one visual). A presentation for one reader, a brand showcase or a client page is rich (slides, motion, collage, editorial, infographics, in the client's brand). Never plain tables or a plain scrolling page where Kuba expects an experience.
+- **Directions by context.** While searching for a direction (new visual, web, app, PDF, UI): 3 to 5 clearly different, nearly finished versions side by side on a Claude Design canvas, even when the brief says "build". While tuning an approved version: work the comment into that version, no new directions. Scale boldness to the feedback: an alignment or size note is fixed in place; "basic", "lame" or dissatisfaction gets more experiments, two new directions and more things challenged. A comment about one part (typography, layout) points to where the problem is, but check the rest too.
+- **Push past the genre cliché.** At least half of an exploration's directions come from outside the task's genre (technical drawing, receipt, manual, real objects). Before showing, ask of each: does it look like an existing book or brand of the field?
+- **Real anchors.** Ask for or find real references in the first round and say what to take from each (colour, rhythm, material, type) and what not. A direction "like brand X" is built from real screenshots, never from memory. Characters and objects in Kuba's briefs are cut-outs without background or frame.
+- **Iterating:** inside a chosen art direction change only detail, composition and layout; a new style only when he asks. A bold direction is seasoning, not the whole build; a dashboard he likes keeps its look (redesign means information design). Before removing any visual element from something he likes, list what disappears.
+- **Format:** design that will be iterated and commented in parts is a Claude Design file; artifacts for Kuba himself follow his design system (`obory/artefakty-a-prehledy.md`).
+- **Checks before showing:** render at 1440, 1024 and 390 px and run the web pre-flight from the skill `designing-visuals` (`scripts/web-preflight.js`) for any web, UI or PDF; look at the render against the brief and calibration, not only that it renders.
+
+## Key documents
+| Document | Summary |
+|---|---|
+| skill `designing-visuals` | visual craft for any medium: register choice, 7-point web pre-flight, image rules, scored self-critique |
+| skill `brand-studio` | strategy, positioning, naming, identity, art direction, manuals, review of creative work |
+| `memory/kalibrace.md` | patterns of what Kuba wants per situation (must-read); signals with quotes in `memory/kalibrace-signaly.md` |
+| `knowledge/pasti/vizual-a-znacka.md` | traps that already cost time in visuals, identity, decks, AI images, UI |
+| `knowledge/remeslo/README.md` | craft library per medium (layout, typography, photo, illustration, motion, 3D, packaging) and art directions in `smery/` |
+
+## Further sources
+| Source | When | Recommendation |
+|---|---|---|
+| `knowledge/remeslo/kompozice-a-layout.md`, `typografie.md`, `pomery-a-hierarchie.md` | layout and type decisions | read the one section that fits |
+| `memory/vkus.md` | taste profile from his boards and bookmarks | for a new direction or an unknown taste call |
+| `knowledge/reference/README.md` | portfolios, case studies, AI design tools | when looking for references |
+| `knowledge/branding/README.md` | brand science, identity craft, workshops | any brand task, then only the notes it points to |
+| `workflows/brand-projekt-faze.md` | phases of a brand project | at the start of a brand project |
+| `standards/spoluprace-s-kubou.md` points 1 to 6, 29 | visual collaboration rules in full | when a point above is unclear |
+| skills `nano-banana-prompting`, `ai-video-prompting` | AI image and video prompts | when generating images or video |
+| `workflows/figma-manual.md`, `workflows/ai-mockup-v-perspektive.md` | Figma manuals, mockups in perspective | for those specific jobs |

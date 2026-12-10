@@ -20,7 +20,7 @@ Imported by `git/CLAUDE.md` when a Claude Code session opens the whole `git` fol
 - Helps on another client too → `kuba-claude` (`knowledge/`, `workflows/`, `templates/`); traps → `knowledge/pasti.md`.
 - Changing state of a project → `kuba-claude/memory/projekty.md` and the client repo's `CLAUDE.md` (Current phase, Next step) or the status file it points to (client-fve-klient: `docs/stav.md`). Keep the two in sync.
 - A client repo that is shared or prepared for sharing (its `CLAUDE.md` says so) → Kuba's hours, billing, scope negotiation, meeting prep and private notes go to the private repo `<github-ucet>/prace`, folder `<client>/`, never to the shared repo. `git pull --rebase` there first; commit and push with autosync.
-- An email or message text for Kuba to send → the Claude Doc dokument s maily (rule in `kuba-claude/obory/maily-a-zpravy.md`).
+- An email or message text for Kuba to send → the Claude Doc s maily (rule in `kuba-claude/obory/maily-a-zpravy.md`).
 - A task, reminder or waiting-on for Kuba → `osobni/` and the úkolník artifact together (rule in `kuba-claude/obory/ukoly-kalendar-pripominky.md`).
 - Personal and private → `osobni` (the old Obsidian vault is a read-only backup), never `kuba-claude` or a client repo.
 - Never copy one client's material into another client's repo or into `kuba-claude`. Some clients are under NDA.

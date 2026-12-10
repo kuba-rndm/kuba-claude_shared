@@ -1,0 +1,25 @@
+# Tasks, calendar, reminders
+
+Entry page for anything Kuba has to do, attend or be reminded of. Record these without being asked.
+
+## Principles
+- **One task list:** `osobni/` (source of truth, Obsidian Tasks syntax), mirrored in the artifact úkolník ((soukromý artefakt)). When work produces a task, waiting-on or decision, write it to both at once: the markdown line, then dump the artifact items, run `python3 osobni/scripts/ukoly.py sync <dump dir>` and send the printed writes in one batch. Where git is out of reach, write to the artifact only; the next sync brings it to git.
+- **Artifact data from any session:** the ArtifactData tool takes `data artefaktu`; the `claude-artifacts` db tools need Kuba's real id from `db_whoami` (`data/users/<id>/...`). Write right away, never leave it for the evening sync.
+- **Calendar** (Google Calendar connector, primary calendar): meetings, hard deadlines and important reminders Kuba wants, at most one event per thing, never a repeating series. A deadline is an all-day event, a meeting a timed one; one-line description with the repo path or link; always `notificationLevel: NONE`. Confidential meetings get `visibility: private`; shared plans stay default. Search first, never duplicate. Never delete, invite or edit others' events (core Safeguards).
+- **Nagging lives in the sessions:** a timed reminder ("ask me at 9:10 whether I sent X") goes to `python3 kuba-claude/scripts/pripominky.py pridej` (sessions ask, at most every 30 minutes) and, if there is one, a message to the running main session. A scheduled-task push alone never reaches him while his terminal is active. What can be verified (a questionnaire filled, a mail sent), verify and report with the next step instead of asking.
+- **Meetings:** when one comes up, even in passing, ask once when and with whom if unclear, add a prep task for the day before, and a reminder about an hour after it ends ("Jak dopadla schůzka s X? Máš zápis?").
+- **Planning:** read the primary and the work calendar (kreativní agentura); other people's shared calendars only when he asks.
+- Open idea (Kuba, 10. 12. 2026): Apple Reminders with two-way sync to the task list; not built, there is no Reminders connector yet.
+
+## Key documents
+| Document | Summary |
+|---|---|
+| `workflows/sber-a-pripominani.md` | how things are collected and how reminding works |
+| `osobni/` | the task list itself |
+| `kuba-claude/scripts/pripominky.py` | timed reminders (`pridej`, `hotovo`) |
+
+## Further sources
+| Source | When | Recommendation |
+|---|---|---|
+| `obory/artefakty-a-prehledy.md` | Top 10, project next steps, shopping and gifts cards | when a task belongs on Headquarters |
+| `osobni/` | the month log with Kuba's time | when something is decided or solved |

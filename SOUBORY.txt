@@ -135,6 +135,7 @@ https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/vy
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/vypisky/Threads%20adamgrant%20a%20rpntohle%2C%20v%C3%BDpisky%20%282026-11-30%29.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/vypisky/T%C5%99%C3%ADd%C4%9Bn%C3%AD%20fotek%20p%C5%99es%20Claude%20Code%20%28LGA%2C%202026-11%29.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/vypisky/X%200xDesigner%2C%20v%C3%BDpisky%20%282026-11-30%29.md
+https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/vypisky/X%20JaroslavBeck%2C%20SOUL.md%20a%20v%C3%BDpisky%20%282026-12-10%29.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/vypisky/X%20JasonMarder%2C%20v%C3%BDpisky%20%282026-11-30%29.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/vypisky/X%20PhilHedayatnia%2C%20v%C3%BDpisky%20%282026-11-30%29.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/vypisky/X%20Riyvir%2C%20v%C3%BDpisky%20%282026-11-30%29.md
@@ -156,6 +157,14 @@ https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/memory/READM
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/memory/ja.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/memory/kalibrace.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/memory/projekty.md
+https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/obory/README.md
+https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/obory/artefakty-a-prehledy.md
+https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/obory/design.md
+https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/obory/maily-a-zpravy.md
+https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/obory/projekty-a-klienti.md
+https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/obory/system-a-sessions.md
+https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/obory/texty.md
+https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/obory/ukoly-kalendar-pripominky.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/onboarding/dotaznik.css
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/onboarding/dotaznik.html
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/onboarding/dotaznik.js
@@ -250,4 +259,5 @@ https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/workflows/pr
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/workflows/sber-a-pripominani.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/workflows/smycka-na-projektu.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/workflows/start-spoluprace.md
+https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/workflows/zivotni-cyklus-pravidel.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/workflows/zmena-struktury.md
