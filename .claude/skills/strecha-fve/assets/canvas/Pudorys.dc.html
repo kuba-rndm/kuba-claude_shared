@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<title>Plocha A s kótami</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 1200px; height: 760px; box-sizing: border-box; padding: 48px; background: #F6F3EC; color: #253A6E; font-family: Lato, 'Helvetica Neue', Arial, sans-serif; display: flex; gap: 48px">
+<img src="{{IMG_PLOCHA}}" alt="Plocha A při pohledu kolmo, panely ve třech řadách s kótami" style="width: 664px; height: 632px; object-fit: contain; display: block; flex-shrink: 0">
+<div style="display: flex; flex-direction: column; gap: 24px; min-width: 0">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 3px; color: #5B6788">PLOCHA A · JIH</div>
+<h1 style="margin: 0; font-size: 36px; line-height: 42px; font-weight: 700">Rozložení s kótami</h1>
+</div>
+<div style="font-size: 16px; line-height: 24px">Plochu kreslíme kolmo, jak ji uvidí montéři. Kóty jsou ve skutečných metrech po střeše, šedě odstupy od okrajů a od střešního okna.</div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 24px; font-family: 'IBM Plex Mono', monospace; font-size: 14px; line-height: 20px">
+<div><div style="color: #5B6788">panely</div><div style="font-size: 22px; line-height: 30px">11 na výšku</div></div>
+<div><div style="color: #5B6788">řady od okapu</div><div style="font-size: 22px; line-height: 30px">3 · 3 · 5</div></div>
+<div><div style="color: #5B6788">panel</div><div style="font-size: 22px; line-height: 30px">1762 × 1134</div></div>
+<div><div style="color: #5B6788">výkon</div><div style="font-size: 22px; line-height: 30px">{{KWP}} kWp</div></div>
+</div>
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; line-height: 18px; color: #5B6788">Na ležato by se vešlo 13 panelů. Orientaci potvrdil technik 4. 11. Sklon 40° je odhad, ověřit na místě.</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1200,"height":760}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

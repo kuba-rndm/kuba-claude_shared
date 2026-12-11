@@ -1,0 +1,157 @@
+<title>Generativní skici</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday exploration for a designer, quiet and precise
+   IDEA a plotter's sample sheet: each card is one running program, like a lab specimen
+   PICTURE ten live canvases, each a working generative system
+   COLOUR night ground #0b0b0d, paper #f1efe9, ink #111, one pink #ff7ab6 and one cyan #7fe3ff as light
+   TYPE Inter Tight 700 for names + Inter for text
+   LAYOUT title across the top, cards in an even grid (3 columns laptop, 2 at 720px, 1 on phone) */
+:root{color-scheme:dark;--bg:#0b0b0d;--ink:#ecebe7;--mute:#9a9893;--line:#26262a;--card:#141417}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font:700 clamp(32px,5vw,52px)/1.05 "Inter Tight",Inter,sans-serif;letter-spacing:-.02em;margin:0 0 12px}
+.lead{color:var(--mute);max-width:62ch;margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:28px}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+.meta{padding:14px 16px 16px;display:grid;gap:6px}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+h2{font:700 19px/1.2 "Inter Tight",Inter,sans-serif;margin:0}
+.meta p{margin:0;font-size:14px;color:var(--mute)}
+.meta p b{color:var(--ink);font-weight:500}
+button{font:500 13px Inter,sans-serif;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:4px;padding:6px 10px;min-height:32px;cursor:pointer;white-space:nowrap}
+button:hover{border-color:var(--mute)}
+button:focus-visible{outline:2px solid #7fe3ff;outline-offset:2px}
+.foot{color:var(--mute);font-size:14px;margin-top:24px}
+</style>
+
+<div class="band"><div class="wrap">
+  <h1>Generativní skici</h1>
+  <p class="lead">Osmnáct programatických stylů, každý je malý běžící program. Tlačítko Jinak změní náhodné semínko. Kód je v repu, dá se převést do p5.js, After Effects výrazů nebo vyexportovat jako SVG a video.</p>
+  <div class="grid" id="grid"></div>
+  <p class="foot">Inspirace: matematické animace (oblouky na číselné ose, prvočísla v polárních souřadnicích). Všechno kreslí kód, žádný AI obrázek.</p>
+</div></div>
+
+<script>
+{
+const PAPER='#f1efe9',NIGHT='#0b0b0d',PINK='#ff7ab6',CYAN='#7fe3ff';
+const rng=s=>()=>(s=s*16807%2147483647)/2147483647;
+function makeNoise(r){const p=new Uint8Array(512);const b=[...Array(256).keys()];for(let i=255;i>0;i--){const j=Math.floor(r()*(i+1));[b[i],b[j]]=[b[j],b[i]]}for(let i=0;i<512;i++)p[i]=b[i&255];
+ const g=(h,x,y)=>((h&1)?x:-x)+((h&2)?y:-y);const f=t=>t*t*t*(t*(t*6-15)+10);
+ return(x,y)=>{const X=Math.floor(x)&255,Y=Math.floor(y)&255;x-=Math.floor(x);y-=Math.floor(y);const u=f(x),v=f(y);const a=p[X]+Y,c=p[X+1]+Y;
+  const l=(m,n,t)=>m+t*(n-m);return l(l(g(p[a],x,y),g(p[c],x-1,y),u),l(g(p[a+1],x,y-1),g(p[c+1],x-1,y-1),u),v)}}
+
+const S=[
+{n:'Oblouky na číselné ose',d:'Recamánova posloupnost: krok dozadu, když to jde, jinak dopředu; každý krok je půlkruh.',u:'datové a vědecké značky, motion intro, plakát',bg:NIGHT,
+ init(c){const a=[0],seen=new Set([0]);for(let n=1;n<90;n++){let x=a[n-1]-n;if(x<0||seen.has(x))x=a[n-1]+n;a.push(x);seen.add(x)}c.a=a;c.max=Math.max(...a)},
+ frame(x,W,H,t,c){x.fillStyle=NIGHT;x.fillRect(0,0,W,H);const k=Math.min(c.a.length-1,Math.floor((t*6)%(c.a.length+20)));let mx=1;for(let i=0;i<=k;i++)mx=Math.max(mx,c.a[i]);c.m=(c.m||mx)+(mx-(c.m||mx))*.08;const sc=(W*.9)/c.m,ox=W*.05,oy=H/2;
+  x.strokeStyle='#ffffff22';x.lineWidth=1;x.beginPath();x.moveTo(ox,oy);x.lineTo(W-ox,oy);x.stroke();
+  for(let i=1;i<=k;i++){const p=c.a[i-1],q=c.a[i];const m=(p+q)/2*sc+ox,r=Math.abs(q-p)/2*sc;const col=i/k;
+   x.strokeStyle=`rgba(${Math.round(127+128*col)},${Math.round(227-105*col)},${Math.round(255-73*col)},.85)`;x.lineWidth=1.2;x.beginPath();x.arc(m,oy,r,i%2?Math.PI:0,i%2?2*Math.PI:Math.PI);x.stroke()}
+  x.fillStyle='#fff';const q=c.a[k];x.beginPath();x.arc(q*sc+ox,oy,3,0,7);x.fill()}},
+{n:'Prvočísla v polárních souřadnicích',d:'Každé prvočíslo p je bod ve vzdálenosti p a úhlu p radiánů. Při oddálení se objeví spirály.',u:'tech a fintech, data storytelling, pozadí webu',bg:NIGHT,
+ init(c){const N=60000,sv=new Uint8Array(N);c.p=[];for(let i=2;i<N;i++){if(!sv[i]){c.p.push(i);for(let j=i*i;j<N;j+=i)sv[j]=1}}},
+ frame(x,W,H,t,c){x.fillStyle=NIGHT;x.fillRect(0,0,W,H);const z=Math.exp(3.6+((t*.3)%7.2));const sc=Math.min(W,H)*.47/z;
+  for(const p of c.p){if(p>z*1.05)break;const X=W/2+Math.cos(p)*p*sc,Y=H/2+Math.sin(p)*p*sc;const f=p/z;x.fillStyle=f<.5?CYAN:PINK;x.globalAlpha=.55+.45*(1-f);x.fillRect(X,Y,1.6,1.6)}x.globalAlpha=1}},
+{n:'Proudové pole',d:'Tisíce částic tečou po směrech, které určuje Perlinův šum; stopy se pomalu vrství.',u:'organické značky, textil, pohyb na pozadí, abstraktní key visual',bg:PAPER,trail:true,
+ init(c,W,H,r){c.no=makeNoise(r);c.pt=Array.from({length:900},()=>[r()*W,r()*H]);c.clear=true},
+ frame(x,W,H,t,c){if(c.clear){x.fillStyle=PAPER;x.fillRect(0,0,W,H);c.clear=false}if(Math.floor(t*60)%2===0){x.fillStyle='rgba(241,239,233,.09)';x.fillRect(0,0,W,H)}x.strokeStyle='rgba(17,17,17,.5)';x.lineWidth=.8;
+  for(const p of c.pt){const a=c.no(p[0]*.004,p[1]*.004+t*.02)*Math.PI*3;const nx=p[0]+Math.cos(a)*1.6,ny=p[1]+Math.sin(a)*1.6;x.beginPath();x.moveTo(p[0],p[1]);x.lineTo(nx,ny);x.stroke();p[0]=nx;p[1]=ny;if(nx<0||nx>W||ny<0||ny>H||Math.random()<.004){p[0]=Math.random()*W;p[1]=Math.random()*H}}}},
+{n:'Fylotaxe',d:'Body rozmístěné po zlatém úhlu 137,5°, jako semena slunečnice. Jeden parametr navíc a vzor se rozpadne.',u:'přírodní a food značky, logo systém, obal',bg:NIGHT,
+ init(c,W,H,r){c.off=(r()-.5)*.6},
+ frame(x,W,H,t,c){x.fillStyle=NIGHT;x.fillRect(0,0,W,H);const N=Math.floor(1400*(.5+.5*Math.sin(t*.4-1.57)))+40;const ang=(137.508+c.off*Math.sin(t*.15))*Math.PI/180;const k=Math.min(W,H)*.46/Math.sqrt(1440);
+  for(let i=0;i<N;i++){const r=k*Math.sqrt(i),a=i*ang;const s=1+2.4*(i/1440);x.fillStyle=i%13===0?PINK:'#f1efe9';x.beginPath();x.arc(W/2+Math.cos(a)*r,H/2+Math.sin(a)*r,s,0,7);x.fill()}}},
+{n:'Truchetovy dlaždice',d:'Čtverce se dvěma čtvrtkruhy; náhodné otočení skládá nekonečné bludiště. Dlaždice se postupně překlápějí.',u:'pattern pro obaly a identitu, generativní logo, web',bg:PAPER,
+ init(c,W,H,r){c.n=10;c.g=Array.from({length:c.n*c.n},()=>({o:r()<.5?0:1,a:0}))},
+ frame(x,W,H,t,c){x.fillStyle=PAPER;x.fillRect(0,0,W,H);const n=c.n,s=W/n;if(Math.random()<.25){const q=c.g[Math.floor(Math.random()*c.g.length)];q.o^=1}
+  x.strokeStyle='#111';x.lineWidth=s*.16;x.lineCap='butt';
+  c.g.forEach((q,i)=>{q.a+=((q.o?Math.PI/2:0)-q.a)*.12;const gx=(i%n)*s,gy=Math.floor(i/n)*s;x.save();x.translate(gx+s/2,gy+s/2);x.rotate(q.a);x.beginPath();x.arc(-s/2,-s/2,s/2,0,Math.PI/2);x.stroke();x.beginPath();x.arc(s/2,s/2,s/2,Math.PI,Math.PI*1.5);x.stroke();x.restore()})}},
+{n:'Rastrová vlna',d:'Mřížka teček, velikost určuje vlna ze dvou zdrojů a šum. Klasický halftone, ale živý.',u:'tisk a riso, sportovní a hudební značky, animované posty',bg:PAPER,
+ init(c,W,H,r){c.no=makeNoise(r);c.c=[[r()*W,r()*H],[r()*W,r()*H]]},
+ frame(x,W,H,t,c){x.fillStyle=PAPER;x.fillRect(0,0,W,H);const st=Math.max(10,W/34);x.fillStyle='#111';
+  for(let gx=st/2;gx<W;gx+=st)for(let gy=st/2;gy<H;gy+=st){let v=0;for(const q of c.c){const d=Math.hypot(gx-q[0],gy-q[1]);v+=Math.sin(d*.045-t*2)}v=v/2*.6+c.no(gx*.01,gy*.01+t*.1)*.8;const rr=Math.max(0,(v+1)/2)*st*.55;x.beginPath();x.arc(gx,gy,rr,0,7);x.fill()}}},
+{n:'Vrstevnice',d:'Mapové vrstevnice z šumového terénu (marching squares). Terén se pomalu přelévá.',u:'outdoor a turistika, architektura, data, obal',bg:NIGHT,
+ init(c,W,H,r){c.no=makeNoise(r)},
+ frame(x,W,H,t,c){x.fillStyle=NIGHT;x.fillRect(0,0,W,H);const st=Math.max(6,W/70),nx=Math.ceil(W/st)+1,ny=Math.ceil(H/st)+1,v=new Float32Array(nx*ny);
+  for(let i=0;i<nx;i++)for(let j=0;j<ny;j++)v[i+j*nx]=c.no(i*st*.006+t*.03,j*st*.006)+.5*c.no(i*st*.015,j*st*.015-t*.02);
+  for(let L=0;L<12;L++){const lv=-.9+L*.15;x.strokeStyle=L%4===0?CYAN:'rgba(236,235,231,.55)';x.lineWidth=L%4===0?1.4:.8;x.beginPath();
+   for(let i=0;i<nx-1;i++)for(let j=0;j<ny-1;j++){const a=v[i+j*nx],b=v[i+1+j*nx],cc=v[i+1+(j+1)*nx],d=v[i+(j+1)*nx];const p=[];const X=i*st,Y=j*st;
+    const e=(p1,p2,x1,y1,x2,y2)=>{if((p1<lv)!==(p2<lv)){const k=(lv-p1)/(p2-p1);p.push([x1+(x2-x1)*k,y1+(y2-y1)*k])}};
+    e(a,b,X,Y,X+st,Y);e(b,cc,X+st,Y,X+st,Y+st);e(cc,d,X+st,Y+st,X,Y+st);e(d,a,X,Y+st,X,Y);if(p.length>=2){x.moveTo(p[0][0],p[0][1]);x.lineTo(p[1][0],p[1][1])}if(p.length===4){x.moveTo(p[2][0],p[2][1]);x.lineTo(p[3][0],p[3][1])}}
+   x.stroke()}}},
+{n:'Moaré',d:'Dvě sady soustředných kruhů, které se míjejí. Interferenční vzor vzniká mezi nimi, ne v nich.',u:'optická a módní značky, plakát, pohyb na displeji',bg:PAPER,
+ init(c,W,H,r){c.ph=r()*6},
+ frame(x,W,H,t,c){x.fillStyle=PAPER;x.fillRect(0,0,W,H);x.strokeStyle='#111';x.lineWidth=Math.max(1.2,W/260);const R=Math.hypot(W,H),gap=Math.max(5,W/70);
+  const cs=[[W/2+Math.cos(t*.3+c.ph)*W*.16,H/2+Math.sin(t*.4)*H*.12],[W/2-Math.cos(t*.25)*W*.16,H/2-Math.sin(t*.35+c.ph)*H*.12]];
+  for(const q of cs){x.beginPath();for(let r=gap;r<R;r+=gap){x.moveTo(q[0]+r,q[1]);x.arc(q[0],q[1],r,0,7)}x.stroke()}}},
+{n:'Podivný atraktor',d:'Cliffordův atraktor: dvě rovnice opakované statisícekrát; body se shluknou do mlhy. Parametry pomalu driftují.',u:'luxus, kosmetika, hudba, abstraktní key visual a video',bg:NIGHT,
+ init(c,W,H,r){c.k=[-1.4-r()*.4,1.6+r()*.2,1+r()*.2,.7+r()*.2];c.p=[.1,.1];c.clear=true},
+ frame(x,W,H,t,c){if(c.clear||Math.floor(t*10)%140===0){x.fillStyle=NIGHT;x.fillRect(0,0,W,H);c.clear=false}x.fillStyle='rgba(11,11,13,.06)';x.fillRect(0,0,W,H);
+  const [a,b,cc,d]=c.k.map((v,i)=>v+Math.sin(t*.07+i)*.05);let [px,py]=c.p;x.globalCompositeOperation='lighter';x.fillStyle='rgba(255,122,182,.12)';const s=Math.min(W,H)/5.2;
+  for(let i=0;i<9000;i++){const nx=Math.sin(a*py)+cc*Math.cos(a*px),ny=Math.sin(b*px)+d*Math.cos(b*py);px=nx;py=ny;x.fillRect(W/2+px*s,H/2+py*s,1,1)}
+  x.globalCompositeOperation='source-over';c.p=[px,py]}},
+{n:'Shluky',d:'Kruhy rostou, dokud se nedotknou souseda (circle packing). Velikost řídí vzdálenost od středu.',u:'komunitní a sociální značky, buňky, bubliny, obal, pattern',bg:NIGHT,
+ init(c,W,H,r){c.r=r;c.cs=[];c.clear=true},
+ frame(x,W,H,t,c){if(c.cs.length>900||c.clear){c.cs=[];c.clear=false}for(let k=0;k<12;k++){const px=c.r()*W,py=c.r()*H;if(!c.cs.some(q=>Math.hypot(q.x-px,q.y-py)<q.r+2))c.cs.push({x:px,y:py,r:.5,g:true})}
+  const mr=Math.min(W,H)*(.02+.06*Math.hypot(0,0));x.fillStyle=NIGHT;x.fillRect(0,0,W,H);
+  for(const q of c.cs){if(q.g){const lim=4+Math.min(W,H)*.09*(1-Math.min(1,Math.hypot(q.x-W/2,q.y-H/2)/(W*.55)));q.r+=.6;if(q.r>lim||q.x-q.r<0||q.x+q.r>W||q.y-q.r<0||q.y+q.r>H)q.g=false;else for(const o of c.cs){if(o!==q&&Math.hypot(o.x-q.x,o.y-q.y)<o.r+q.r+1.5){q.g=false;break}}}
+   x.strokeStyle=q.g?CYAN:'rgba(236,235,231,.8)';x.lineWidth=1;x.beginPath();x.arc(q.x,q.y,q.r,0,7);x.stroke()}}},
+{n:'1bitový rastr',d:'Měkký světelný přechod převedený na dvě barvy uspořádaným ditheringem (Bayerova matice 8 × 8). Pixely jsou vidět záměrně.',u:'retro tech a herní značky, riso a sítotisk, zin, displej',bg:PAPER,
+ init(c,W,H,r){const b=[[0,32,8,40,2,34,10,42],[48,16,56,24,50,18,58,26],[12,44,4,36,14,46,6,38],[60,28,52,20,62,30,54,22],[3,35,11,43,1,33,9,41],[51,19,59,27,49,17,57,25],[15,47,7,39,13,45,5,37],[63,31,55,23,61,29,53,21]];c.b=b;c.no=makeNoise(r)},
+ frame(x,W,H,t,c){const px=Math.max(3,Math.round(W/110));x.fillStyle=PAPER;x.fillRect(0,0,W,H);x.fillStyle='#111';const cx=W/2+Math.cos(t*.5)*W*.22,cy=H/2+Math.sin(t*.7)*H*.18;
+  for(let i=0,gx=0;gx<W;gx+=px,i++)for(let j=0,gy=0;gy<H;gy+=px,j++){const d=Math.hypot(gx-cx,gy-cy)/(W*.6);const v=Math.min(1,Math.max(0,d+c.no(gx*.008,gy*.008+t*.05)*.35));if(v*64>c.b[j%8][i%8])x.fillRect(gx,gy,px,px)}}},
+{n:'Spirograf',d:'Kolečko s tužkou se odvaluje uvnitř většího kola (hypotrochoida). Poměr zubů určuje, jestli vznikne květ, nebo hvězda.',u:'hravé a dětské značky, ražba, ornament, linkový motion',bg:NIGHT,
+ init(c,W,H,r){const g=(a,b)=>b?g(b,a%b):a;c.R=60+Math.floor(r()*40);c.rr=11+Math.floor(r()*40);if(c.rr>=c.R)c.rr=c.R-7;c.dd=c.rr*(.5+r()*.9);c.loops=c.rr/g(c.R,c.rr);c.col=r()<.5?PINK:CYAN},
+ frame(x,W,H,t,c){x.fillStyle=NIGHT;x.fillRect(0,0,W,H);const tot=c.loops*Math.PI*2,T=Math.min(tot,(t*3)%(tot+6));const k=Math.min(W,H)*.46/(c.R-c.rr+c.dd);x.strokeStyle=c.col;x.lineWidth=1;x.beginPath();
+  for(let a=0;a<=T;a+=.03){const X=W/2+k*((c.R-c.rr)*Math.cos(a)+c.dd*Math.cos((c.R-c.rr)/c.rr*a)),Y=H/2+k*((c.R-c.rr)*Math.sin(a)-c.dd*Math.sin((c.R-c.rr)/c.rr*a));a?x.lineTo(X,Y):x.moveTo(X,Y)}x.stroke()}},
+{n:'Juliova množina',d:'Fraktál: pro každý bod se opakuje z² + c; barva podle toho, jak rychle uteče. Parametr c obíhá a tvar se mění.',u:'vědecké a tech značky, hudba, video, textil',bg:NIGHT,
+ init(c,W,H,r){c.ph=r()*6;c.off=document.createElement('canvas')},
+ frame(x,W,H,t,c){const w=Math.max(80,Math.floor(W/3)),h=Math.max(80,Math.floor(H/3));const o=c.off;if(o.width!==w){o.width=w;o.height=h}const ox=o.getContext('2d'),im=ox.createImageData(w,h),d=im.data;
+  const a=c.ph+t*.12,cr=.7885*Math.cos(a),ci=.7885*Math.sin(a);
+  for(let j=0;j<h;j++)for(let i=0;i<w;i++){let zr=(i/w-.5)*3.2,zi=(j/h-.5)*3.2,n=0;for(;n<48&&zr*zr+zi*zi<4;n++){const q=zr*zr-zi*zi+cr;zi=2*zr*zi+ci;zr=q}const v=n>=48?0:Math.pow(n/48,.75),k=4*(i+j*w);const P=[[11,11,13],[127,227,255],[255,122,182],[255,255,255]];const q=Math.min(2.999,v*3),b0=Math.floor(q),f=q-b0;
+   for(let ch=0;ch<3;ch++)d[k+ch]=Math.round(P[b0][ch]+(P[b0+1][ch]-P[b0][ch])*f);d[k+3]=255}
+  ox.putImageData(im,0,0);x.imageSmoothingEnabled=true;x.drawImage(o,0,0,W,H)}},
+{n:'Fraktální strom',d:'Větev se rozdělí na dvě menší a to celé znovu, desetkrát. Úhel se pomalu houpe jako ve větru.',u:'příroda, vzdělávání, rodinné a růstové značky, ilustrace systému',bg:PAPER,
+ init(c,W,H,r){c.sp=.35+r()*.25;c.sh=.66+r()*.08},
+ frame(x,W,H,t,c){x.fillStyle=PAPER;x.fillRect(0,0,W,H);x.strokeStyle='#111';x.lineCap='round';const sw=Math.sin(t*.8)*.12;
+  const br=(X,Y,L,A,dpt)=>{if(dpt>10)return;const X2=X+Math.cos(A)*L,Y2=Y+Math.sin(A)*L;x.lineWidth=Math.max(.5,(11-dpt)*.9);x.beginPath();x.moveTo(X,Y);x.lineTo(X2,Y2);x.stroke();br(X2,Y2,L*c.sh,A-c.sp+sw,dpt+1);br(X2,Y2,L*c.sh,A+c.sp+sw*.6,dpt+1)};
+  br(W/2,H*.96,H*.24,-Math.PI/2,0)}},
+{n:'ASCII pole',d:'Šumové pole převedené na znaky podle hustoty, od tečky po @. Abstraktní, bez obrázku pod tím.',u:'tech a developer značky, hudba, zin, terminálová estetika',bg:NIGHT,
+ init(c,W,H,r){c.no=makeNoise(r)},
+ frame(x,W,H,t,c){x.fillStyle=NIGHT;x.fillRect(0,0,W,H);const cs=Math.max(9,Math.round(W/42)),ch=' .,:;-=+*%#@';x.font=`500 ${cs}px ui-monospace,Menlo,monospace`;x.textBaseline='top';x.fillStyle='#ecebe7';
+  for(let gy=0;gy<H;gy+=cs)for(let gx=0;gx<W;gx+=cs*.62){const v=c.no(gx*.006,gy*.006+t*.12)+.5*c.no(gx*.02-t*.1,gy*.02);const k=Math.max(0,Math.min(ch.length-1,Math.floor((v+.9)/1.8*ch.length)));x.fillText(ch[k],gx,gy)}}},
+{n:'Barevný dithering',d:'Stejný šum jako u ASCII, ale převedený na čtyři ploché barvy Bayerovým ditheringem. Přechody vznikají jen z bodů.',u:'hudba, móda, kultura, plakát, riso ve čtyřech barvách',bg:PAPER,
+ init(c,W,H,r){c.b=[[0,8,2,10],[12,4,14,6],[3,11,1,9],[15,7,13,5]];c.no=makeNoise(r);c.pal=['#0b0b0d','#2b3cff',PINK,'#f1efe9']},
+ frame(x,W,H,t,c){const px=Math.max(3,Math.round(W/120));for(let i=0,gx=0;gx<W;gx+=px,i++)for(let j=0,gy=0;gy<H;gy+=px,j++){const v=Math.min(.999,Math.max(0,(c.no(gx*.005+t*.05,gy*.005)+.6*c.no(gx*.013,gy*.013-t*.08)+.9)/1.8));const lv=v*3,base=Math.floor(lv),fr=lv-base;const k=fr*16>c.b[j%4][i%4]?base+1:base;x.fillStyle=c.pal[Math.min(3,k)];x.fillRect(gx,gy,px,px)}}},
+{n:'Bublinky',d:'Metaballs: neviditelné koule s polem, které se sčítá; kde pole překročí práh, vznikne tvar, který se slévá a dělí jako rtuť.',u:'hravé a tekuté značky, nápoje, kosmetika, UI motion, loading',bg:NIGHT,
+ init(c,W,H,r){c.b=Array.from({length:7},()=>({x:r(),y:r(),vx:(r()-.5)*.25,vy:(r()-.5)*.25,r:.05+r()*.05}));c.off=document.createElement('canvas')},
+ frame(x,W,H,t,c){const w=Math.max(90,Math.floor(W/3)),h=Math.max(90,Math.floor(H/3));const o=c.off;if(o.width!==w){o.width=w;o.height=h}const ox=o.getContext('2d'),im=ox.createImageData(w,h),d=im.data;
+  for(const b of c.b){b.x+=b.vx*.016;b.y+=b.vy*.016;if(b.x<.1||b.x>.9)b.vx*=-1;if(b.y<.1||b.y>.9)b.vy*=-1}
+  for(let j=0;j<h;j++)for(let i=0;i<w;i++){let f=0;const u=i/w,v=j/h;for(const b of c.b){const dx=u-b.x,dy=v-b.y;f+=b.r*b.r/(dx*dx+dy*dy+1e-6)}const k=4*(i+j*w);
+   if(f>1){const e=Math.min(1,(f-1)*1.5);d[k]=Math.round(255-(255-127)*e*.4);d[k+1]=Math.round(122+105*e);d[k+2]=Math.round(182+73*e)}else{const g=f>.8?(f-.8)*5:0;d[k]=11+40*g;d[k+1]=11+40*g;d[k+2]=13+50*g}d[k+3]=255}
+  ox.putImageData(im,0,0);x.imageSmoothingEnabled=true;x.drawImage(o,0,0,W,H)}},
+{n:'Harmonograf',d:'Dvě tlumená kyvadla kreslí jednu čáru; malý rozdíl frekvencí dá složitou smyčku.',u:'elegantní a klidné značky, ex libris, ražba, linkový motion',bg:PAPER,
+ init(c,W,H,r){c.f=[2+r()*.02,3+r()*.02,3+r()*.02,2+r()*.02];c.ph=[r()*6,r()*6,r()*6,r()*6]},
+ frame(x,W,H,t,c){x.fillStyle=PAPER;x.fillRect(0,0,W,H);const T=((t*14)%700)+220,A=Math.min(W,H)*.22;x.strokeStyle='#111';x.lineWidth=.7;x.beginPath();
+  for(let s=0;s<T;s+=.05){const dm=Math.exp(-s*.0035);const X=W/2+A*dm*(Math.sin(c.f[0]*s*.1+c.ph[0])+Math.sin(c.f[1]*s*.1+c.ph[1])*.6),Y=H/2+A*dm*(Math.sin(c.f[2]*s*.1+c.ph[2])+Math.sin(c.f[3]*s*.1+c.ph[3])*.6);s?x.lineTo(X,Y):x.moveTo(X,Y)}x.stroke()}}
+];
+
+const grid=document.getElementById('grid');
+const cards=[...grid.children];
+cards.forEach((el,i)=>{el.querySelector('h2').textContent=S[i].n;el.querySelector('.d').textContent=S[i].d;el.querySelector('.u span').textContent=S[i].u});
+
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ if(reduce){for(let k=0;k<(s.trail?200:1);k++){o.t+=s.trail?.05:4;s.frame(x,W,H,o.t,o.c)}}}
+st.forEach((o,i)=>setup(i));
+grid.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;st[i].seed=Math.floor(Math.random()*2e9)+1;setup(i)});
+let last=performance.now();
+function loop(now){const dt=Math.min(.05,(now-last)/1000);last=now;if(!reduce)st.forEach((o,i)=>{if(!o.vis||!o.x)return;o.t+=dt;try{S[i].frame(o.x,o.W,o.H,o.t,o.c)}catch(err){o.vis=false}});requestAnimationFrame(loop)}
+requestAnimationFrame(loop);
+}
+</script>

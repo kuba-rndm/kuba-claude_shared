@@ -1,0 +1,16 @@
+name: Posudek repa
+description: Pro pokročilé. Co děláš jinak a líp, co tu chybí, co si od tebe může autor vzít.
+title: "Posudek: "
+labels: ["posudek"]
+body:
+  - type: textarea
+    id: posudek
+    attributes:
+      label: Posudek
+      description: Vlož posudek, který ti připravil Claude (zpetna-vazba/*-posudek.md), nebo piš sám. Ideálně s oddílem „Co si od nás může Kuba vzít“.
+    validations:
+      required: true
+  - type: textarea
+    id: slova
+    attributes:
+      label: Pár vět od tebe

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jak spolu budeme pracovat</title>
+<link rel="stylesheet" href="dotaznik.css">
+<link rel="stylesheet" href="vzhled/zvyraznovac.css">
+<link rel="stylesheet" href="vzhled/cisty.css">
+<link rel="stylesheet" href="vzhled/vykres.css">
+<link rel="stylesheet" href="vzhled/vychozi.css">
+<style>
+  /* mini mock-ups shown under the options */
+  .mk { display: flex; flex-direction: column; gap: 6px; font-size: 14px; }
+  .bub { background: #fff; border-radius: 10px 10px 10px 3px; padding: 6px 10px; max-width: 520px; box-shadow: 0 0 0 1px #e3e3e3; }
+  .bub b { font-weight: 700; }
+  .docm { display: flex; gap: 10px; align-items: center; background: #fff; border-radius: 8px; padding: 8px 10px; box-shadow: 0 0 0 1px #e3e3e3; max-width: 520px; }
+  .docm i { width: 26px; height: 32px; border: 1.5px solid #888; border-radius: 2px; flex: none; background: repeating-linear-gradient(#fff 0 6px, #ccc 6px 7px); background-clip: content-box; padding: 6px 4px; }
+  .btns { display: flex; gap: 6px; margin-top: 6px; flex-wrap: wrap; }
+  .btns span { border: 1px solid #bbb; border-radius: 6px; padding: 2px 9px; background: #fff; }
+  .btns span:first-child { background: #111; color: #fff; border-color: #111; }
+  .tl { display: flex; align-items: center; gap: 6px; height: 26px; font-size: 13px; }
+  .tl .s { width: 12px; height: 12px; border-radius: 50%; background: #111; flex: none; }
+  .tl .s.o { background: #fff; box-shadow: inset 0 0 0 1.5px #111; }
+  .tl .s.r { background: #fff; box-shadow: inset 0 0 0 2px #c8372d; }
+  .tl .ln { flex: 1; height: 2px; background: #111; max-width: 120px; }
+  .vs { display: flex; gap: 6px; }
+  .vs span { width: 64px; height: 44px; background: #fff; box-shadow: 0 0 0 1px #ddd; border-radius: 4px; display: grid; place-items: center; font-weight: 700; }
+  .vs span.on { box-shadow: 0 0 0 2px #111; }
+  .kitpv { position: absolute; inset: 0; overflow: hidden; }
+  .kitpv > div { zoom: .4; padding: 30px 34px; width: 1000px; min-height: 100%; }
+  .kitbig { padding: clamp(24px, 5vw, 56px); min-height: 100%; }
+  .demo { display: grid; gap: 24px; max-width: 980px; }
+  .demo .row2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+  .bars { display: grid; grid-template-columns: max-content 1fr max-content; gap: 7px 10px; align-items: center; font-size: 13px; margin-top: 12px; }
+  .bars .tr { height: 10px; background: rgba(0,0,0,.07); }
+  .bars .tr i { display: block; height: 100%; }
+  .own2 { position: absolute; inset: 0; padding: 12px 14px; display: flex; flex-direction: column; gap: 7px; font-size: 13px; background: #fafafa; }
+  .own2.rt { flex-direction: row; gap: 10px; align-items: center; justify-content: center; }
+  .own2 figure { margin: 0; flex: 1; display: flex; flex-direction: column; gap: 6px; }
+  .own2 figure div { height: 104px; border-radius: 6px; box-shadow: 0 0 0 1px #ddd; display: grid; place-items: center; font-size: 40px; }
+  .own2 figure p { margin: 0; display: grid; grid-template-columns: repeat(3,1fr); gap: 3px; }
+  .own2 figure p span { border: 1px solid #ddd; border-radius: 4px; text-align: center; padding: 2px 0; background: #fff; }
+  .own2 figure p span.on { background: #111; color: #fff; border-color: #111; }
+  .own { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; font: 700 26px/1.15 Inter, sans-serif; background: repeating-linear-gradient(45deg, #f4f3ef 0 14px, #fff 14px 28px); }
+</style>
+</head>
+<body>
+<div class="app" id="app"></div>
+<script type="application/json" id="odpovedi"></script>
+<script>
+{
+  const demo = full => `<div class="demo">
+    <h1 class="k-title">Web <span class="k-mark">spustíme</span> v pátek<span class="k-dot"></span></h1>
+    <p class="k-lead">Chybí ještě <span class="k-hl">3 texty</span>. Největší riziko je schválení na poslední chvíli.</p>
+    <div class="k-tiles"><div class="k-tile main"><span class="k-num">80 %</span><span class="k-label">hotovo</span></div>
+      <div class="k-tile"><span class="k-num">12</span><span class="k-label">stránek</span></div>
+      <div class="k-tile"><span class="k-num">5</span><span class="k-label">dní do spuštění</span></div></div>
+    ${full ? `<div class="row2"><div class="k-card"><h2 class="k-section">Co zbývá</h2><div class="bars">
+      <span>Texty</span><span class="tr"><i style="width:80%;background:var(--accent,var(--c1))"></i></span><b>3</b>
+      <span>Fotky</span><span class="tr"><i style="width:55%;background:var(--c3)"></i></span><b>2</b>
+      <span>Testy</span><span class="tr"><i style="width:45%;background:var(--c4)"></i></span><b>2</b>
+      <span>Opravy</span><span class="tr"><i style="width:35%;background:var(--c2)"></i></span><b>1</b></div></div>
+      <div class="k-card"><h2 class="k-section">Další krok</h2><p style="margin:12px 0 0">Poslat texty ke schválení dnes; pak zbývají jen <span class="k-hl">2 dny práce</span>.</p></div></div>` : ``}</div>`;
+  const kit = (id, label, popis) => ({ label, popis, kod: id,
+    ukazka: `<div class="kitpv"><div data-kit="${id}">${demo(false)}</div></div>`,
+    velka: `<div class="kitbig" data-kit="${id}">${demo(true)}</div>` });
+
+  window.DOTAZNIK = {
+    pokyn: "Potvrď mi v chatu 3 až 5 řádky, jak se podle toho budeš chovat, a pokračuj v onboardingu (ONBOARDING.md, krok 3).",
+    id: "jak-pracovat", nazev: "Jak spolu budeme pracovat", uvod: "asi 3 minuty",
+    konec: "Tvoje odpovědi",
+    dalsi: { url: "vlastni-vzhled.html", label: "Chceš vlastní vzhled? Dotazník na 10 minut" },
+    karty: [
+      { id: "chat", kind: "Chat a dokumenty", kratce: "Chat, nebo dokument", nadpis: "Kolik toho řešit v chatu a kolik v dokumentech?",
+        co: "Shrnutí po kusu práce dostaneš v chatu vždycky. Jde o to, kam patří delší věci.", tip: 1, typ: "volba",
+        moznosti: [
+          { label: "Hodně dokumentů", popis: "V chatu jen shrnutí, otázky a odkaz; všechno, k čemu se vrátíme, má svůj dokument.",
+            ukazka: `<div class="mk"><div class="bub"><b>Hotovo:</b> plán kampaně, 4 kroky. Otevřené: rozpočet.</div><div class="docm"><i></i>Plán kampaně (dokument)</div><div class="docm"><i></i>Zápis ze schůzky</div></div>` },
+          { label: "Dokument jen u složitějších věcí", popis: "Delší rozbor klidně v chatu; dokument, když má víc částí, budeš ho komentovat nebo sdílet.",
+            ukazka: `<div class="mk"><div class="bub"><b>Tři cesty:</b> 1. přes šablonu, 1 den · 2. vlastní řešení, 3 dny · 3. kombinace</div><div class="bub">Nabídka má 5 částí a budeš ji komentovat, takže:</div><div class="docm"><i></i>Nabídka pro klienta</div></div>` },
+          { label: "Maximum v chatu", popis: "Dokument jen když o něj řekneš nebo to jinak nejde (sdílení, komentáře, tisk).",
+            ukazka: `<div class="mk"><div class="bub">Celý text nabídky, varianty a poznámky tady v chatu, jedno pod druhým…</div></div>` } ] },
+      { id: "formaty", kind: "Výstupy", kratce: "Formáty, které chci používat", nadpis: "V čem ti mám dávat výstupy?", typ: "vice",
+        co: "Claude pak sám zvolí podle druhu práce.",
+        moznosti: [
+          { label: "Claude Doc", popis: "Texty, plány, rešerše, zápisy. Komentuješ přímo v textu.",
+            ukazka: `<div class="mk"><div class="docm"><i></i><span>Plán spuštění <span style="background:#f6c431;padding:0 4px;border-radius:3px;font-size:12px">komentář: termín posunout?</span></span></div></div>` },
+          { label: "Stránka (artefakt)", popis: "Přehledy, srovnání, dashboardy, které si otevřeš jako web.",
+            ukazka: `<div class="mk"><div class="vs"><span class="on">12</span><span>3</span><span>85 %</span></div></div>` },
+          { label: "Malá appka", popis: "Nástroj na opakované použití: úkoly, kalkulačka, dotazník jako tenhle.",
+            ukazka: `<div class="mk"><div class="btns"><span>+ úkol</span><span>dnes</span><span>tento týden</span></div></div>` },
+          { label: "Design plátno", popis: "Vizuály a návrhy, které budeme iterovat a komentovat po částech.",
+            ukazka: `<div class="mk"><div class="vs"><span>A</span><span class="on">B</span><span>C</span><span>D</span></div></div>` },
+          { label: "Soubory v gitu", popis: "Poznámky a podklady, které má Claude příště znovu přečíst.",
+            ukazka: `<div class="mk"><code>projekty/klient-x/LOG.md</code></div>` },
+          { label: "Jen chat", popis: "Rychlé věci, které nikam nepatří.",
+            ukazka: `<div class="mk"><div class="bub">Hotovo, opraveno na dvou místech.</div></div>` } ] },
+      { id: "otazky", kind: "Otázky", kratce: "Jak se ptát", nadpis: "Jak se tě mám ptát?", typ: "vice",
+        co: "Claude zvolí podle toho, kolik rozhodnutí čeká a jak velká jsou.",
+        moznosti: [
+          { label: "Textem v chatu", popis: "Otázka a doporučení, odpovíš vlastními slovy.",
+            ukazka: `<div class="mk"><div class="bub">Nabídka na 2, nebo 3 varianty? Doporučuju 3, protože klient chtěl srovnání.</div></div>` },
+          { label: "Klikací otázka", popis: "Pár voleb, moje doporučení první, vlastní odpověď jde vždycky.",
+            ukazka: `<div class="mk"><div class="bub">Kolik variant nabídky?<div class="btns"><span>3 (doporučuju)</span><span>2</span><span>jinak</span></div></div></div>` },
+          { label: "Dotazník", popis: "Víc rozhodnutí naráz, u každé volby ukázka. Jako tenhle.",
+            ukazka: `<div class="mk"><div class="tl"><span class="s"></span><span class="ln"></span><span class="s o"></span><span class="ln"></span><span class="s o"></span><span class="ln"></span><span class="s o"></span> karta po kartě</div></div>` },
+          { label: "Karta ke schválení", popis: "Hotová věc s náhledem a tlačítky Schválit, Upravit, Zamítnout.",
+            ukazka: `<div class="mk"><div class="bub"><b>Mail klientovi, verze 2</b><div class="btns"><span>Schválit</span><span>Upravit</span><span>Zamítnout</span></div></div></div>` } ] },
+      { id: "priority", kind: "Priority", kratce: "Co je nejdůležitější", nadpis: "Co je pro tebe nejdůležitější?", typ: "poradi",
+        moznosti: [
+          { label: "Hotové napoprvé", popis: "Claude si výstup sám zkontroluje a ukáže až hotový, i když to trvá déle." },
+          { label: "Rychlost", popis: "Radši rychlá syrová verze hned a ladit potom." },
+          { label: "Vidět víc možností", popis: "Varianty vedle sebe, vybírám já." },
+          { label: "Kontrola nad kroky", popis: "Vím, co se děje, a do práce vstupuju." },
+          { label: "Šetřit limity", popis: "Méně tokenů a menší modely, kde to jde." },
+          { label: "Neruš mě", popis: "Co jde rozhodnout bez tebe, rozhodne Claude a řekne to jednou větou." } ] },
+      { id: "rytmus", kind: "Rytmus", kratce: "Rytmus práce", nadpis: "Jak často chceš do práce vstupovat?", tip: 2, typ: "volba",
+        moznosti: [
+          { label: "Velké kusy", popis: "Zadáš, Claude udělá celé, zkontroluje a ukáže hotové.",
+            ukazka: `<div class="tl"><span class="s"></span><span class="ln" style="max-width:240px"></span><span class="s"></span> ✓ na konci</div>` },
+          { label: "Po krocích", popis: "Po každém kroku krátká kontrola, než se jede dál.",
+            ukazka: `<div class="tl"><span class="s"></span><span class="ln"></span>✓<span class="s o"></span><span class="ln"></span>✓<span class="s o"></span><span class="ln"></span>✓<span class="s"></span></div>` },
+          { label: "Podle rizika", popis: "Drobnosti sám; u věcí, které jdou ven, a u velkých rozhodnutí se zastaví.",
+            ukazka: `<div class="tl"><span class="s"></span><span class="ln"></span><span class="ln"></span><span class="s r"></span><span style="color:#c8372d">zeptá se</span><span class="ln"></span><span class="s"></span></div>` } ] },
+      { id: "delka", kind: "Odpovědi", kratce: "Délka odpovědí", nadpis: "Jak dlouhé mají být odpovědi v chatu?", tip: 1, typ: "volba",
+        moznosti: [
+          { label: "Telegraficky", popis: "Pár řádků, výsledek první.",
+            ukazka: `<div class="mk"><div class="bub">Hotovo. 3 směry v plátně. Který?</div></div>` },
+          { label: "Krátce se strukturou", popis: "Kolem 5 řádků, odrážky, rozhodnutí jako otázka.",
+            ukazka: `<div class="mk"><div class="bub"><b>Hotovo:</b> 3 směry v plátně<br>· A klidný, B odvážný, C hravý<br><b>Můj tip:</b> B, sedí k briefu. Který?</div></div>` },
+          { label: "Podrobně", popis: "S důvody a souvislostmi, víc čtení.",
+            ukazka: `<div class="mk"><div class="bub">Připravil jsem tři směry. První stojí na klidné typografii, protože klient v briefu zmínil, že jeho zákazníci jsou starší a…</div></div>` } ] },
+      { id: "varianty", kind: "Návrhy", kratce: "Návrhy a varianty", nadpis: "Kolik návrhů chceš vidět?", tip: 2, typ: "volba",
+        moznosti: [
+          { label: "Jednu nejlepší", popis: "Claude vybere a řekne proč.", ukazka: `<div class="vs"><span class="on">A</span></div>` },
+          { label: "3 až 5 vedle sebe", popis: "Skoro hotové varianty, vybíráš ty.", ukazka: `<div class="vs"><span>A</span><span class="on">B</span><span>C</span><span>D</span></div>` },
+          { label: "Podle fáze", popis: "Při hledání víc a syrově, při dodání jedna doladěná.", ukazka: `<div class="vs"><span>a</span><span>b</span><span>c</span><span style="box-shadow:none">→</span><span class="on">B</span></div>` } ] },
+      { id: "vzhled", kind: "Vzhled", kratce: "Vzhled stránek", nadpis: "Jak mají vypadat stránky, které ti Claude dělá?", typ: "volba", dlazdice: true,
+        co: "Dashboardy, přehledy, nástroje. Klik na náhled ukáže celou stránku. Stránky pro klienty jsou vždycky v jejich brandu.",
+        moznosti: [
+          kit("zvyraznovac", "Zvýrazňovač", "Krémový papír, serif, žlutý zvýrazňovač pod fakty, jedna dlaždice se stínem."),
+          kit("cisty", "Čistý", "Bílá, jedno tučné písmo, vlasové linky, šedé zvýraznění."),
+          kit("vykres", "Výkres", "Pauzák s tečkovou mřížkou, tužka, kóty u čísel, jedna červená."),
+          kit("vychozi", "Výchozí", "Co Claude dělá sám: systémové písmo, šedé karty, modrý akcent."),
+          { label: "Mám vlastní kit", popis: "Design systém nebo brand manuál, který už používáš; Claude se zeptá, kde je.", kod: "existujici",
+            ukazka: `<div class="own2"><div class="bub">Kde máš svůj kit? Odkaz na design systém, Figmu nebo složku s manuálem.</div><div class="docm"><i></i>Tvůj design systém</div><div class="bub">Použiju ho na všechny stránky, výběr vzhledu přeskočíme.</div></div>` },
+          { label: "Vlastní, teď v chatu", popis: "3 až 4 otázky (nálada, písmo, barva, reference) a první verze hned.", kod: "vlastni-ted",
+            ukazka: `<div class="own2"><div class="bub">Jakou náladu? Hravou, klidnou, technickou?</div><div class="btns"><span>Klidná</span><span>Hravá</span><span>Technická</span></div><div class="bub">Písmo a barva? Klidně pošli web, který se ti líbí.</div><div class="docm"><i></i>Tvůj kit, první verze</div></div>` },
+          { label: "Vlastní, dotazník na 10 minut", popis: "Hodnotíš ukázky nálad, písem a barev; Claude z toho složí 2 až 3 kity.", kod: "vlastni-dotaznik",
+            ukazka: `<div class="own2 rt">${[["#fff","#111","Georgia,serif"],["#0f1a2b","#e8eef8","ui-monospace,monospace"],["#f6e7d8","#5a2d1a","Inter,sans-serif"]].map((c,i) => `<figure><div style="background:${c[0]};color:${c[1]};font-family:${c[2]}">Aa</div><p><span${i==1?' class="on"':''}>×</span><span${i==0?' class="on"':''}>♥</span><span${i==2?' class="on"':''}>🤷</span></p></figure>`).join("")}</div>` } ] },
+      { id: "dalsi", kind: "Na konec", kratce: "Ještě", nadpis: "Ještě něco, co mám vědět?", typ: "text",
+        placeholder: "Co tě na AI štve, co chceš zkusit první, co mám vynechat…" }
+    ]
+  };
+}
+</script>
+<script src="dotaznik.js"></script>
+</body>
+</html>

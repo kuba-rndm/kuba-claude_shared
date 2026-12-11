@@ -1,0 +1,29 @@
+name: Zpětná vazba
+description: Jak ti šel začátek a jestli repo pomohlo (2 minuty). Issue je veřejné, nic o klientech ani soukromí.
+title: "Zpětná vazba: "
+labels: ["zpetna-vazba"]
+body:
+  - type: dropdown
+    id: rozsah
+    attributes:
+      label: Jak jsi začal
+      options: ["Jen pár skillů", "Projekty na claude.ai", "Vlastní systém, Claude Code"]
+    validations:
+      required: true
+  - type: dropdown
+    id: kam
+    attributes:
+      label: Kam ses dostal
+      options: ["Ještě jsem nezačal", "Část onboardingu", "Onboarding hotový", "Používám týden a víc"]
+  - type: dropdown
+    id: pomohlo
+    attributes:
+      label: Pomohlo ti to?
+      options: ["Hodně, dělám věci jinak", "Trochu", "Zatím ne", "Nevím"]
+  - type: textarea
+    id: slova
+    attributes:
+      label: Vlastními slovy
+      description: Co pomohlo, co chybělo, kde ses zasekl. Text od tvého Clauda (zpetna-vazba/*.md) sem klidně vlož celý.
+    validations:
+      required: true

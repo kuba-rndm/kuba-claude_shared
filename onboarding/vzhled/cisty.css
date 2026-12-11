@@ -1,0 +1,24 @@
+/* Kit Čistý: white, one bold typeface, hairlines, grey highlight. Simplified version of the
+   original system's look. Colour only where it carries meaning (charts, states), never decoration.
+   Signature: a plain ink dot after the title. Use: <body data-kit="cisty"> and the k-* classes. */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap");
+[data-kit="cisty"] {
+  --paper: #fff; --ink: #111; --ink-2: #555; --ink-3: #8a8a8a; --line: #e4e4e4; --hl: #ddd;
+  --c1: #f6c431; --c2: #2753d8; --c3: #1a9a5c; --c4: #e5402f; --c5: #8b5cf6;
+  --sans: Inter, system-ui, sans-serif;
+  background: var(--paper); color: var(--ink); font: 400 15px/1.55 var(--sans);
+  font-variant-numeric: tabular-nums;
+}
+[data-kit="cisty"] .k-title { font: 700 52px/.95 var(--sans); letter-spacing: -.045em; margin: 0; }
+[data-kit="cisty"] .k-mark { background: none; }
+[data-kit="cisty"] .k-dot::after { content: "."; }
+[data-kit="cisty"] .k-lead { font: 500 18px/1.45 var(--sans); color: var(--ink-2); max-width: 60ch; margin: 0; }
+[data-kit="cisty"] .k-section { font: 700 26px/1.1 var(--sans); letter-spacing: -.035em; border-top: 1px solid var(--ink); padding-top: 10px; margin: 0; }
+[data-kit="cisty"] .k-section::after { content: "."; }
+[data-kit="cisty"] .k-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 20px; }
+[data-kit="cisty"] .k-tile { border-top: 1px solid var(--line); padding-top: 10px; }
+[data-kit="cisty"] .k-tile.main { border-top-color: var(--ink); }
+[data-kit="cisty"] .k-num { display: block; font: 700 44px/1 var(--sans); letter-spacing: -.05em; }
+[data-kit="cisty"] .k-label { font: 500 13px/1.3 var(--sans); color: var(--ink-2); }
+[data-kit="cisty"] .k-hl { background: var(--hl); font-weight: 700; padding: 0 .12em; }
+[data-kit="cisty"] .k-card { border-top: 1px solid var(--line); padding: 14px 0 0; }

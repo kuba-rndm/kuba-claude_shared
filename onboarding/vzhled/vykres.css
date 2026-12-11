@@ -1,0 +1,31 @@
+/* Kit Výkres: a pencil drawing on tracing paper. Warm translucent paper with a dot grid,
+   graphite lines, condensed drafting lettering, numbers with dimension lines, one red pencil
+   for the single thing the page is about. Use: <body data-kit="vykres"> and the k-* classes.
+   Rules: red only once or twice per page; no rounded corners; no shadows; lines, not boxes. */
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Barlow:wght@400;500&family=JetBrains+Mono:wght@400;600&display=swap");
+[data-kit="vykres"] {
+  --paper: #f4f0e3; --dots: #d9d2bd; --ink: #2f2e2b; --ink-2: #6d6a60; --line: #bdb6a2;
+  --accent: #c8372d; --c2: #2f2e2b; --c3: #8a8473; --c4: #b9ae8e; --c5: #d8cfb4;
+  --sans: Barlow, system-ui, sans-serif; --cond: "Barlow Condensed", Barlow, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+  background-color: var(--paper);
+  background-image: radial-gradient(var(--dots) 1px, transparent 1.2px);
+  background-size: 18px 18px;
+  color: var(--ink); font: 400 15.5px/1.55 var(--sans); font-variant-numeric: tabular-nums;
+}
+[data-kit="vykres"] .k-title { font: 600 54px/.95 var(--cond); letter-spacing: -.01em; text-transform: uppercase; margin: 0; }
+[data-kit="vykres"] .k-mark { background: linear-gradient(transparent 82%, var(--accent) 82%, var(--accent) 90%, transparent 90%); }
+[data-kit="vykres"] .k-dot::after { content: ""; }
+[data-kit="vykres"] .k-lead { font: 400 17px/1.5 var(--sans); color: var(--ink-2); max-width: 60ch; margin: 0; }
+[data-kit="vykres"] .k-section { display: flex; gap: 10px; align-items: baseline; font: 600 15px/1.2 var(--cond); letter-spacing: .08em; text-transform: uppercase; border-bottom: 1.5px solid var(--ink); padding-bottom: 4px; margin: 0; }
+[data-kit="vykres"] .k-section::after { content: ""; flex: 1; border-bottom: 1px dashed var(--line); margin-bottom: 4px; }
+[data-kit="vykres"] .k-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 26px; }
+[data-kit="vykres"] .k-tile { padding: 4px 0 0; }
+[data-kit="vykres"] .k-num { display: block; font: 600 46px/1 var(--cond); padding-bottom: 8px;
+  background: linear-gradient(var(--ink), var(--ink)) left bottom / 100% 1px no-repeat,
+              linear-gradient(var(--ink), var(--ink)) left bottom / 1px 11px no-repeat,
+              linear-gradient(var(--ink), var(--ink)) right bottom / 1px 11px no-repeat; }
+[data-kit="vykres"] .k-tile.main .k-num { color: var(--accent); }
+[data-kit="vykres"] .k-label { display: block; margin-top: 6px; font: 400 11px/1.3 var(--mono); color: var(--ink-2); }
+[data-kit="vykres"] .k-hl { font-weight: 500; border-bottom: 2px solid var(--accent); }
+[data-kit="vykres"] .k-card { border-top: 1.5px solid var(--ink); padding: 12px 0 0; }

@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plán</title>
+<!--
+  Šablona „plán jako stránka“ (kuba-claude/templates/plan-stranka/README.md).
+  Vyplňuje se jen JSON v <script id="plan">. HTML, CSS ani JS se neupravují.
+-->
+<style>
+:root{--bg:#fff;--ink:#111;--muted:#6b6b6b;--line:#e4e4e4;--soft:#f6f6f6;--accent:#111;--ok:#1f7a3a;--warn:#9a5b00;--radius:10px;--font:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121212;--ink:#f2f2f2;--muted:#a3a3a3;--line:#2c2c2c;--soft:#1b1b1b;--accent:#f2f2f2;--ok:#5fc27e;--warn:#e0a24a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--font)}
+main{max-width:860px;margin:0 auto;padding:40px 16px 120px}
+.eyebrow{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{font-size:34px;line-height:1.1;margin:6px 0 10px;letter-spacing:-.01em}
+.goal{font-size:18px;color:var(--ink);margin:0 0 6px}
+.meta{font-size:13px;color:var(--muted);margin-bottom:28px}
+details.claim{border:1px solid var(--line);border-radius:var(--radius);margin:10px 0;background:var(--bg)}
+details.claim>summary{list-style:none;cursor:pointer;padding:14px 16px;display:flex;gap:12px;align-items:flex-start}
+details.claim>summary::-webkit-details-marker{display:none}
+.num{font:600 12px/22px var(--font);color:var(--muted);min-width:34px}
+.stmt{font-weight:600;flex:1}
+.lvl{font-size:11px;color:var(--muted);border:1px solid var(--line);border-radius:99px;padding:1px 8px;white-space:nowrap}
+.flag{font-size:11px;font-weight:600;color:var(--ink);border:1px solid var(--ink);border-radius:99px;padding:1px 8px;white-space:nowrap}
+.body{padding:0 16px 16px 62px}
+.why{color:var(--muted);font-style:italic;margin:0 0 10px}
+.exhibit{background:var(--soft);border-radius:8px;padding:14px;margin:8px 0 12px;overflow:auto}
+.exhibit img{max-width:100%;display:block;border-radius:6px}
+.exhibit .cap{font-size:12px;color:var(--muted);margin-top:6px}
+.where{font:12px/1.4 ui-monospace,Menlo,monospace;color:var(--muted)}
+.decision{border-top:1px dashed var(--line);margin-top:12px;padding-top:12px}
+.decision h4{margin:0 0 8px;font-size:15px}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border:1px solid var(--line);border-radius:8px;margin:6px 0;cursor:pointer}
+.opt input{margin-top:4px}
+.opt .rec{font-size:11px;font-weight:600;color:var(--muted);margin-left:6px;text-transform:uppercase;letter-spacing:.04em}
+.opt small{display:block;color:var(--muted)}
+textarea{width:100%;min-height:54px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:14px/1.4 var(--font);padding:8px;margin-top:8px}
+.children{padding:0 12px 4px 46px}
+section.fixed{margin-top:28px}
+section.fixed h2{font-size:15px;margin:0 0 6px}
+section.fixed ul{margin:0;padding-left:20px;color:var(--muted)}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:12px 16px}
+.bar .in{max-width:860px;margin:0 auto;display:flex;gap:12px;align-items:center;justify-content:space-between}
+.bar .st{font-size:13px;color:var(--muted)}
+button{font:600 15px var(--font);background:var(--accent);color:var(--bg);border:0;border-radius:8px;padding:10px 16px;cursor:pointer}
+dialog{border:1px solid var(--line);border-radius:var(--radius);background:var(--bg);color:var(--ink);max-width:720px;width:calc(100% - 32px)}
+dialog pre{white-space:pre-wrap;background:var(--soft);padding:12px;border-radius:8px;max-height:60vh;overflow:auto;font:13px/1.45 ui-monospace,Menlo,monospace}
+@media (max-width:600px){.body{padding:0 14px 14px 14px}.children{padding-left:12px}h1{font-size:28px}}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<div class="bar"><div class="in"><span class="st" id="status"></span><button id="respond">Odpovědět</button></div></div>
+<dialog id="dlg"><p><b>Zkopíruj a pošli zpátky.</b> Neotevřená tvrzení se neberou jako souhlas.</p><textarea id="out" readonly style="min-height:260px;font:13px/1.45 ui-monospace,Menlo,monospace;background:var(--soft)"></textarea><p><button id="copy">Zkopírovat</button> <button id="close" style="background:transparent;color:var(--ink);border:1px solid var(--line)">Zavřít</button></p></dialog>
+
+<script type="application/json" id="plan">
+{
+  "nazev": "Ukázka: nový web studia",
+  "cil": "Web, který vede k poptávce rekonstrukce bytu do 3 kliknutí.",
+  "autor": "Kuba",
+  "datum": "2026-11-30",
+  "tvrzeni": [
+    {
+      "id": "1",
+      "uroven": "Proč",
+      "text": "Lidé hledají rekonstrukci bytu, ne experimenty studia.",
+      "proc": "„Homepage je z doby, kdy jsme nevěděli, co chceme dělat.“ (klient, schůzka 25. 11.)",
+      "deti": [
+        {
+          "id": "1.1",
+          "uroven": "Co uvidí",
+          "text": "Homepage začíná byty a cestou k poptávce.",
+          "ukazka": {"typ": "html", "obsah": "<div style='border:1px solid #ccc;border-radius:6px;padding:16px;background:#fff;color:#111'><div style='font-weight:700;font-size:20px'>Byty, které dávají smysl</div><div style='margin:8px 0 12px;color:#555'>Rekonstrukce od návrhu po klíče</div><span style='background:#111;color:#fff;padding:6px 10px;border-radius:6px'>Chci rekonstrukci</span></div>", "popisek": "Hrubá ukázka první obrazovky"},
+          "rozhodnuti": {
+            "otazka": "Co je hlavní výzva na homepage?",
+            "moznosti": [
+              {"id": "a", "text": "Chci rekonstrukci", "pozn": "přímo k formuláři"},
+              {"id": "b", "text": "Ukázat projekty", "pozn": "nejdřív inspirace, poptávka později"}
+            ],
+            "doporuceni": "a",
+            "proc": "Cíl webu je poptávka; projekty jsou hned pod tím."
+          }
+        },
+        {
+          "id": "1.2",
+          "uroven": "Jak",
+          "text": "Projekty se filtrují podle typu bytu a rozpočtu.",
+          "ukazka": {"typ": "text", "obsah": "Filtr: Garsonka · 2+kk · 3+kk a větší  |  do 1 mil. · 1 až 2 mil. · nad 2 mil.", "popisek": "Hodnoty rozpočtu XY, potvrdí klient"},
+          "kde": "web-v7/projekty/index.html"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "uroven": "Proč",
+      "text": "Obsah musí jít upravit bez programátora.",
+      "proc": "„Kdo bude vkládat projekty a aktuality?“ (otevřená otázka)",
+      "rozhodnuti": {
+        "otazka": "Kde se bude obsah spravovat?",
+        "moznosti": [
+          {"id": "a", "text": "Jednoduchý editor jen na projekty a aktuality", "pozn": "jde i z tabletu"},
+          {"id": "b", "text": "WordPress", "pozn": "známé, ale víc údržby"},
+          {"id": "c", "text": "Posílat Kubovi", "pozn": "nejlevnější start, závislost na Kubovi"}
+        ],
+        "doporuceni": "a",
+        "proc": "Studio chce samo vkládat projekty, bez údržby pluginů."
+      }
+    }
+  ],
+  "sdilene": ["Barva a tečka podle rozhodnutí 0001 a 0006", "Texty vykáním"],
+  "nemeni_se": ["Adresy URL současného webu (kvůli vyhledávačům)", "Ceník se bez klienta nemění"]
+}
+</script>
+
+<script>
+(function(){
+  const plan = JSON.parse(document.getElementById('plan').textContent);
+  const app = document.getElementById('app');
+  const state = {opened:new Set(), choice:{}, note:{}};
+  const esc = s => String(s==null?'':s).replace(/[&<>"]/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  document.title = plan.nazev || 'Plán';
+  let all = [];
+  function exhibit(u){
+    if(!u) return '';
+    let inner = '';
+    if(u.typ==='obrazek') inner = `<img src="${esc(u.obsah)}" alt="${esc(u.popisek||'')}">`;
+    else if(u.typ==='html') inner = u.obsah;            // důvěryhodný obsah od Clauda
+    else inner = `<div>${esc(u.obsah)}</div>`;
+    return `<div class="exhibit">${inner}${u.popisek?`<div class="cap">${esc(u.popisek)}</div>`:''}</div>`;
+  }
+  function decision(c){
+    const d = c.rozhodnuti; if(!d) return '';
+    state.choice[c.id] = d.doporuceni;
+    const opts = d.moznosti.map(o=>`<label class="opt"><input type="radio" name="d-${esc(c.id)}" value="${esc(o.id)}" ${o.id===d.doporuceni?'checked':''}><span>${esc(o.text)}${o.id===d.doporuceni?'<span class="rec">doporučuji</span>':''}${o.pozn?`<small>${esc(o.pozn)}</small>`:''}</span></label>`).join('');
+    return `<div class="decision"><h4>${esc(d.otazka)}</h4>${opts}${d.proc?`<p class="why">Proč doporučuji: ${esc(d.proc)}</p>`:''}</div>`;
+  }
+  function claim(c, depth){
+    all.push(c);
+    const kids = (c.deti||[]).map(k=>claim(k, depth+1)).join('');
+    return `<details class="claim" data-id="${esc(c.id)}">
+      <summary><span class="num">${esc(c.id)}</span><span class="stmt">${esc(c.text)}</span>${c.rozhodnuti?'<span class="flag">rozhodnutí</span>':''}${c.uroven?`<span class="lvl">${esc(c.uroven)}</span>`:''}</summary>
+      <div class="body">
+        ${c.proc?`<p class="why">${esc(c.proc)}</p>`:''}
+        ${exhibit(c.ukazka)}
+        ${c.kde?`<div class="where">${esc(c.kde)}</div>`:''}
+        ${decision(c)}
+        <textarea data-note="${esc(c.id)}" placeholder="Poznámka nebo úprava (nepovinné)"></textarea>
+      </div>
+      ${kids?`<div class="children">${kids}</div>`:''}
+    </details>`;
+  }
+  const list = (t,a)=> a&&a.length?`<section class="fixed"><h2>${t}</h2><ul>${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></section>`:'';
+  app.innerHTML = `<div class="eyebrow">Plán k odsouhlasení</div><h1>${esc(plan.nazev)}</h1>
+    ${plan.cil?`<p class="goal">${esc(plan.cil)}</p>`:''}
+    <div class="meta">${esc(plan.autor||'')}${plan.datum?' · '+esc(plan.datum):''} · Otevři tvrzení, uprav rozhodnutí, na konci Odpovědět.</div>
+    ${(plan.tvrzeni||[]).map(c=>claim(c,0)).join('')}
+    ${list('Sdílené napříč plánem', plan.sdilene)}${list('Co se nemění', plan.nemeni_se)}`;
+  const status = document.getElementById('status');
+  const upd = ()=>{ status.textContent = `Otevřeno ${state.opened.size} z ${all.length} tvrzení`; };
+  app.querySelectorAll('details.claim').forEach(d=>d.addEventListener('toggle',e=>{ if(d.open){ state.opened.add(d.dataset.id); upd(); } e.stopPropagation(); }));
+  app.addEventListener('change',e=>{ const t=e.target; if(t.type==='radio') state.choice[t.name.slice(2)] = t.value; });
+  app.addEventListener('input',e=>{ const t=e.target; if(t.dataset.note) state.note[t.dataset.note] = t.value.trim(); });
+  upd();
+  function answer(){
+    const L = [`# Odpověď: ${plan.nazev}`, ''];
+    const dec = all.filter(c=>c.rozhodnuti);
+    if(dec.length){ L.push('## Rozhodnutí');
+      dec.forEach(c=>{ const d=c.rozhodnuti, ch=state.choice[c.id], o=d.moznosti.find(x=>x.id===ch);
+        const opened = state.opened.has(c.id);
+        L.push(`- ${c.id} ${d.otazka} → **${o?o.text:ch}**${ch===d.doporuceni?' (doporučení)':' (ZMĚNA proti doporučení)'}${opened?'':' (neotevřeno, nebrat jako souhlas)'}`); });
+      L.push(''); }
+    const notes = Object.entries(state.note).filter(([,v])=>v);
+    if(notes.length){ L.push('## Poznámky a úpravy'); notes.forEach(([id,v])=>{ const c=all.find(x=>x.id===id); L.push(`- ${id} „${c?c.text:''}“: ${v}`); }); L.push(''); }
+    const un = all.filter(c=>!state.opened.has(c.id));
+    if(un.length){ L.push('## Neotevřeno (není souhlas)'); un.forEach(c=>L.push(`- ${c.id} ${c.text}`)); }
+    return L.join('\n');
+  }
+  const dlg=document.getElementById('dlg'), out=document.getElementById('out');
+  document.getElementById('respond').onclick=()=>{ out.value=answer(); dlg.showModal(); out.focus(); out.select(); };
+  document.getElementById('close').onclick=()=>dlg.close();
+  document.getElementById('copy').onclick=async()=>{ const b=document.getElementById('copy'); out.focus(); out.select(); let ok=false; try{ ok=document.execCommand('copy'); }catch(e){} if(!ok){ try{ await navigator.clipboard.writeText(out.value); ok=true; }catch(e){} } b.textContent = ok ? 'Zkopírováno' : 'Označeno, dej cmd+C'; };
+})();
+</script>
+</body>
+</html>

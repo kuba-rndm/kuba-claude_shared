@@ -1,0 +1,29 @@
+<section id="navratnost" data-transition="fade" style="background:#F6F3EC;color:#253A6E;font-family:Carlito, Arial, sans-serif;padding:112px 128px 160px;display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:32px">
+<p style="font-size:24px;font-weight:700;letter-spacing:6px;text-transform:uppercase;color:#F89D0E">Návratnost</p>
+<p style="font-family:'IBM Plex Mono', 'Courier New', monospace;font-size:24px;color:#253A6E;background:#FDE6C2;border:2px solid #F89D0E;border-radius:999px;padding:8px 24px;white-space:nowrap">Odhad · prostá návratnost</p>
+</div>
+<h2 style="font-size:56px;font-weight:700;line-height:1.15;width:1664px">Přínos kolem {{PRINOS}} tis. Kč ročně. Návratnost XY let, spočítáme s cenou.</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:48px">
+<div style="display:flex;flex-direction:column;gap:6px;border-top:4px solid #F89D0E;padding:16px 0 0 0">
+<p style="font-family:'IBM Plex Mono', 'Courier New', monospace;font-size:24px;color:#5B6788">elektřina, kterou nekoupíte</p>
+<p style="font-size:56px;font-weight:700;line-height:1.1">{{PRINOS_V_DOME}} tis. Kč</p>
+<p style="font-size:26px;color:#5B6788">{{V_DOME}} MWh × {{CENA_KWH}} Kč</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px;border-top:4px solid #253A6E;padding:16px 0 0 0">
+<p style="font-family:'IBM Plex Mono', 'Courier New', monospace;font-size:24px;color:#5B6788">prodané přetoky</p>
+<p style="font-size:56px;font-weight:700;line-height:1.1">{{PRINOS_PRODEJ}} tis. Kč</p>
+<p style="font-size:26px;color:#5B6788">{{PRODEJ}} MWh × {{VYKUP}} Kč, odhad</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px;border-top:4px solid #253A6E;padding:16px 0 0 0">
+<p style="font-family:'IBM Plex Mono', 'Courier New', monospace;font-size:24px;color:#5B6788">servis a pojištění</p>
+<p style="font-size:56px;font-weight:700;line-height:1.1">XY Kč</p>
+<p style="font-size:26px;color:#5B6788">za rok, odečte se</p>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px;border:2px solid #D9DCE4;padding:28px 36px">
+<p style="font-size:30px;line-height:1.4"><b>Pozor na cenu elektřiny.</b> Počítáme s {{CENA_KWH}} Kč/kWh z vašeho zadání. Ušetříte ale jen variabilní část ceny. Každá koruna rozdílu mění přínos asi o {{CITLIVOST}} tis. Kč ročně.</p>
+</div>
+<p style="position:absolute;left:128px;bottom:64px;width:1664px;font-family:'IBM Plex Mono', 'Courier New', monospace;font-size:24px;color:#5B6788">Investice ÷ roční přínos · bez růstu cen, degradace, obnovy baterie a financování · 13</p>
+<aside>STRUKTUROVANÝ SLIDE: přínos rozepsaný (v domě × cena, prodej × výkup, servis XY), návratnost XY bez ceny. Rámeček s citlivostí na cenu elektřiny: v domě MWh × 1 Kč.</aside>
+</section>
