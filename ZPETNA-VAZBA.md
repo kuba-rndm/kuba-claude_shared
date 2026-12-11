@@ -10,7 +10,7 @@ Tohle repo je pokus a roste podle toho, jak ho používají ostatní. Tvoje zpě
 3. **Kdykoli:** napiš Claudovi „chci dát zpětnou vazbu“.
 
 **Jak to pošleš (nic se neposílá samo):**
-- **Bez GitHubu:** mini dotazník https://git.kubanovak.cz/zpetna-vazba. Naklikáš pár odpovědí, vložíš text, který ti připravil Claude (soubor ze složky `zpetna-vazba/`), a odešleš. Nepotřebuješ žádný účet.
+- **Bez GitHubu:** mini dotazník https://git.kubanovak.cz/zpetna-vazba. Naklikáš pár odpovědí, vložíš text, který ti připravil Claude (soubor ze složky `zpetna-vazba/`), a dáš „Poslat mailem“: otevře se předvyplněný mail, odešleš ho sám. Nepotřebuješ GitHub ani účet na webu.
 - **S GitHubem:** issue do sdíleného repa. Claude ho založí sám po tvém ano (`gh issue create`), nebo na webu: https://github.com/kuba-rndm/kuba-claude_shared/issues/new/choose (šablony Zpětná vazba, Posudek, Skill nebo workflow).
 Do textu nepatří nic o tvých klientech ani soukromí. Issue na GitHubu je veřejné.
 
@@ -48,8 +48,8 @@ Prepare only what was ticked, in `zpetna-vazba/YYYY-MM-DD-posudek.md` plus those
 
 ### Sending
 Never send anything without the user's explicit yes, and only the files they saw.
-- **They have GitHub and `gh` works** (`gh auth status`): offer to open an issue in the shared repo, showing the exact command first, e.g. `gh issue create -R kuba-rndm/kuba-claude_shared --title "Zpětná vazba po týdnu" --label zpetna-vazba --body-file zpetna-vazba/YYYY-MM-DD-tyden.md` (labels: `zpetna-vazba`, `posudek`, `skill`). Remind them the issue is public. Skills and notes: offer a pull request instead (`gh repo fork kuba-rndm/kuba-claude_shared --clone=false`, push a branch with the files under `prispevky/<their-name>/`, `gh pr create`), or zipped and dropped into an issue on the web. Give them the issue or PR link.
-- **No GitHub:** give them https://git.kubanovak.cz/zpetna-vazba and tell them to paste or drop the file there (one line). In Claude Code offer to open the file location so they can drag it.
+- **They have GitHub and `gh` works** (`gh auth status`): offer to open an issue in the shared repo, showing the exact command first, e.g. `gh issue create -R kuba-rndm/kuba-claude_shared --title "Zpětná vazba po týdnu" --label zpetna-vazba --body-file zpetna-vazba/YYYY-MM-DD-tyden.md` (labels: `zpetna-vazba`, `posudek`, `skill`). Remind them the issue is public. Skills and notes: offer a pull request instead (`gh repo fork kuba-rndm/kuba-claude_shared --clone=false`, push a branch with the files under `prispevky/<their-name>/`, `gh pr create`; a fork of a public repo is public, so always start that branch from a clean `upstream/main` and add only those files, never push their working branch or `memory/`), or zipped and dropped into an issue on the web. Give them the issue or PR link.
+- **No GitHub:** give them https://git.kubanovak.cz/zpetna-vazba and tell them to paste the text there and press „Poslat mailem“ (one line). In Claude Code offer to open the file location so they can drag it.
 - In claude.ai chat, where nothing is saved, put the whole text in one copyable block and give the same link.
 Then add `Zpětná vazba: <date> (<issue|dotazník>)` to `memory/ja.md` where you can write files.
 

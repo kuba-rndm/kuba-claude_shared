@@ -11,7 +11,7 @@ Document: {DOKUMENT}
 Sources (the only ground truth):
 {ZDROJE}
 
-1. Extract the document's content. For a PDF run: python3 ~/ja/git/kuba-claude/.claude/skills/kontrola-dokumentu/scripts/vytah.py "{DOKUMENT}" (it prints text and every form field with its value). Also render pages to PNG (pdftoppm -r 80 -png) and look at them: values can be filled yet invisible or cut off.
+1. Extract the document's content. For a PDF run: python3 .claude/skills/kontrola-dokumentu/scripts/vytah.py "{DOKUMENT}" (it prints text and every form field with its value). Also render pages to PNG (pdftoppm -r 80 -png) and look at them: values can be filled yet invisible or cut off.
 2. List every fact in the document: names, company names, IČO, DIČ, addresses, PSČ, dates and periods, amounts, units, percentages, contract terms, contact details, ticked boxes.
 3. For each fact, find it in the sources yourself (read them whole; for companies also query ARES: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/<IČO> and .../ekonomicke-subjekty-vr/<IČO>). Record the source and the exact place.
 4. Also list what the sources say should be in the document but is missing or empty, and boxes that look ticked against the sources.
@@ -30,7 +30,7 @@ Document: {DOKUMENT}
 Sources (the only ground truth):
 {ZDROJE}
 
-1. Extract the document's content. For a PDF run: python3 ~/ja/git/kuba-claude/.claude/skills/kontrola-dokumentu/scripts/vytah.py "{DOKUMENT}".
+1. Extract the document's content. For a PDF run: python3 .claude/skills/kontrola-dokumentu/scripts/vytah.py "{DOKUMENT}".
 2. Recompute with Python, never in your head:
    - every sum, subtotal, VAT (rate from the source), rate x quantity, discount, rounding;
    - unit conversions (statements are often in thousands of Kč), currency;

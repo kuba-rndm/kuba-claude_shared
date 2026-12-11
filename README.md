@@ -8,7 +8,7 @@ Tohle je moje pískoviště. Je v něm něco postaveného a nějaké nářadí: 
 1. **Dej svému Claudovi odkaz.** Zkopíruj text z https://git.kubanovak.cz a vlož ho do Coworku nebo Claude Code (nebo mu rovnou napiš „Projdi se mnou onboarding podle https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/PRO-CLAUDA.md“). Text vede na `PRO-CLAUDA.md`, rozcestník s přímými odkazy na každý soubor: Claude s přístupem na web si repo přečte sám (samotný odkaz na repo nestačí, GitHub složky automatickému čtení nepustí).
 2. **ChatGPT, Gemini nebo ti dochází limity?** Vlož svému AI jen jeden text: `LEHKA-CESTA.md` (https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/LEHKA-CESTA.md). Nepotřebuje prohlížení ani soubory a jde po malých krocích se shrnutím.
 3. **Nedaří se přístup ke GitHubu?** Stáhni ZIP (https://github.com/kuba-rndm/kuba-claude_shared/archive/refs/heads/main.zip, bez účtu) a přilož ho ke stejnému textu.
-4. **Claude Code:** `git clone https://github.com/kuba-rndm/kuba-claude_shared`, otevři složku a vlož stejný text.
+4. **Claude Code:** `git clone https://github.com/kuba-rndm/kuba-claude_shared`, otevři složku a vlož stejný text. Než složku otevřeš: `.claude/settings.json` spouští při startu dva skripty (`scripts/start-ctenare.py`: onboarding a, jen když si je zapneš, aktualizace; `scripts/kontext-start.sh`: vypíše, co si Claude přečte). Můžeš si je nejdřív projít.
 
 Claude repo projde s tebou: nejdřív bezpečnost a co se sdílí, pak asi 5 věcí, k čemu ti bude, a nakonec spolu nastavíte, kolik toho převzít a jak s tebou má mluvit a dělat dokumenty. Celý přehled, co a jak můžeš převzít, ti založí jako dokument s odškrtáváním. Jak to vede, je v `ONBOARDING.md`.
 
@@ -17,11 +17,11 @@ Podle toho, kde jsi:
 - **Máš vlastní repo a systém:** udělá posudek a konkrétní kusy převede do tvého repa (po tvém ano).
 - **Máš GitHub, systém zatím ne:** nabídne ti vlastní soukromé repo z kostry (CLAUDE.md, memory, vybrané skilly) a tohle repo jako `upstream`, ze kterého si kdykoli sáhneš pro novinky.
 
-**Nic se neposílá ven.** Repo zpracovává jen tvůj Claude. Zpětnou vazbu vybíráš a posíláš sám, jen když chceš: Claude se po týdnu jednou zeptá a když to sedí, jednou nabídne kontakt na autora, víc nic.
+**Nic se neposílá ven.** Repo zpracovává jen tvůj Claude. Zpětnou vazbu vybíráš a posíláš sám, jen když chceš: Claude se po týdnu jednou zeptá a když to sedí, jednou nabídne kontakt na autora, víc nic. Výjimka: některé skilly samy sahají ven, když je spustíš (`gemini-oponent` pošle zadání do Gemini, `strecha-fve` se ptá služby EU na výrobu z polohy střechy).
 
 **Tvoje kopie je soukromá.** Onboarding zapisuje tvůj profil do `memory/`; když si repo kopíruješ nebo forkuješ, drž ho jako soukromé.
 
-**Zpětná vazba a vlastní hračky.** Co fungovalo a co ne, mi napiš přes mini dotazník https://git.kubanovak.cz/zpetna-vazba, s GitHubem jako issue (`ZPETNA-VAZBA.md`). Máš skill nebo postup, který ti funguje? Pošli ho jako issue se šablonou Skill nebo workflow, nebo pull request z forku (soubory do nové složky `prispevky/<tvoje-jméno>/`). Co převezmu, bude v dalším exportu s odkazem na tebe. Do sdíleného repa přímo nepushuj.
+**Zpětná vazba a vlastní hračky.** Co fungovalo a co ne, mi napiš přes mini dotazník https://git.kubanovak.cz/zpetna-vazba, bez GitHubu z něj pošleš mail, s GitHubem jako issue (`ZPETNA-VAZBA.md`). Máš skill nebo postup, který ti funguje? Pošli ho jako issue se šablonou Skill nebo workflow, nebo pull request z forku (soubory do nové složky `prispevky/<tvoje-jméno>/`). Co převezmu, bude v dalším exportu s odkazem na tebe. Do sdíleného repa přímo nepushuj.
 
 Co se s tím dá dělat: `USE-CASES.md`.
 

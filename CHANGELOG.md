@@ -2,6 +2,16 @@
 
 Každý pátek nový export z originálu. Nejnovější nahoře.
 
+## 2026-12-11
+
+**Opravy po testu onboardingu**
+- Onboarding se na začátku zeptá, co děláš, jak AI používáš, jaký máš tarif a jestli pracuješ v týmu pod NDA, a podle toho mluví a doporučuje (`ONBOARDING.md`).
+- Zpětná vazba jde poslat i bez GitHubu: na webu tlačítko „Poslat mailem“.
+- README říká předem, co se při otevření složky spustí a které skilly sahají ven.
+- Rozcestník `PRO-CLAUDA.md` má přímé odkazy na všechny soubory skillů (u střech jich část chyběla).
+
+- **upravené (12):** `.claude/skills/kontrola-dokumentu/references/briefy.md`, `ONBOARDING.md`, `PRO-CLAUDA.md`, `README.md`, `ZPETNA-VAZBA.md`, `"knowledge/claude-workflow/Claude Code dokumentace, v\303\275pisky (2026-11).md"`, `knowledge/reference/ai-design-nastroje-a-postupy.md`, `knowledge/reference/inspirace-a-zajimavosti.md`, `knowledge/reference/poznatky.md`, `obory/system-a-sessions.md`, `templates/git-root/README.md`, `templates/global/CLAUDE.md`
+
 ## 2026-12-10
 
 **Přestavba instrukcí: krátké jádro a stránky oborů.**

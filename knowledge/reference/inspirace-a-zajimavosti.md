@@ -42,3 +42,8 @@ Threads jsou hlavně AI clickbait („BREAKING“, „Goodbye Canva“, „comme
 - **robonuggets, Claude SEO** https://www.threads.com/@robonuggets/post/DggwyVayNLh · open-source doplněk Claude Code, audit webu jedním příkazem. Kandidát pro weby klientů.
 - **petergyang, desktop appky z artefaktů** https://www.threads.com/@petergyang/post/DgX81P5GHFj · video, jak postavil 6 appek (recepty atd.) v artefaktech. Sedí na Kubovy minitools.
 - Zbytek (MVP ledovec, „harsh truth“, Meta ads, astrologie, horoskop narozených 1990) jen počítám.
+
+## Z běhu 10. 12. 2026
+- **Chi Quach** https://chiquach.com (Threads, Kuba uložil) · `#portfolio #ai-look` · Serifové jméno a rentgen kabelky s předměty místo mřížky prací. **Vzít:** metafora z jiného oboru nese obsah. **Nebrat:** samotný rentgenový styl.
+- **Tiny Awards** https://tinyawards.net (IG deathtostock, 8. 12.) · `#web` · Cena za malé nekomerční ručně dělané weby od 2023. **Vzít:** zdroj inspirace mimo žánr.
+- **Anna Phillips, začerněné odmítnutí** https://www.instagram.com/p/DgOeddQicqW/ (IG contemporary100, 26. 11., lajk) · `#typo` · Báseň z odmítacího dopisu. **Vzít:** pracovat s existujícím dokumentem jako médiem.
