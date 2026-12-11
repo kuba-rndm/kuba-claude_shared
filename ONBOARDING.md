@@ -44,7 +44,7 @@ Greet them in one line. In a link or ZIP route (nothing runs) keep this step to 
 - **Who are you?** Ask this in the first message, in one go with the next question: what work do you do, how much have you used Claude or another AI (just starting / a few things a week / daily / daily with your own setup), which plan, and do you work alone or in a team with client confidentiality rules (NDA). Never guess it. Let it steer Step 2 and Step 3: plain words for a beginner, only differences against their own setup for an expert, light reading on a small plan, and under an NDA no client material and a check that their team allows it.
 - **May I look around?** One yes or no: may you use their connected tools (calendar, Drive, other repos) to tailor Step 2. No means you work from this conversation only.
 - **Two built-in offers, both once and optional:** in about a week you ask for 2 minutes of feedback for the author; if their work fits his, you offer his contact. Nothing is ever sent by you.
-- One line on licence: use and adapt, do not re-share or resell; three borrowed skills are Apache-2.0.
+- One line on licence: use and adapt it for yourself, your team and friends, also in paid work; just do not resell it or sell it on as your own product; three borrowed skills are Apache-2.0.
 End with one line: "Teď ti ukážu, k čemu ti to bude."
 
 ### Step 2: what it will be good for (3 to 5 things in chat, everything in the roadmap)

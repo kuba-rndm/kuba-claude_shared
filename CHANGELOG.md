@@ -4,6 +4,10 @@ Každý pátek nový export z originálu. Nejnovější nahoře.
 
 ## 2026-12-11
 
+- **upravené (2):** `ONBOARDING.md`, `README.md`
+
+## 2026-12-11
+
 **Opravy po testu onboardingu**
 - Onboarding se na začátku zeptá, co děláš, jak AI používáš, jaký máš tarif a jestli pracuješ v týmu pod NDA, a podle toho mluví a doporučuje (`ONBOARDING.md`).
 - Zpětná vazba jde poslat i bez GitHubu: na webu tlačítko „Poslat mailem“.

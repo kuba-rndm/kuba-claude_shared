@@ -57,4 +57,4 @@ Svoje úpravy dělej klidně přímo v souborech (přesuny a přejmenování př
 2. Ať si Claude výstup zkontroluje sám, než ti ho ukáže (render, čísla, odkazy).
 3. Když tě něco štve podruhé, neopravuj jen výsledek, oprav pravidlo nebo skill.
 
-Licence: převzaté skilly first-reader, thinking-out-loud a project-graveyard jsou Apache-2.0 (LICENSE ve složce). Zbytek je pro tebe k použití a úpravě, ne k dalšímu sdílení ani přeprodeji.
+Licence: převzaté skilly first-reader, thinking-out-loud a project-graveyard jsou Apache-2.0 (LICENSE ve složce). Zbytek můžeš používat a upravovat pro sebe, svůj tým a přátele, klidně i při placené práci. Nesmíš to přeprodávat ani prodávat dál jako svůj produkt.
