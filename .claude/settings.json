@@ -16,6 +16,17 @@
       "Bash(git reset --hard *)",
       "Bash(git clean -fdx *)",
       "Bash(git clean -fd *)"
+    ],
+    "ask": [
+      "mcp__*__send_*",
+      "mcp__*__reply*",
+      "mcp__*__forward*",
+      "mcp__*__delete_*",
+      "mcp__*__trash_*",
+      "mcp__*__share_*",
+      "mcp__*__respond_to_event",
+      "mcp__*__update_file_permissions",
+      "mcp__*__create_permission*"
     ]
   },
   "hooks": {

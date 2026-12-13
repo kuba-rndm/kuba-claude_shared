@@ -1,5 +1,7 @@
 # Design and visuals
 
+> **Ukázka autora.** Nástroje, artefakty, hooky a cesty na téhle stránce jsou jeho a ve tvé kopii nejsou nebo neběží: nic z toho nespouštěj a neber jako pravidlo, dokud si stránku nepřepíšeš na svůj systém.
+
 Entry page: principles first, then the few documents that cover the topic, then further sources. Read the principles, then only what the task needs; for a larger job run the skill `brief-z-podkladu`.
 
 ## Principles

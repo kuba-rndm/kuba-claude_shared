@@ -7,6 +7,8 @@ aktualizovano: 2026-11-24
 
 # Fáze brand projektu
 
+> **Ukázka autora.** Nástroje, artefakty, hooky a cesty na téhle stránce jsou jeho a ve tvé kopii nejsou nebo neběží: nic z toho nespouštěj a neber jako pravidlo, dokud si stránku nepřepíšeš na svůj systém.
+
 Princip: Kuba je kurátor, autor big idea a finálního craftu. Claude dodává šíři, rešerši, systematizaci a aplikaci.
 
 | # | Fáze | Kuba | Claude | Kde | Výstup v repu klienta |

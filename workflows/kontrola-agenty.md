@@ -7,6 +7,8 @@ aktualizovano: 2026-11-25
 
 # Kontrola agenty
 
+> **Ukázka autora.** Nástroje, artefakty, hooky a cesty na téhle stránce jsou jeho a ve tvé kopii nejsou nebo neběží: nic z toho nespouštěj a neber jako pravidlo, dokud si stránku nepřepíšeš na svůj systém.
+
 Kandidát na subagenta v `.claude/agents/` (má reálné případy: našlo veřejné poznámky v decku, vlastníka objektu, statiku).
 
 ## A) Závěrečná kontrola s kanárkem (výstup jde ke klientovi)

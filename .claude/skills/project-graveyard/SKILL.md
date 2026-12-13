@@ -24,7 +24,7 @@ metadata:
 
 - **Czech, dry humour, short.** Tombstones and epitaphs in Czech; ASCII
   card only for the one resurrection pick.
-- **Where to scan.** Default roots: `~/ja/git` and `~/_random`. Ask once
+- **Where to scan.** Default roots: `<workspace>` and `~/_random`. Ask once
   before adding other home folders (Desktop, Documents, Sites).
   Client repos (`client-*`) and `kuba-*` are work and system, not side
   projects: report them only if they look dead, never as corpses to joke

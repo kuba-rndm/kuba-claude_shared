@@ -137,7 +137,7 @@ Brány:
 
 ### 6.3 DESIGN.md
 **Kdy:** až po fázi 4 (schválené jádro identity). Do té doby stačí `brand-context.md`. Shodné s brand-studio.
-**Formát:** Google Labs (YAML tokeny + próza), šablona v brand-studio `templates/DESIGN.md`. Kontrola: `npx @google/design.md lint DESIGN.md`. Tenhle formát preferovat před 9 sekcemi z awesome-design-md.
+**Formát:** Google Labs (YAML tokeny + próza), šablona v brand-studio templates/DESIGN.md (není v kopii). Kontrola: `npx @google/design.md lint DESIGN.md`. Tenhle formát preferovat před 9 sekcemi z awesome-design-md.
 **Obsah:**
 - Tokeny: `colors`, `typography` (rodina, velikost, řez, proklad, prostrkání), `rounded`, `spacing`, `components`.
 - Typografické tokeny psát per úroveň, nikdy jedno prostrkání nebo jeden proklad pro všechno: velké titulky záporné prostrkání a těsný proklad, malý text mírně kladné prostrkání a volnější proklad (sekce 14).

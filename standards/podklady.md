@@ -52,5 +52,5 @@ Stav: `snímek <soubor>` · `výtah v <soubor>` (i `vytah-ze-starsich-podkladu.m
 
 ## Kdo to drží
 - Nový projekt a každý přenos (skill `harvesting-know-how`, `templates/prenos-z-konverzace.md`): soupis a snímky hned.
-- Večerní správce porovná artefakty projektu v `prace/claude-inventar.md` se soupisem a chybějící doplní jako `nečteno`.
+- Večerní správce porovná artefakty projektu v prace/claude-inventar.md (není v kopii) se soupisem a chybějící doplní jako `nečteno`.
 - Soubory z knowledgebase claude.ai projektu nejsou z Claude Code vidět: přenáší se promptem `templates/prompts/export-podkladu.md` spuštěným v tom projektu.

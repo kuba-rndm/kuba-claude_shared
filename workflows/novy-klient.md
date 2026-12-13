@@ -1,5 +1,7 @@
 # Nový klient: založení repa (do 30 minut)
 
+> **Ukázka autora.** Nástroje, artefakty, hooky a cesty na téhle stránce jsou jeho a ve tvé kopii nejsou nebo neběží: nic z toho nespouštěj a neber jako pravidlo, dokud si stránku nepřepíšeš na svůj systém.
+
 První schůzka s klientem (příprava, otázky, co zapsat): `kickoff.md`. Bez repa jdou její výstupy do `prace/<klient>/`, dokud tohle repo nevznikne.
 
 1. Kuba na GitHubu založí prázdné privátní repo `client-<název>` a povolí k němu přístup Claude GitHub App.

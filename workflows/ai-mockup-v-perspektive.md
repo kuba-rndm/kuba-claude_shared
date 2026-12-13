@@ -6,6 +6,8 @@ aktualizovano: 2026-11-25
 ---
 
 # AI mockup v perspektivě
+> **Ukázka autora.** Nástroje, artefakty, hooky a cesty na téhle stránce jsou jeho a ve tvé kopii nejsou nebo neběží: nic z toho nespouštěj a neber jako pravidlo, dokud si stránku nepřepíšeš na svůj systém.
+
 1. Art direction sheet, jeden testovací obrázek, až pak dávka.
 2. Generovat objekt prázdný, bez loga a textu. Značka až ve Figmě.
 3. Na screenshotu změřit čtyři rohy každé plochy, metodou nejmenších čtverců napasovat jednu kameru a natočení ploch. Pomáhají známé proporce a pravý úhel.

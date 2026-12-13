@@ -8,7 +8,7 @@ Nejaktivnější nahoře. Stav: běží / čeká / stojí / dobíhá / archiv.
 
 ## Repozitáře
 
-Rozcestník všech rep. Kontroluje ho `scripts/check-registry.sh` na začátku session.
+Rozcestník všech rep. Kontroluje ho scripts/check-registry.sh (není v kopii) na začátku session.
 
 | Repo | Co v něm je | Kdo ho vidí | Kdy tam psát |
 |---|---|---|---|

@@ -1,5 +1,7 @@
 # Projects and clients
 
+> **Ukázka autora.** Nástroje, artefakty, hooky a cesty na téhle stránce jsou jeho a ve tvé kopii nejsou nebo neběží: nic z toho nespouštěj a neber jako pravidlo, dokud si stránku nepřepíšeš na svůj systém.
+
 Entry page for brand projects, new clients and leads, meetings, project sources and decisions. For a larger job run the skill `brief-z-podkladu` and save its brief in the project.
 
 ## Principles
@@ -29,4 +31,4 @@ Entry page for brand projects, new clients and leads, meetings, project sources 
 | `workflows/smycka-na-projektu.md` | long loops of creator and critic | long or looping project work |
 | `standards/vystupy-ke-klientovi.md` | client deliverables | before delivery |
 | `memory/projekty.md` | registry of projects and repos | to find a project |
-| `workflows/git-root-router.md` | routing a dump from `~/ja/git` | sessions opened at the root |
+| `workflows/git-root-router.md` | routing a dump from `<workspace>` | sessions opened at the root |

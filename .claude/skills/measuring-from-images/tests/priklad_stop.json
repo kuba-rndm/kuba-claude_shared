@@ -1,0 +1,10 @@
+{
+  "reference": [
+    {"nazev": "taška, krycí šířka", "px": 41.5, "m": 0.30},
+    {"nazev": "auto, délka", "px": 640, "m": 4.6},
+    {"nazev": "dlažba 50 cm", "px": 69, "m": 0.50}
+  ],
+  "rozmery": [
+    {"nazev": "okap", "data": 12.0, "zed": true, "presah": 0.6, "zdroj": "ruční míra", "px": 2105}
+  ]
+}

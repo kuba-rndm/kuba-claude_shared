@@ -7,6 +7,8 @@ aktualizovano: 2026-11-24
 
 # Práce na zakázce
 
+> **Ukázka autora.** Nástroje, artefakty, hooky a cesty na téhle stránce jsou jeho a ve tvé kopii nejsou nebo neběží: nic z toho nespouštěj a neber jako pravidlo, dokud si stránku nepřepíšeš na svůj systém.
+
 Laťka pro každý výstup: `standards/kvalita-prace.md` (pochop cíl, odevzdej hotové, zkontroluj sám, rozhoduj řemeslo, z komentáře oprav příčinu).
 
 ## Na startu

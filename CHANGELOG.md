@@ -2,11 +2,18 @@
 
 Každý pátek nový export z originálu. Nejnovější nahoře.
 
+## 2026-12-13
+
+**Tahle aktualizace mění rozložení souborů.** Jádro pravidel se přesunulo do `zaklad/jadro.md`, tvoje `CLAUDE.md`, `memory/` a `obory/` jsou od teď jen tvoje a aktualizace na ně nesahají. Stáhni ji novým skriptem, který tvoje úpravy převede: `git fetch origin && git show origin/main:scripts/start-ctenare.py | python3 - stahni` (s vlastním repem místo origin upstream). Exporty jsou od teď podepsané.
+
+- **upravené (77):** `.claude/settings.json`, `.claude/skills/README.md`, `.claude/skills/brand-studio/SKILL.md`, `.claude/skills/brand-studio/references/brand-audit.md`, `.claude/skills/brief-z-podkladu/SKILL.md`, `.claude/skills/harvesting-know-how/references/format.md`, `.claude/skills/project-graveyard/SKILL.md`, `.claude/skills/running-projects/SKILL.md`, `.gitignore`, `CLAUDE.md`, `JAK-TO-FUNGUJE.md`, `LEHKA-CESTA.md` a dalších 65
+- **nové (51):** `.claude/skills/building-offer-decks/SKILL.md`, `.claude/skills/building-offer-decks/scripts/nahled.py`, `.claude/skills/building-offer-decks/tests/test_nahled.py`, `.claude/skills/building-offer-decks/tests/ukazka/deck.json`, `.claude/skills/building-offer-decks/tests/ukazka/slides/dalsi-krok.html`, `.claude/skills/building-offer-decks/tests/ukazka/slides/navrh.html`, `.claude/skills/building-offer-decks/tests/ukazka/slides/titul.html`, `.claude/skills/drawing-isometric-illustrations/SKILL.md`, `.claude/skills/drawing-isometric-illustrations/scripts/scena.py`, `.claude/skills/drawing-isometric-illustrations/tests/scena_priklad.json`, `.claude/skills/looking-up-cadastre/SKILL.md`, `.claude/skills/looking-up-cadastre/tests/ruian_priklad.json` a dalších 39
+- **přesunuté (9):** `.claude/skills/drawing-isometric-illustrations/scripts/geom3d.py`, `.claude/skills/drawing-isometric-illustrations/scripts/png.py`, `.claude/skills/drawing-isometric-illustrations/tests/test_geom3d.py`, `.claude/skills/looking-up-cadastre/scripts/ruian.py`, `.claude/skills/measuring-from-images/scripts/exif.py`, `.claude/skills/measuring-from-images/scripts/meritko.py`, `.claude/skills/measuring-from-images/scripts/satelit.py`, `.claude/skills/modeling-sun-and-yield/scripts/pvgis.py`, `.claude/skills/modeling-sun-and-yield/scripts/stin_rok.py`
+- **odebrané (88):** .claude/skills/strecha-fve/SKILL.md, .claude/skills/strecha-fve/assets/canvas/Detail.dc.html, .claude/skills/strecha-fve/assets/canvas/Main.dc.html, .claude/skills/strecha-fve/assets/canvas/Pudorys.dc.html, .claude/skills/strecha-fve/assets/canvas/Vyroba.dc.html, .claude/skills/strecha-fve/assets/canvas/Zakladni.dc.html, .claude/skills/strecha-fve/assets/k2/README.md, .claude/skills/strecha-fve/assets/nabidka-podrobna/deck.json, .claude/skills/strecha-fve/assets/nabidka-podrobna/slides/bilance.html, .claude/skills/strecha-fve/assets/nabidka-podrobna/slides/cena.html, .claude/skills/strecha-fve/assets/nabidka-podrobna/slides/cover.html, .claude/skills/strecha-fve/assets/nabidka-podrobna/slides/dalsi.html a dalších 76
+
 ## 2026-12-11
 
 - **upravené (2):** `ONBOARDING.md`, `README.md`
-
-## 2026-12-11
 
 **Opravy po testu onboardingu**
 - Onboarding se na začátku zeptá, co děláš, jak AI používáš, jaký máš tarif a jestli pracuješ v týmu pod NDA, a podle toho mluví a doporučuje (`ONBOARDING.md`).
@@ -32,12 +39,8 @@ Každý pátek nový export z originálu. Nejnovější nahoře.
 - **upravené (59):** `.claude/agents/README.md`, `.claude/settings.json`, `.claude/skills/README.md`, `.claude/skills/ai-video-prompting/SKILL.md`, `.claude/skills/brand-studio/SKILL.md`, `.claude/skills/brand-studio/references/ai-production.md`, `.claude/skills/brief-z-podkladu/SKILL.md`, `.claude/skills/designing-visuals/SKILL.md`, `.claude/skills/nano-banana-prompting/SKILL.md`, `.claude/skills/plan-stranka/SKILL.md`, `.claude/skills/project-graveyard/SKILL.md`, `.claude/skills/running-projects/SKILL.md` a dalších 47
 - **nové (7):** `knowledge/remeslo/tisk-a-predtisk.md`, `knowledge/remeslo/tiskove-techniky-a-materialy.md`, `knowledge/remeslo/velikost-a-mnozstvi-informaci.md`, `memory/glosar.md`, `memory/kalibrace-signaly.md`, `memory/pravidla-pouziti.md`, `memory/vkus.md`
 
-## 2026-12-10
-
 - **upravené (7):** `README.md`, `SOUBORY.txt`, `knowledge/vypisky/README.md`, `routines/README.md`, `routines/vecerni-spravce.md`, `scripts/kontext-start.sh`, `workflows/git-root-router.md`
 - **nové (10):** `"knowledge/vypisky/X JaroslavBeck, SOUL.md a v\303\275pisky (2026-12-10).md"`, `obory/README.md`, `obory/artefakty-a-prehledy.md`, `obory/design.md`, `obory/maily-a-zpravy.md`, `obory/projekty-a-klienti.md`, `obory/system-a-sessions.md`, `obory/texty.md`, `obory/ukoly-kalendar-pripominky.md`, `workflows/zivotni-cyklus-pravidel.md`
-
-## 2026-12-10
 
 - **Přestavba instrukcí:** `CLAUDE.md` je teď krátké jádro (základy, brzdy, jak pracovat) a vše ostatní se čte na požádání. Podle auditu a srovnání před/po (dva nezávislí kontroloři) jsem vrátil pár omylem vypadlých pravidel a opravil visící odkazy.
 - **Stránky oborů `obory/`:** každý obor (design, texty, mail, projekty, peníze, úkoly, artefakty, systém) má vstupní stránku se zásadami a krátkým výčtem dokumentů; před první akcí v oboru se otevře ta jeho a start hook na to připomene.
@@ -60,23 +63,17 @@ Každý pátek nový export z originálu. Nejnovější nahoře.
 
 - **upravené (4):** `LEHKA-CESTA.md`, `ONBOARDING.md`, `PRO-CLAUDA.md`, `ZPETNA-VAZBA.md`
 
-## 2026-12-09
-
 - **Lehká cesta pro jakoukoli AI:** `LEHKA-CESTA.md` je celý onboarding v jednom textu k vložení (ChatGPT, Gemini, Claude), bez prohlížení webu a bez souborů, po malých krocích se shrnutím po každém kroku, takže jde pokračovat zítra nebo v novém chatu, když dojdou limity.
 
 - **upravené (6):** `CLAUDE.md`, `ONBOARDING.md`, `PRO-CLAUDA.md`, `README.md`, `SOUBORY.txt`, `knowledge/pasti.md`
 - **nové (1):** `LEHKA-CESTA.md`
-
-## 2026-12-09
 
 - **Postav si vlastní pískoviště:** README a ONBOARDING teď říkají, že si stavíš vlastní, okoukáváš moje stavby a půjčuješ si lopatky a hračky; výchozí je „vezmi, co se hodí“, ne kopírovat celé.
 - **Onboarding podle zkušenosti:** bez žargonu pro lidi bez gitu, krátký krok bezpečnosti u čtení odkazem, hned rychlá ukázka na tvém textu, v Coworku volba složky s md soubory nebo Claude Docs a hotový blok do instrukcí projektu, v Claude Code nejdřív porovnání s tvými skilly.
 - **Úklid kopie:** pryč osobní šablony denní a mobilní session, cizí PDF a jedna poznámka z vedení týmu; `scripts/kontrola-odkazu.py` už nepadá bez souboru výjimek; start hook v kopii nemá osobní pravidla v povinném čtení.
 
 - **upravené (9):** `.claude/skills/README.md`, `JAK-TO-FUNGUJE.md`, `ONBOARDING.md`, `PRO-CLAUDA.md`, `README.md`, `SOUBORY.txt`, `ZPETNA-VAZBA.md`, `scripts/kontext-start.sh`, `scripts/kontrola-odkazu.py`
-- **odebrané (4):** `knowledge/branding/zdroje/Pastier, 4 brand fundamentals (Bold Brno 2023).pdf`, `knowledge/z-praxe-apple-notes/vedeni-kreativniho-tymu.md`, `templates/denni-session.md`, `templates/mobil-session.md`
-
-## 2026-12-09
+- **odebrané (4):** `knowledge/branding/zdroje/Pastier, 4 brand fundamentals (Bold Brno 2023).pdf`, knowledge/z-praxe-apple-notes/vedeni-kreativniho-tymu.md, templates/denni-session.md, templates/mobil-session.md
 
 - **Pískoviště místo „systému“:** `README.md` a `ONBOARDING.md` přepsané. Onboarding má tři kroky: bezpečnost a sdílení, asi 5 věcí, k čemu ti repo bude, a k tomu dokument s přehledem, co a jak převzít, s odškrtáváním, nakonec spolu nastavíte rozsah a preference.
 - **Cesta pro Cowork bez GitHubu:** místo logů v gitu pár dokumentů (Claude Docs), které vidí všechny projekty, plus krátká poznámka u každého projektu (`ONBOARDING.md`, How to implement).
@@ -84,8 +81,8 @@ Každý pátek nový export z originálu. Nejnovější nahoře.
 - **Startovní balíček pro samotný chat zrušen** (`startovni-balicek/`), zipy skillů ti složí tvůj Claude.
 - **Skilly, know-how a rutiny jsou vidět na webu** (git.kubanovak.cz, najeď na položky); čísla se počítají z exportu.
 
-- **upravené (14):** `.github/ISSUE_TEMPLATE/config.yml`, `CLAUDE.md`, `ONBOARDING.md`, `README.md`, `ZPETNA-VAZBA.md`, `knowledge/pasti/vizual-a-znacka.md`, `knowledge/reference/ai-design-nastroje-a-postupy.md`, `knowledge/remeslo/README.md`, `knowledge/remeslo/kompozice-a-layout.md`, `knowledge/remeslo/typografie.md`, `routines/vecerni-spravce.md`, `scripts/pripominky.py` a dalších 2
-- **odebrané (9):** `PRO-CLAUDA.md`, `SOUBORY.txt`, `startovni-balicek/README.md`, `startovni-balicek/brand-studio.zip`, `startovni-balicek/first-reader.zip`, `startovni-balicek/instrukce-projektu.md`, `startovni-balicek/prompt-architect.zip`, `startovni-balicek/thinking-out-loud.zip`, `startovni-balicek/writing-copy.zip`
+- **upravené (14):** `.github/ISSUE_TEMPLATE/config.yml`, `CLAUDE.md`, `ONBOARDING.md`, `README.md`, `ZPETNA-VAZBA.md`, `knowledge/pasti/vizual-a-znacka.md`, `knowledge/reference/ai-design-nastroje-a-postupy.md`, `knowledge/remeslo/README.md`, `knowledge/remeslo/kompozice-a-layout.md`, `knowledge/remeslo/typografie.md`, `routines/vecerni-spravce.md`, scripts/pripominky.py a dalších 2
+- **odebrané (9):** `PRO-CLAUDA.md`, `SOUBORY.txt`, startovni-balicek/README.md, startovni-balicek/brand-studio.zip, startovni-balicek/first-reader.zip, startovni-balicek/instrukce-projektu.md, startovni-balicek/prompt-architect.zip, startovni-balicek/thinking-out-loud.zip, startovni-balicek/writing-copy.zip
 - **nové (1):** `knowledge/remeslo/pomery-a-hierarchie.md`
 
 ## 2026-12-08
@@ -94,53 +91,31 @@ Každý pátek nový export z originálu. Nejnovější nahoře.
 - **nové (1):** `.gitignore`
 - **odebrané (2):** `PRO-CLAUDA.md`, `SOUBORY.txt`
 
-## 2026-12-08
-
 - **odebrané (2):** `PRO-CLAUDA.md`, `SOUBORY.txt`
 
-## 2026-12-08
-
-- **upravené (5):** `CLAUDE.md`, `ONBOARDING.md`, `README.md`, `scripts/autosync.sh`, `templates/denni-session.md`
-
-## 2026-12-08
+- **upravené (5):** `CLAUDE.md`, `ONBOARDING.md`, `README.md`, `scripts/autosync.sh`, templates/denni-session.md
 
 - **upravené (1):** `CLAUDE.md`
 
-## 2026-12-08
+- **nové (11):** `.github/ISSUE_TEMPLATE/config.yml`, `.github/ISSUE_TEMPLATE/posudek.yml`, `.github/ISSUE_TEMPLATE/skill.yml`, `.github/ISSUE_TEMPLATE/zpetna-vazba.yml`, startovni-balicek/README.md, startovni-balicek/brand-studio.zip, startovni-balicek/first-reader.zip, startovni-balicek/instrukce-projektu.md, startovni-balicek/prompt-architect.zip, startovni-balicek/thinking-out-loud.zip, startovni-balicek/writing-copy.zip
+- **upravené (6):** `CLAUDE.md`, `JAK-TO-FUNGUJE.md`, `ONBOARDING.md`, `README.md`, `ZPETNA-VAZBA.md`, templates/mobil-session.md
 
-- **nové (11):** `.github/ISSUE_TEMPLATE/config.yml`, `.github/ISSUE_TEMPLATE/posudek.yml`, `.github/ISSUE_TEMPLATE/skill.yml`, `.github/ISSUE_TEMPLATE/zpetna-vazba.yml`, `startovni-balicek/README.md`, `startovni-balicek/brand-studio.zip`, `startovni-balicek/first-reader.zip`, `startovni-balicek/instrukce-projektu.md`, `startovni-balicek/prompt-architect.zip`, `startovni-balicek/thinking-out-loud.zip`, `startovni-balicek/writing-copy.zip`
-- **upravené (6):** `CLAUDE.md`, `JAK-TO-FUNGUJE.md`, `ONBOARDING.md`, `README.md`, `ZPETNA-VAZBA.md`, `templates/mobil-session.md`
+- **upravené (4):** `README.md`, `routines/vecerni-spravce.md`, templates/denni-session.md, `workflows/zmena-struktury.md`
 
-## 2026-12-08
-
-- **upravené (4):** `README.md`, `routines/vecerni-spravce.md`, `templates/denni-session.md`, `workflows/zmena-struktury.md`
-
-## 2026-12-08
-
-- **upravené (4):** `.claude/skills/strecha-fve/assets/nabidka/slides/cena.html`, `knowledge/nastroje/Motion/Remotion skills.md`, `knowledge/remeslo/3d.md`, `"knowledge/vypisky/X sledovan\303\255 design\303\251\305\231i, p\305\231ehled (2026-11-30).md"`
+- **upravené (4):** .claude/skills/strecha-fve/assets/nabidka/slides/cena.html, `knowledge/nastroje/Motion/Remotion skills.md`, `knowledge/remeslo/3d.md`, `"knowledge/vypisky/X sledovan\303\255 design\303\251\305\231i, p\305\231ehled (2026-11-30).md"`
 - **odebrané (1):** `knowledge/nastroje/Obsidian/Obsidian markdown cheatsheet.md`
-
-## 2026-12-08
 
 - **upravené (6):** `USE-CASES.md`, `knowledge/branding/README.md`, `knowledge/pasti.md`, `knowledge/pasti/texty-nabidky-a-dokumenty.md`, `workflows/kickoff.md`, `workflows/start-spoluprace.md`
 
-## 2026-12-08
-
 - **upravené (38):** `.claude/skills/designing-visuals/SKILL.md`, `.claude/skills/zakladani-projektu/SKILL.md`, `USE-CASES.md`, `knowledge/README.md`, `knowledge/branding/Pastier, 4 brand fundamentals R.I.T.I. (Bold Brno 2023).md`, `"knowledge/branding/Workshop osobn\303\255 zna\304\215ky: proces a cvi\304\215en\303\255.md"`, `"knowledge/branding/Zna\304\215ka a identita, pou\304\215en\303\255 z praxe.md"`, `knowledge/branding/cviceni-brand-exploration.md`, `knowledge/branding/hrave-postavickove-identity.md`, `knowledge/branding/nabidky-a-prezentace.md`, `"knowledge/claude-workflow/Anthropic blog a engineering, v\303\275pisky (2026-11).md"`, `knowledge/claude-workflow/Modely, effort, prompty a kontext.md` a dalších 26
 
-## 2026-12-08
-
-- **nové (1):** `.claude/skills/strecha-fve/assets/k2/README.md`
-- **odebrané (8):** `.claude/skills/strecha-fve/assets/k2/basicrail-vlnity-plech.json`, `.claude/skills/strecha-fve/assets/k2/d-dome-6-xpress.json`, `.claude/skills/strecha-fve/assets/k2/falc-svorky.json`, `.claude/skills/strecha-fve/assets/k2/obecne.json`, `.claude/skills/strecha-fve/assets/k2/s-dome-6-xpress.json`, `.claude/skills/strecha-fve/assets/k2/singlerail-splicefoot.json`, `.claude/skills/strecha-fve/assets/k2/singlerail-stresni-hak.json`, `.claude/skills/strecha-fve/assets/k2/stokrouby.json`
-- **upravené (16):** `JAK-TO-FUNGUJE.md`, `KONTAKT.md`, `"knowledge/claude-workflow/claude.ai n\303\241pov\304\233da a novinky, v\303\275pisky (2026-11).md"`, `knowledge/pasti.md`, `knowledge/pasti/system-a-nastroje.md`, `knowledge/reference/inspirace-a-zajimavosti.md`, `knowledge/remeslo/ai-znaky-v-prispevcich.md`, `knowledge/uceni/Lessons learned Claude.md`, `knowledge/z-praxe-apple-notes/README.md`, `routines/vecerni-spravce.md`, `standards/spoluprace-s-kubou.md`, `templates/denni-session.md` a dalších 4
-
-## 2026-12-08
+- **nové (1):** .claude/skills/strecha-fve/assets/k2/README.md
+- **odebrané (8):** .claude/skills/strecha-fve/assets/k2/basicrail-vlnity-plech.json, .claude/skills/strecha-fve/assets/k2/d-dome-6-xpress.json, .claude/skills/strecha-fve/assets/k2/falc-svorky.json, .claude/skills/strecha-fve/assets/k2/obecne.json, .claude/skills/strecha-fve/assets/k2/s-dome-6-xpress.json, .claude/skills/strecha-fve/assets/k2/singlerail-splicefoot.json, .claude/skills/strecha-fve/assets/k2/singlerail-stresni-hak.json, .claude/skills/strecha-fve/assets/k2/stokrouby.json
+- **upravené (16):** `JAK-TO-FUNGUJE.md`, `KONTAKT.md`, `"knowledge/claude-workflow/claude.ai n\303\241pov\304\233da a novinky, v\303\275pisky (2026-11).md"`, `knowledge/pasti.md`, `knowledge/pasti/system-a-nastroje.md`, `knowledge/reference/inspirace-a-zajimavosti.md`, `knowledge/remeslo/ai-znaky-v-prispevcich.md`, `knowledge/uceni/Lessons learned Claude.md`, `knowledge/z-praxe-apple-notes/README.md`, `routines/vecerni-spravce.md`, `standards/spoluprace-s-kubou.md`, templates/denni-session.md a dalších 4
 
 - **upravené (44):** `.claude/skills/ai-video-prompting/references/kling.md`, `.claude/skills/brand-studio/SKILL.md`, `.claude/skills/brand-studio/tests.md`, `.claude/skills/harvesting-know-how/SKILL.md`, `.claude/skills/nano-banana-prompting/SKILL.md`, `.claude/skills/zakladani-projektu/SKILL.md`, `USE-CASES.md`, `knowledge/branding/Pastier, 4 brand fundamentals R.I.T.I. (Bold Brno 2023).md`, `knowledge/branding/README.md`, `knowledge/branding/brand-manual.md`, `knowledge/branding/brand-soubory-pro-ai.md`, `knowledge/branding/claimy-a-regulace.md` a dalších 32
 - **nové (1):** `knowledge/branding/znacka-jako-duvera.md`
-- **odebrané (1):** `routines/dashboard-rozvoje.md`
-
-## 2026-12-08
+- **odebrané (1):** routines/dashboard-rozvoje.md
 
 Mimořádný export (do pátku 11. 12. jdou novinky průběžně, pak zase jednou týdně).
 
@@ -167,80 +142,44 @@ Mimořádný export (do pátku 11. 12. jdou novinky průběžně, pak zase jedno
 
 ## 2026-12-07
 
-- **upravené (11):** `.claude/skills/writing-copy/references/anti-slop.md`, `knowledge/README.md`, `knowledge/branding/ai-v-brandingu.md`, `knowledge/branding/brand-soubory-pro-ai.md`, `knowledge/pasti/system-a-nastroje.md`, `knowledge/remeslo/README.md`, `knowledge/remeslo/motion.md`, `knowledge/remeslo/svycarsky-grid-fotokniha.md`, `knowledge/vypisky/README.md`, `routines/strycek-zalozky.md`, `templates/denni-session.md`
+- **upravené (11):** `.claude/skills/writing-copy/references/anti-slop.md`, `knowledge/README.md`, `knowledge/branding/ai-v-brandingu.md`, `knowledge/branding/brand-soubory-pro-ai.md`, `knowledge/pasti/system-a-nastroje.md`, `knowledge/remeslo/README.md`, `knowledge/remeslo/motion.md`, `knowledge/remeslo/svycarsky-grid-fotokniha.md`, `knowledge/vypisky/README.md`, `routines/strycek-zalozky.md`, templates/denni-session.md
 - **nové (7):** `knowledge/reference/README.md`, `knowledge/reference/ai-design-nastroje-a-postupy.md`, `knowledge/reference/claude-design-videa.md`, `knowledge/reference/inspirace-a-zajimavosti.md`, `knowledge/reference/portfolia-a-profily.md`, `knowledge/reference/poznatky.md`, `knowledge/remeslo/ai-znaky-v-prispevcich.md`
-
-## 2026-12-07
 
 - **upravené (2):** `CLAUDE.md`, `scripts/start-ctenare.py`
 
-## 2026-12-07
-
 - **upravené (1):** `routines/vecerni-spravce.md`
-
-## 2026-12-07
 
 - **upravené (5):** `CLAUDE.md`, `ONBOARDING.md`, `README.md`, `ZPETNA-VAZBA.md`, `scripts/start-ctenare.py`
 - **nové (1):** `KONTAKT.md`
 
-## 2026-12-07
-
 - **upravené (4):** `CLAUDE.md`, `ONBOARDING.md`, `README.md`, `scripts/start-ctenare.py`
 - **nové (1):** `ZPETNA-VAZBA.md`
 
-## 2026-12-07
-
 - **upravené (1):** `scripts/start-ctenare.py`
-
-## 2026-12-07
 
 - **upravené (1):** `README.md`
 
-## 2026-12-07
-
-- **upravené (1):** `scripts/start-ctenare.py`
-
-## 2026-12-07
-
 - **upravené (3):** `ONBOARDING.md`, `onboarding/dotaznik.html`, `onboarding/vzhled/README.md`
-
-## 2026-12-07
 
 - **upravené (3):** `ONBOARDING.md`, `onboarding/vlastni-vzhled.html`, `onboarding/vzhled/README.md`
 
-## 2026-12-07
-
 - **upravené (5):** `ONBOARDING.md`, `onboarding/dotaznik.html`, `onboarding/dotaznik.js`, `onboarding/vlastni-vzhled.html`, `onboarding/vzhled/README.md`
-
-## 2026-12-07
 
 - **upravené (4):** `ONBOARDING.md`, `knowledge/pasti.md`, `memory/ja.md`, `onboarding/dotaznik.html`
 
-## 2026-12-07
-
-- **upravené (7):** `ONBOARDING.md`, `memory/ja.md`, `onboarding/dotaznik.html`, `onboarding/vzhled/README.md`, `onboarding/vzhled/vykres.css`, `routines/vecerni-spravce.md`, `templates/denni-session.md`
+- **upravené (7):** `ONBOARDING.md`, `memory/ja.md`, `onboarding/dotaznik.html`, `onboarding/vzhled/README.md`, `onboarding/vzhled/vykres.css`, `routines/vecerni-spravce.md`, templates/denni-session.md
 - **nové (3):** `onboarding/dotaznik.css`, `onboarding/dotaznik.js`, `onboarding/vlastni-vzhled.html`
-
-## 2026-12-07
 
 - **upravené (5):** `CLAUDE.md`, `ONBOARDING.md`, `README.md`, `memory/ja.md`, `scripts/start-ctenare.py`
 - **nové (6):** `onboarding/dotaznik.html`, `onboarding/vzhled/README.md`, `onboarding/vzhled/cisty.css`, `onboarding/vzhled/vychozi.css`, `onboarding/vzhled/vykres.css`, `onboarding/vzhled/zvyraznovac.css`
 
-## 2026-12-07
-
 - **upravené (1):** `routines/README.md`
 
-## 2026-12-07
+- **upravené (3):** `README.md`, `scripts/kontrola-odkazu.py`, scripts/mapa.py
 
-- **upravené (3):** `README.md`, `scripts/kontrola-odkazu.py`, `scripts/mapa.py`
+- **upravené (29):** .claude/skills/strecha-fve/SKILL.md, .claude/skills/strecha-fve/assets/canvas/Vyroba.dc.html, .claude/skills/strecha-fve/assets/nabidka/slides/navrh.html, .claude/skills/strecha-fve/assets/nabidka/slides/vyroba.html, .claude/skills/strecha-fve/references/nabidka-rozsirena-rd.md, .claude/skills/strecha-fve/references/nabidka-slidy.md, .claude/skills/strecha-fve/references/pravidla.md, .claude/skills/strecha-fve/references/rovna.md, .claude/skills/strecha-fve/references/zakazka.md, .claude/skills/strecha-fve/scripts/bilance.py, .claude/skills/strecha-fve/scripts/model_rd.py, .claude/skills/strecha-fve/scripts/plan_rovna.py a dalších 17
+- **nové (3):** .claude/skills/strecha-fve/scripts/pvgis.py, .claude/skills/strecha-fve/scripts/stin_rok.py, .claude/skills/strecha-fve/scripts/vynos.py
 
-## 2026-12-07
-
-- **upravené (29):** `.claude/skills/strecha-fve/SKILL.md`, `.claude/skills/strecha-fve/assets/canvas/Vyroba.dc.html`, `.claude/skills/strecha-fve/assets/nabidka/slides/navrh.html`, `.claude/skills/strecha-fve/assets/nabidka/slides/vyroba.html`, `.claude/skills/strecha-fve/references/nabidka-rozsirena-rd.md`, `.claude/skills/strecha-fve/references/nabidka-slidy.md`, `.claude/skills/strecha-fve/references/pravidla.md`, `.claude/skills/strecha-fve/references/rovna.md`, `.claude/skills/strecha-fve/references/zakazka.md`, `.claude/skills/strecha-fve/scripts/bilance.py`, `.claude/skills/strecha-fve/scripts/model_rd.py`, `.claude/skills/strecha-fve/scripts/plan_rovna.py` a dalších 17
-- **nové (3):** `.claude/skills/strecha-fve/scripts/pvgis.py`, `.claude/skills/strecha-fve/scripts/stin_rok.py`, `.claude/skills/strecha-fve/scripts/vynos.py`
-
-## 2026-12-07
-
-- **upravené (18):** `.claude/settings.json`, `CLAUDE.md`, `ONBOARDING.md`, `README.md`, `knowledge/branding/cviceni-brand-exploration.md`, `knowledge/branding/nabidky-a-prezentace.md`, `knowledge/claude-workflow/Modely, effort, prompty a kontext.md`, `knowledge/pasti.md`, `knowledge/pasti/system-a-nastroje.md`, `routines/README.md`, `standards/spoluprace-s-kubou.md`, `templates/denni-session.md` a dalších 6
-- **nové (3):** `USE-CASES.md`, `scripts/mapa.py`, `scripts/start-ctenare.py`
+- **upravené (18):** `.claude/settings.json`, `CLAUDE.md`, `ONBOARDING.md`, `README.md`, `knowledge/branding/cviceni-brand-exploration.md`, `knowledge/branding/nabidky-a-prezentace.md`, `knowledge/claude-workflow/Modely, effort, prompty a kontext.md`, `knowledge/pasti.md`, `knowledge/pasti/system-a-nastroje.md`, `routines/README.md`, `standards/spoluprace-s-kubou.md`, templates/denni-session.md a dalších 6
+- **nové (3):** `USE-CASES.md`, scripts/mapa.py, `scripts/start-ctenare.py`
 

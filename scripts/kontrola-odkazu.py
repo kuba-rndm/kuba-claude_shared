@@ -1,17 +1,17 @@
 #!/usr/bin/env python3
-"""Find broken internal references across all repos in ~/ja/git.
+"""Find broken internal references in this repo.
 
 Checks in every .md file: markdown links [x](path), wikilinks [[path]], and backtick paths that point into the
 workspace (`client-x/...`, `kuba-claude/...`, `docs/...`, `../...`, anything ending in .md/.json/.py/.sh that
-contains a slash). A reference is fine if it resolves relative to the file, to its repo root, or to ~/ja/git.
+contains a slash). A reference is fine if it resolves relative to the file, or to the repo root.
 Skips refs into repos not cloned here (check-registry.sh reports those), URLs, placeholders (<...>, RRRR, XY, *), generated _mapa files and templates' example paths.
 Usage: python3 kuba-claude/scripts/kontrola-odkazu.py [--quiet]   (exit 0 always; prints one line per broken ref)
-Writes the result to ~/ja/git/.claude/broken-links.txt for the evening steward.
+Writes the result to .claude/broken-links.txt for the evening steward.
 """
 import os, re, sys
 
-ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-SKIP_DIRS = {".git", "node_modules", "_mapa", "kuba-claude_shared", ".obsidian", "public", "Kuba von Git", "puvodni", "99 Archiv"}
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # this repo only
+SKIP_DIRS = {".git", "node_modules", "_mapa", ".obsidian", "public", "Kuba von Git", "puvodni", "99 Archiv"}
 SKIP_FILES = ("templates/", "claude-inventar.md", "/podklady/", "LOG.md", "04 Log/")  # templates use placeholders; snapshots and logs are history
 MD_LINK = re.compile(r"\[[^\]]*\]\(([^)\s]+)\)")
 WIKI = re.compile(r"\[\[([^\]|#]+)")

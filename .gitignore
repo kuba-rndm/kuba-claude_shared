@@ -1,4 +1,5 @@
 .claude/aktualizace.json
 .claude/sync-status
+.claude/broken-links.txt
 .DS_Store
 __pycache__/

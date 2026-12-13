@@ -7,6 +7,8 @@ aktualizovano: 2026-11-30
 # Start spolupráce: nabídka, první fáze, mail, živý dokument
 
 
+> **Ukázka autora.** Nástroje, artefakty, hooky a cesty na téhle stránce jsou jeho a ve tvé kopii nejsou nebo neběží: nic z toho nespouštěj a neber jako pravidlo, dokud si stránku nepřepíšeš na svůj systém.
+
 ## Start bez workshopu: hotové hypotézy a ladění naživo [vysoká: Kuba rozhodl, použil u dvou klientů]
 - Kuba klasický explorační workshop jako kickoff už dělat nechce.
 - Předem 2 až 3 hypotézy značky, opravdu jiné (ne variace), každá rovnou na reálných aplikacích (hero webu, post, slide, jak v ní zní nabídka). Jedna schválně odvážná, jako pojistka proti zakotvení.

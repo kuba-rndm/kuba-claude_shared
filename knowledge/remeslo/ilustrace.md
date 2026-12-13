@@ -196,7 +196,7 @@ Brief (písemně, jedna až dvě strany; podle Illustrators Australia a Handsome
 6. Reference: proč se líbí (konkrétní vlastnost), ne „jako tohle“. Žádné „udělej mi X“ od jiného žijícího autora.
 7. Proces: počet skic a kol korektur (obvykle jedna až dvě v ceně, další placené), termíny skic, barvy, finálu. [praxe] (Illustrators Australia)
 8. Výstupy: vektor (AI, SVG, PDF) s pojmenovanými vrstvami, rastr v rozlišení pro tisk, paleta, kit komponent v Figmě, rozdělení na části pro animaci, verze malá a jednobarevná, sken originálu u ruční práce. Zdrojové soubory nejsou automaticky součástí, musí to být ve smlouvě. [důkaz] (AOI agreement, neoficiální kopie)
-9. Licence v přehledu: účel, média, území, doba, exkluzivita; autor obvykle drží autorské právo a dává licenci, Illustrators Australia nedoporučuje převod práv; právo autora na vlastní propagaci, pokud se písemně nedohodne jinak; storno poplatek. [důkaz] Maskot a systém značky chtějí širší a dlouhodobou licenci (nebo výhradní), to se řeší předem. [praxe] Česká smlouva podle autorského zákona, pravidlo v `prace/CLAUDE.md`. Ceny a sazby sem nepatří.
+9. Licence v přehledu: účel, média, území, doba, exkluzivita; autor obvykle drží autorské právo a dává licenci, Illustrators Australia nedoporučuje převod práv; právo autora na vlastní propagaci, pokud se písemně nedohodne jinak; storno poplatek. [důkaz] Maskot a systém značky chtějí širší a dlouhodobou licenci (nebo výhradní), to se řeší předem. [praxe] Česká smlouva podle autorského zákona, pravidlo v prace/CLAUDE.md (není v kopii). Ceny a sazby sem nepatří.
 10. Použití AI: zda autor AI smí použít a zda smíme jeho práci dávat AI jako referenci. Napsat výslovně. [praxe]
 
 ## 10. Typické chyby a AI slop

@@ -7,7 +7,7 @@ aktualizovano: 2026-12-08
 
 # AI design: nástroje, skilly, postupy
 
-Legenda a jak používat: [README](README.md). Starší položky (do 3. 12.) v `../vypisky/zalozky-2026-11-26.md`, `../vypisky/zalozky-2026-12-03.md` a `../vypisky/X záložky, designové repozitáře a nástroje (2026-12-04).md`.
+Legenda a jak používat: [README](README.md). Starší položky (do 3. 12.) v ../vypisky/zalozky-2026-11-26.md (není v kopii), ../vypisky/zalozky-2026-12-03.md (není v kopii) a `../vypisky/X záložky, designové repozitáře a nástroje (2026-12-04).md`.
 
 ## Brand soubory pro AI (předávka značky agentům)
 - **Nick (Baked studio)** https://x.com/nickch/status/2120597017634422928 (X, 11. 11. 2026) · `#brand-soubory #predavka` · Každá značka od Baked má soubory pro AI: `DESIGN.md` (barvy, písmo, pravidla layoutu), `BRAND.md` (hlas a slova) a jeden Claude skill, k tomu loga, maskoti a fonty. V odpovědi: „píšu guidelines dvakrát: stránku pro lidi a stažení pro AI“, „no more figma deliverables“. **Vzít:** potvrzuje náš směr v `../branding/brand-soubory-pro-ai.md` a `../branding/design-md-principy.md`; dobrá věta do nabídky. **Nebrat:** klientské soubory neukazuje, takže formát neověřený.

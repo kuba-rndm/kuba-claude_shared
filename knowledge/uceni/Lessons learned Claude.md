@@ -4,11 +4,19 @@ tema: lessons learned, prace s Claudem
 datum: 2026-11-10
 zdroj: vlastni
 jistota: stredni
-aktualizovano: 2026-12-01
+aktualizovano: 2026-12-08
 ---
 # Lessons learned Claude
 
 Co se pokazilo nebo zadrhlo při práci s Claudem a co příště jinak. Nejnovější týden nahoře. Původ: Vault inbox).
+
+## Týden 8. 12. 2026
+- designové studio AI balíčky, rozcestník a landing page (vlákno 8. 12. u Asset Studia): Kuba chtěl vedle sebe tři jednotky (pěchota, střelec, jízda) v různých stylech, Claude nejdřív ukázal řadu epoch a srovnání sedlo až na druhý pokus. Příště: „ukaž panáčky vedle sebe“ znamená srovnat art direction (pixel art nebo ne, paleta, nálada, technika), ne obsah; u srovnávací řady se nejdřív ujasnit, co je proměnná.
+- designové studio AI balíčky (vlákno 4. 12. u Asset Studia, odvážnější varianta): mlýn a hrad jako ukázka stylu působily moc historicky, Kuba chtěl obyčejný motiv (dům, panáček, strom). Příště: na ukázku stylu brát neutrální běžný motiv, aby klient neřešil námět místo stylu.
+- designové studio AI balíčky (vlákno 23. 11. u Offer Visuals): odeslaný komentář se zpracoval až 2. 12., když se Kuba zeptal, jestli je hotový. Příště: při každé práci na artefaktu nejdřív projít otevřená vlákna odeslaná Claudovi a začít nejstarším.
+- designové studio AI balíčky: 8. 12. přibyly tři komentáře bez Send to Claude (karty a nody v rozcestníku, ilustrace v Offer Visuals, katalogizace v Paper Check), takže zůstávají ležet. Příště: po review poslat vlákna Claudovi jedním klikem, nebo je vložit do konverzace; je to čtvrtý týden se stejným vzorcem.
+- Kalendář 2027 (vlákna 7. 12.): Kuba chtěl abstraktní fotky bez celých lidí a stránky rozložené na hýbatelné prvky, ne vložené jako jeden obrázek; z 21 tipnutých fotek od konkrétního člověka pak část smazal. Příště: v Design artefaktu skládat stránky z prvků a u odhadu autorství fotek rovnou napsat, že jde o tip, a poprosit o album.
+- dashboard: verze a rozkliky (vlákno 7. 12.): přehled zakázky má mít kroky stavby značky v jednom řádku, samostatné výstupy zvlášť a podrobnosti až v detailu. Příště: do karty přehledu dávat jen jeden řádek průběhu a „u koho to teď leží“, zbytek do rozkliku.
 
 ## Týden 1. 12. 2026
 - Vizuály nabídky FVE pro rodinný dům (vlákno 26. 11.): dům v axonometrii byl rozpadlý, protože skript ho skládal jen z ploch střechy; Claude dům překreslil, přidal do skillu nový skript a pravidlo a napsal, které fotky chybí. Příště: když se vizuál rozpadá, hledat příčinu v generátoru a opravit skill, ne jen jeden obrázek, a rovnou říct, jaké podklady by pomohly.

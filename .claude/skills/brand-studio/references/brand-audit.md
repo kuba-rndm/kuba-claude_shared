@@ -1,6 +1,6 @@
 # Brand audit (current brand snapshot)
 
-Extraction method adapted from nexu-io/open-design `skills/brand-extract` (Apache-2.0), commit 556ccc524a803e5d914883d888ee7e15c46b42ce. Review lens adapted from smixs/creative-director-skill (CC BY 4.0), commit ac06eb255371da35d1db0a146dbfcca8c8857543, which open-design only links to.
+Extraction method adapted from nexu-io/open-design skills/brand-extract (není v kopii) (Apache-2.0), commit 556ccc524a803e5d914883d888ee7e15c46b42ce. Review lens adapted from smixs/creative-director-skill (CC BY 4.0), commit ac06eb255371da35d1db0a146dbfcca8c8857543, which open-design only links to.
 
 Use in Project mode for an established brand or a rebrand (`context.md`), in phase 1 (Ponoření) of `workflows/brand-projekt-faze.md`, before any direction work. Output feeds `brand-context.md` (Locked, Open decisions) and the asset audit (keep, fix, drop).
 

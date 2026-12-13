@@ -40,23 +40,28 @@ Navrhni jednu poznámku nebo dokument „O mně a jak spolu pracujeme“ (kdo je
 ### Krok 6: konec
 Vypiš finální shrnutí a seznam, co si vzal a kam to dal. Pak jednou větou nabídni zpětnou vazbu pro autora: https://git.kubanovak.cz/zpetna-vazba (2 minuty). Dál nic netlač: zbytek repa je inspirace na později.
 
-## Skilly (18)
+## Skilly (23)
 
 - **ai-video-prompting**: prompty pro video, reference pro Kling a Seedance
 - **brand-studio**: strategie, positioning, naming, claimy, identita, art direction, manuály, review
 - **brief-z-podkladu**: před prací s hodně podklady z gitu: subagent přečte knowledge, kalibraci, pasti a historii projektu, vrátí krátký brief s pravidly doslova a odkazy; u projektu se ukládá a obnovuje při změně
+- **building-offer-decks**: nabídka nebo návrh jako HTML deck z potvrzených čísel: stálé a strukturované slidy, sloty, kontrola náhledu, čerství recenzenti
 - **designing-visuals**: vizuální craft: typografie, barva, layout, self-critique
+- **drawing-isometric-illustrations**: izometrie budov a objektů ze scény (JSON → SVG), stěny hlídá geom3d, charakter domu z fotek
 - **first-reader**: simulovaní beta čtenáři: kde přestanou číst, co si zapamatují
 - **gemini-oponent**: Gemini jako nezávislý druhý autor a kritik: nejdřív naslepo z briefu, pak v oddělené konverzaci iterace, Claude porovná a udělá finál
 - **harvesting-know-how**: sběr know-how z projektu, konverzace a artefaktů do gitu nebo Vault inboxu
 - **kontrola-dokumentu**: vyplnění a nezávislá kontrola dokumentů s penězi, právem nebo osobními údaji (smlouvy, faktury, nabídky, formuláře): zdroj u každé hodnoty, dva čerství kontroloři
+- **looking-up-cadastre**: půdorys budovy z RÚIAN, vlastník, památková ochrana; veřejné registry ČÚZK
 - **making-skills**: navrhování, psaní, testování a balení skillů
+- **measuring-from-images**: rozměry z fotek, dronu, satelitu a skic: dva odhady, úroveň přesnosti, stop při nesouladu
+- **modeling-sun-and-yield**: poloha slunce, celoroční stín od překážek, výroba FVE z PVGIS
 - **nano-banana-prompting**: prompty pro obraz, prop sheety
+- **packing-modules-on-area**: kolik modulů (panelů) se vejde na plochu se zónami, obě orientace, kandidáti k posouzení
 - **plan-stranka**: plán nebo zadání ke schválení jako interaktivní stránka (strom tvrzení, rozhodnutí s doporučením, jedna odpověď zpět)
 - **project-graveyard**: proč umřely vedlejší projekty v gitu, vzorce a jeden k oživení
 - **prompt-architect**: hotový prompt pro novou konverzaci
 - **running-projects**: jakýkoliv projekt od nápadu k výstupu: log pro Clauda, jaký dokument kdy, zápis, citace, roadmapa, fáze témat
-- **strecha-fve**: střechy FVE: plánek, výkresy a nabídka z fotek a měření
 - **thinking-out-loud**: krátké echo (cíl, platí, otevřené, domněnky) na dlouhou chaotickou zprávu před velkou prací; jen když hrozí špatný výklad
 - **writing-copy**: prodejní copy, headlines, landing pages, e-maily, reklamy
 - **zakladani-projektu**: balík pro nový projekt (instrukce, kontext, knowledgebase)

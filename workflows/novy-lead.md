@@ -6,7 +6,9 @@ aktualizovano: 2026-11-29
 
 # Nový lead: od poptávky po podklad pro nabídku
 
-Co dělat, než je z leadu klient. Založení klientského repa až po domluvě: `novy-klient.md`. Start spolupráce a nabídka: `start-spoluprace.md`. Ocenění: `../standards/oceneni.md`.
+> **Ukázka autora.** Nástroje, artefakty, hooky a cesty na téhle stránce jsou jeho a ve tvé kopii nejsou nebo neběží: nic z toho nespouštěj a neber jako pravidlo, dokud si stránku nepřepíšeš na svůj systém.
+
+Co dělat, než je z leadu klient. Založení klientského repa až po domluvě: `novy-klient.md`. Start spolupráce a nabídka: `start-spoluprace.md`. Ocenění: ../standards/oceneni.md (není v kopii).
 
 ## 1. Kde lead žije [praxe]
 - Jeden projekt „Freelance: nové leady“ pro všechno, co ještě není klient (research firmy, příprava schůzky, kvalifikace, follow-up). Samostatný projekt nebo repo až po domluvě.

@@ -19,7 +19,7 @@ Post tvrdí, že tým Anthropicu dal na GitHub svá nastavení Claude Code. Repa
 | [prompt-eng-interactive-tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial) (40k) | Kurz psaní promptů | Reference. Naše pravidla už jsou v CLAUDE.md a skillu prompt-architect. |
 
 ## Co z toho stojí za zkoušku
-- **enterprise-search:** jeden dotaz prohledá všechny připojené nástroje (Gmail, Drive…) a složí odpověď se zdroji. Přímo řeší mezeru z `knowledge/claude-workflow/Cíl systému.md`: maily a Drive se neindexují. Gmail a Drive tu jako konektory máme. [hypotéza: na našich datech nevyzkoušeno]
+- **enterprise-search:** jeden dotaz prohledá všechny připojené nástroje (Gmail, Drive…) a složí odpověď se zdroji. Přímo řeší mezeru z knowledge/claude-workflow/Cíl systému.md (není v kopii): maily a Drive se neindexují. Gmail a Drive tu jako konektory máme. [hypotéza: na našich datech nevyzkoušeno]
 - **small-business:** 44 skillů a router. Celý ho neinstalovat, překrýval by naše úkoly a peníze. Vzít inspiraci ze tří: `proposal-builder` (nabídky), `invoice-chase` (upomínky faktur), `contract-review` (smlouvy). Přečíst jejich SKILL.md a nápady vložit do našich postupů.
 - **productivity, operations:** neinstalovat, náš systém úkolů a logu dělá totéž.
 

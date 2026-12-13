@@ -7,7 +7,7 @@ aktualizovano: 2026-11-30
 
 # Pasti: Čísla, měření, skilly a šablony (hlavně FVE)
 
-Čti, když úkol spadá sem (výpočty, rozměry, skill strecha-fve, šablony se sloty). Obecné pasti jsou v `../pasti.md` (povinné). Formát řádku: co se pokazilo → pravidlo (zdroj, datum). Nové na konec.
+Čti, když úkol spadá sem (výpočty, rozměry, skilly na měření, slunce a rozmístění (i klientský strecha-fve), šablony se sloty). Obecné pasti jsou v `../pasti.md` (povinné). Formát řádku: co se pokazilo → pravidlo (zdroj, datum). Nové na konec.
 
 - Claude ladil parametry, dokud počty neseděly se screenshotem z cizího nástroje, a jedno nastavení z něj vyčetl špatně → rozdíl proti cizímu výstupu vysvětluj pravidly ze zdroje (návod, norma), ne laděním čísel. Když rozdíl zůstává, zeptej se na nastavení nástroje. (FVE klient, 20. 11. 2026)
 - Kvůli jednomu sporně změřenému rozměru se přeškáloval celý model, i když ostatní data seděla → sporný rozměr ověř proti ostatním (musí se sečíst), vypiš tabulku rozdílů s hypotézou. Nikdy neškáluj celek kvůli jedné hodnotě. Nejasné ruční poznámky vypiš a zeptej se. (FVE klient, 4. 11. 2026)

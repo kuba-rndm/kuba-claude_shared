@@ -110,7 +110,7 @@ Písemný brief obsahuje [praxe] (Illustrators Australia, Handsome Frank):
 - počet obrazů, formáty, co musí jít vyjmout jako samostatné prvky (Tesco: extrahovatelné prvky pro různé plochy obalu);
 - povinné prvky (produkt, obal musí být čitelný, logo místo), paleta značky, co je tabu;
 - reference jako směr, ne předlohu ke kopii; ukázat i hodnotový náčrtek;
-- licence: účel, média, území, doba; autor obvykle drží copyright a dává licenci; v ceně jedna až dvě korektury, další placené; storno poplatek. Česká strana: smlouva podle autorského zákona, kontrolovat s pravidlem v `prace/CLAUDE.md`. [praxe]
+- licence: účel, média, území, doba; autor obvykle drží copyright a dává licenci; v ceně jedna až dvě korektury, další placené; storno poplatek. Česká strana: smlouva podle autorského zákona, kontrolovat s pravidlem v prace/CLAUDE.md (není v kopii). [praxe]
 - Postup: skica v hodnotách → barevná skica → finální obraz → foto nebo sken originálu ve vysokém rozlišení (kdo fotí a v jaké kvalitě, patří do zadání). [praxe]
 
 ## 7. Právo a etika

@@ -7,6 +7,8 @@ aktualizovano: 2026-11-30
 
 # Kickoff: první schůzka s novým klientem
 
+> **Ukázka autora.** Nástroje, artefakty, hooky a cesty na téhle stránce jsou jeho a ve tvé kopii nejsou nebo neběží: nic z toho nespouštěj a neber jako pravidlo, dokud si stránku nepřepíšeš na svůj systém.
+
 První schůzka je před nabídkou. Nejde o workshop (explorační workshop jako kickoff Kuba dělat nechce, `start-spoluprace.md`), ale o rozhovor, ze kterého jde postavit brief a nacenění. Kickoff po podpisu (pracovní session s hypotézami) řeší `start-spoluprace.md`.
 
 ## Cíl schůzky
@@ -49,7 +51,7 @@ Při víc rozhodovatelích: každý vyplní sám. Rozpory mezi odpověďmi jsou 
 | 15 až 20 min | zákazníci a situace | ptát se na konkrétní poslední případy, ne na obecné názory |
 | 10 min | konkurence a kategorie | ukázat 2 až 3 pozorování z přípravy jako otázku, ne verdikt |
 | 10 min | stávající aktiva | držet, rozvíjet, pustit |
-| 10 min | rozhodování, rozpočet, termín | rozpočet jednou otázkou (`../standards/oceneni.md`) |
+| 10 min | rozhodování, rozpočet, termín | rozpočet jednou otázkou (../standards/oceneni.md (není v kopii)) |
 | 5 min | shrnutí a další krok | co pošlou, co pošle Kuba, datum |
 
 Na videohovoru se dobře rozhoduje, hůř generuje (`workshopy.md`, Brucks a Levav 2022): otevřené otázky na vize radši písemně předem.
@@ -108,4 +110,4 @@ Postup skillu `running-projects`, část After a meeting. Navíc u první schůz
 5. **`prace/<klient>/docs/ceny.md`:** rozpočet a vše o penězích, nikdy do klientského repa ani `kuba-claude`.
 6. **`LOG.md`** projektu a řádek do `memory/projekty.md`.
 7. Úkoly a termíny Kubovi (úkolník, kalendář) podle `CLAUDE.md`.
-8. Další krok: nabídka podle `start-spoluprace.md` a `../standards/oceneni.md`; claude.ai projekt podle skillu `zakladani-projektu`; repo podle `novy-klient.md`, až je jasné, že se jede.
+8. Další krok: nabídka podle `start-spoluprace.md` a ../standards/oceneni.md (není v kopii); claude.ai projekt podle skillu `zakladani-projektu`; repo podle `novy-klient.md`, až je jasné, že se jede.

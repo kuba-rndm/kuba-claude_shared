@@ -9,6 +9,8 @@ stav: aktivní
 
 # Zdroje týdenního radaru
 
+> **Ukázka autora.** Nástroje, artefakty, hooky a cesty na téhle stránce jsou jeho a ve tvé kopii nejsou nebo neběží: nic z toho nespouštěj a neber jako pravidlo, dokud si stránku nepřepíšeš na svůj systém.
+
 Master je tady. Při další úpravě rutiny přepsat její prompt, ať čte tenhle soubor, a projektovou kopii smazat. Zdroje ověřené načtením 23. 10. 2026 jsou označené.
 
 ## Pravidla výběru

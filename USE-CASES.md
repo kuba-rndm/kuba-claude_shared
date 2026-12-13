@@ -4,7 +4,7 @@ Skutečné úkoly z provozu jednoho designéra na volné noze, bez jmen a detail
 
 ## Klientská práce
 - **Rebranding od dotazníku po manuál:** dotazník pro klienta (hodnocení obrázků jedním kliknutím, vše na jednu obrazovku), výsledky jako infografika v jeho brandu, 3 až 5 směrů na plátně, deck výběru. Skilly `brand-studio`, `designing-visuals`, šablona `templates/client-repo/`.
-- **Klient z FVE (soláry, nabíječky, celý ekosystém):** ze satelitu a fotek plánek střechy, rozmístění panelů, izometrie domu, montážní karta a nabídkový deck. Skill `strecha-fve`, ukázky v `ukazky/fve/`.
+- **Klient z FVE (soláry, nabíječky, celý ekosystém):** ze satelitu a fotek rozměry střechy, katastr, rozmístění panelů, slunce a výroba, izometrie domu a nabídkový deck. Skilly `measuring-from-images`, `looking-up-cadastre`, `packing-modules-on-area`, `modeling-sun-and-yield`, `drawing-isometric-illustrations`, `building-offer-decks`.
 - **klient B:** navigace a tiskoviny (permanentky, obálky), varianty z palet značky; podklady drží v soukromém repu, ven jen poučení.
 - **klient A:** úklid značky, web po verzích s vrstvou „zadání bloku“ přes design, polep auta z reálného tvaru vozu.
 - **klient C:** široká explorace obalů (fotorealistické AI obaly v prostředí plus plochá editovatelná čela), série v jednom stylu.
@@ -30,7 +30,7 @@ Skutečné úkoly z provozu jednoho designéra na volné noze, bez jmen a detail
 - **Sebevylepšování:** když Clauda opravíš podruhé, opraví pravidlo, skill nebo šablonu, ne jen výstup.
 - **Sběr know-how:** z konverzace nebo projektu vytáhne postupy, prompty a pasti do `knowledge/`. Skill `harvesting-know-how`.
 - **Záložky a výpisky:** odkazy z X, Threads a YouTube projde, shrne do `knowledge/vypisky/` a nejlepší dá na čtecí seznam.
-- **Mapa v Obsidianu:** `scripts/mapa.py` udělá z rep graf; Obsidian jako okno do gitu.
+- **Mapa v Obsidianu:** autor má skript, který z rep udělá síť rozcestníků (`_mapa/`) a Obsidian z ní graf. V kopii není, počítá s jeho složkami; řekni Claudovi, ať ti postaví podobný pro tvoje repa.
 - **Časované připomínky:** „v 9:10 se mě zeptej, jestli jsem poslal X“; ptá se každá session.
 
 ## Osobní věci (bez detailů)

@@ -16,7 +16,7 @@ The working session should carry only what the task needs. This skill moves the 
 - Safeguards never move into a brief: they stay in the core `CLAUDE.md`.
 
 ## Steps
-1. Find the project's log folder: `python3 scripts/projekt-log.py <project|path>`. The saved brief lives next to its `LOG.md` as `brief-z-podkladu.md` (in `prace/<client>/` for shared client repos, never in a public repo). For a task with no project, do not save it.
+1. Find the project's log folder: the project's `LOG.md` in its folder (template `templates/project/LOG.md`). The saved brief lives next to its `LOG.md` as `brief-z-podkladu.md` (in `prace/<client>/` for shared client repos, never in a public repo). For a task with no project, do not save it.
 2. If it exists, read its header (date, commits, sources). Refresh when `git -C . log --oneline <kuba-claude commit>..HEAD -- <its sources>` or `git -C <project repo> log --oneline <project commit>..HEAD` lists anything that touches the task (a new decision, phase, Kuba comment, calibration pattern, changed rule); otherwise read the saved brief and skip the subagent.
 3. Otherwise start one subagent (Agent tool, general-purpose). Model: Sonnet for gathering and quoting; Opus when choosing what matters is itself the hard judgment (a new brand direction, a key offer). Give it the brief below, filled in.
 4. Read the returned brief critically: does every rule carry a path and a line, is anything from the task's domain entry page missing? Fix gaps by reading the cited line yourself.

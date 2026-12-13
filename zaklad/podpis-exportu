@@ -1,0 +1,4 @@
+# Podpisový klíč exportů sdíleného systému. scripts/start-ctenare.py ověřuje každou aktualizaci
+# (git verify-commit) proti tomuhle souboru z verze, kterou už máš. Neměň ho ručně.
+# Otisk: SHA256:rDGh+3FzJr5p3PyazUD8PP+gMZeI0gnj/HFyV/J68PY
+kuba-claude-export namespaces="git" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIARZdsP8RIhmDFyrysW2Bbh63Z3TX0Ccq9HcEhfGUOo1

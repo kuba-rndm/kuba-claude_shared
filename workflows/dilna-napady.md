@@ -6,6 +6,8 @@ aktualizovano: 2026-11-29
 
 # Dílna: sparring nad nápady
 
+> **Ukázka autora.** Nástroje, artefakty, hooky a cesty na téhle stránce jsou jeho a ve tvé kopii nejsou nebo neběží: nic z toho nespouštěj a neber jako pravidlo, dokud si stránku nepřepíšeš na svůj systém.
+
 Šablona projektu pro Kubovy nápady (appky, sbírky, craft, zážitky). Projekt Dílna ji používá.
 
 ## Dvě koleje [praxe]

@@ -65,7 +65,7 @@ Každou položku zařadit do jedné nebo víc kolonek (tabulka: citace, odkaz, d
 - Výstup do přípravy kickoffu: 3 až 5 pozorování, top 6 citací, tabulka kódů, co chybí a které zdroje se nenačetly.
 
 ## Instalovat skill last30days? Ne
-- Potřebuje Python 3.12 a víc, Node, volitelně yt-dlp; 169 modulů v `scripts/lib`, píše do `~/.config/last30days/` a `~/Documents/Last30Days`, nabízí čtení cookies z prohlížeče (se souhlasem) a placené klíče (ScrapeCreators, xAI, OpenAI, Perplexity a další).
+- Potřebuje Python 3.12 a víc, Node, volitelně yt-dlp; 169 modulů v scripts/lib (není v kopii), píše do `~/.config/last30days/` a `~/Documents/Last30Days`, nabízí čtení cookies z prohlížeče (se souhlasem) a placené klíče (ScrapeCreators, xAI, OpenAI, Perplexity a další).
 - Bez klíčů jede Reddit, Hacker News, Polymarket a GitHub. České zdroje (Heureka, Google recenze, Facebook skupiny, diskuze) nepokrývá vůbec.
 - Kontrakt skillu zakazuje režim jen s WebSearch, takže bez instalace motoru ho nejde použít „napůl“.
 - Kdyby přesto: projít kód (hlavně síťová volání, cookies a vendorovaný klient pro X), spustit jen bez klíčů a bez cookies, a to až s Kubovým ano. Pro brand práci v Česku to nestojí za to; metoda výše dá to podstatné.

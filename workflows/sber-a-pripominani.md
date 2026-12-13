@@ -7,6 +7,8 @@ aktualizovano: 2026-12-09
 
 # Sběr, katalog a připomínání
 
+> **Ukázka autora.** Nástroje, artefakty, hooky a cesty na téhle stránce jsou jeho a ve tvé kopii nejsou nebo neběží: nic z toho nespouštěj a neber jako pravidlo, dokud si stránku nepřepíšeš na svůj systém.
+
 Claude si z rozhovoru do rozhovoru nic nepamatuje. Paměť musí mít místo, kam se píše: **log** (co se stalo) a **úkoly** (co se má stát). Všechno ostatní, připomínky, časy, schůzky, dohledávání, stojí na těch dvou.
 
 Nemusí to být git. Stačí jeden nativní dokument (Claude Docs, Google Doc, Notion, Apple Notes), do kterého Claude umí psát. Git přidá historii a vyhledávání, dokument je jednodušší na start.
@@ -60,7 +62,7 @@ Syntax Obsidian Tasks funguje v gitu i v obyčejném dokumentu: `[ ]` otevřené
 ## 5. Připomínání
 Tři úrovně podle toho, jak moc to bolí, když se zapomene:
 1. **Úkol s datem**: běžné věci. Ranní přehled ukáže, co je dnes a zítra.
-2. **Časovaná připomínka v rozhovoru**: „v 9:10 se mě zeptej, jestli jsem poslal nabídku“. V Claude Code hook při každé zprávě (vzor `scripts/pripominky.py`: od času se každá session nejdřív zeptá, nejvýš jednou za 30 minut). Bez hooků: řádek v dokumentu Připomínky a v instrukcích „na začátku rozhovoru zkontroluj Připomínky, co je po čase, se zeptej“.
+2. **Časovaná připomínka v rozhovoru**: „v 9:10 se mě zeptej, jestli jsem poslal nabídku“. V Claude Code hook při každé zprávě (vzor scripts/pripominky.py (není v kopii): od času se každá session nejdřív zeptá, nejvýš jednou za 30 minut). Bez hooků: řádek v dokumentu Připomínky a v instrukcích „na začátku rozhovoru zkontroluj Připomínky, co je po čase, se zeptej“.
 3. **Kalendář**: jen vážné věci s následky (schůzka, platba, právní nebo klientský termín), každá věc nejvýš jednou, žádné opakované série. Kalendář, který je plný drobností, přestaneš číst.
 
 Notifikace z plánované úlohy často nedojde, když zrovna pracuješ v jiném okně. Připomínka v rozhovoru, kam stejně píšeš, funguje spolehlivěji.

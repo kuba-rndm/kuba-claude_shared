@@ -43,5 +43,5 @@ Cíl v gitu: knowledge/pasti.md
 | `templates/prompts/<název>.md` | proven prompts in full |
 | `.claude/skills/<název>/` | skill changes: PR, merge it yourself and tell Kuba in one line |
 | `routines/<název>.md` | scheduled task prompts |
-| `memory/projekty.md`, `memory/lide.md`, `memory/glosar.md` | changing facts: project status, work contacts (role only), Kuba's terms |
+| `memory/projekty.md`, memory/lide.md (není v kopii), `memory/glosar.md` | changing facts: project status, work contacts (role only), Kuba's terms |
 | client repo `client-<name>` | only-this-client facts and decisions (`docs/decisions/`) |

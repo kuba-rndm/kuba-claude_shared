@@ -1,0 +1,11 @@
+{
+  "reference": [
+    {"nazev": "taška, krycí šířka", "px": 41.5, "m": 0.30},
+    {"nazev": "auto, délka", "px": 640, "m": 4.6},
+    {"nazev": "dlažba 50 cm", "px": 69, "m": 0.50}
+  ],
+  "rozmery": [
+    {"nazev": "okap", "data": 14.0, "zed": true, "presah": 0.6, "zdroj": "katastr", "px": 2105}
+  ],
+  "body": {"pocatek_px": [412, 300], "body_px": {"roh1": [412, 300], "roh2": [2517, 300]}}
+}

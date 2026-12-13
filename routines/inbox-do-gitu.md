@@ -5,14 +5,16 @@ kde: Claude Code cloud session s repem <github-ucet>/kuba-claude (jen jedno repo
 vstup: Claude Doc Vault inbox ((soukromý artefakt))
 vystup: commity do kuba-claude main (běžné), PR pro změny pravidel
 stav: aktivní (scheduled task "Vault inbox do kuba-claude", první běh 29. 11. 2026)
-zpracovano_do: 2026-12-01 (Tab 1: všechny záznamy s datem do 1. 12. 2026 včetně jsou v gitu; záložky projektů viz inbox-zpracovano.md)
+zpracovano_do: 2026-12-08 (Tab 1: všechny záznamy s datem do 8. 12. 2026 včetně jsou v gitu; záložky projektů viz inbox-zpracovano.md)
 ---
+
+> **Ukázka autora.** Nástroje, artefakty, hooky a cesty na téhle stránce jsou jeho a ve tvé kopii nejsou nebo neběží: nic z toho nespouštěj a neber jako pravidlo, dokud si stránku nepřepíšeš na svůj systém.
 
 Goal: move new entries from Kuba's Vault inbox doc into this repo, so every project can read them from git.
 
 1. Read `CLAUDE.md`, `knowledge/branding/README.md`, `knowledge/pasti.md` and `routines/inbox-do-gitu.md` (the `zpracovano_do` date).
 3. For each entry decide the target, using the entry's "Cíl v gitu" as a hint: `knowledge/pasti.md` (format "co se pokazilo → pravidlo"), `knowledge/branding/<topic>.md`, `knowledge/claude-workflow/`, `knowledge/napady.md`, `workflows/`, `templates/prompts/`, `standards/` or `.claude/skills/` (these two only as a proposal in a PR). Merge duplicates, update existing notes instead of adding contradicting ones, keep frontmatter zdroj, jistota, aktualizovano.
 4. No client data: replace client names with a type ("FVE klient"), drop prices, contracts, people.
-5. Update `zpracovano_do` in this file to the newest processed date. Add the processed project tab headings to `routines/inbox-zpracovano.md` (create it, one heading per line under the tab name). Do not edit the doc itself.
+5. Update `zpracovano_do` in this file to the newest processed date. Add the processed project tab headings to routines/inbox-zpracovano.md (není v kopii) (create it, one heading per line under the tab name). Do not edit the doc itself.
 6. Run `scripts/autosync.sh` before you finish (routine writes go to main, rule changes to a PR).
 7. Report in Czech, max 5 lines: how many entries, where they went, what you skipped and why, link to any PR.

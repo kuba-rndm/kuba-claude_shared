@@ -16,7 +16,7 @@ Open-source harness pro agenty, kteří pracují hodiny. Jako backend umí Claud
 
 ## Co jsme převzali (27. 11. 2026)
 - **Ověřený stav místo tvrzení, povinný řádek „Další:“, strop dvou pokusů a seznam položek pro velké dávky:** `templates/stav-behu.md`, `workflows/dlouhy-autonomni-beh.md`, CLAUDE.md bod 6.
-- **Lísteček stavu u plánovaných úloh:** `.claude/routine-status/<id>`, hlídí ho `scripts/check-registry.sh`.
+- **Lísteček stavu u plánovaných úloh:** `.claude/routine-status/<id>`, hlídí ho scripts/check-registry.sh (není v kopii).
 - **Auditor v čistém kontextu u večerního správce:** krok 5b.
 
 ## Co ne

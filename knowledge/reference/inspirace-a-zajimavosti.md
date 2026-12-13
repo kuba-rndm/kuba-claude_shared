@@ -7,7 +7,7 @@ aktualizovano: 2026-12-07
 
 # Inspirace a zajímavosti
 
-Legenda a jak používat: [README](README.md). Osobní témata (rodičovství, jídlo, zdraví, návyky) se tu jen počítají, návrhy jdou do `../zivot/`.
+Legenda a jak používat: [README](README.md). Osobní témata (rodičovství, jídlo, zdraví, návyky) se tu jen počítají, návrhy jdou do ../zivot/ (není v kopii).
 
 ## Weby, umělci, kurátorské seznamy
 - **nwg.j, internet gems** https://www.instagram.com/p/Df8RCcoGXRK/ (IG, asi 23. 11. 2026) · `#umelci #objevy` · Kurátorský seznam profilů s jedním řádkem: perspektivní dřevěné sochy (@pim.palsgraaf_studio), brnění jako módní doplněk (@armuros), neonové malby přírody (@sivakhanson), protézy jako nástroje (@marculedu), surrealistické Gaussian splat rendery (@vanity_ibex), sochy hmyzu (@hardy_art_), skleněné krystaly (@lukasnovak04, Čech), realistické foto akčních figurek (@nutty_bakaz). **Vzít:** zásobník „něco z jiného oboru“ pro explorace (kalibrace: pushovat mimo žánr). **Nebrat:** jen seznam, nic hlubšího.
@@ -31,12 +31,12 @@ Lajky jsou hlavně lidé, které zná, a česká scéna; dlouhodobý signál, ne
 - **Dario Amodei a „80 % vstupních pozic“** https://x.com/Shruti_0810/status/2129214624818188381 (X, 5. 12. 2026) · clickbait účet s citací z TV, primární zdroj neotevřen [neověřeno]. Nebrat jako fakt.
 - **Contra Labs, benchmark designových modelů** https://x.com/contraben/status/2123144312494178479 (X, 18. 11. 2026) · „AI má problém s benchmarky, hodnotí náhodní lidé z internetu“; jejich žebříček frontier design a model Gestalt je vlastní (komunitní poznámka). Kontext k Gestaltu.
 - **Lastbook** https://x.com/farbood/status/2122413856693858581 (X, 16. 11. 2026) · offline open-source kniha „vše na přežití a obnovu společnosti“, lastbook.org. Kuriozita; souvisí s Balážovým textem o přípravě na průšvih (X, 30. 10., česky).
-- **Notion, „A new shape for work“** https://x.com/akothari/status/2123859157208248430 (X, 20. 11. 2026, 6,6 M zhlédnutí): už v `../vypisky/zalozky-2026-11-26.md`.
+- **Notion, „A new shape for work“** https://x.com/akothari/status/2123859157208248430 (X, 20. 11. 2026, 6,6 M zhlédnutí): už v ../vypisky/zalozky-2026-11-26.md (není v kopii).
 
 ## Threads: co z 79 uložených stojí za to
 Threads jsou hlavně AI clickbait („BREAKING“, „Goodbye Canva“, „comment X“): asi 1 ze 6 má obsah. Nové od 3. 12.:
 - **Eric Hinman, AI tým** https://www.threads.com/@erichinman/post/DgfdLMWG3ks · jeden bot na jednu práci, popis práce (co vlastní, jak vypadá dobře, jak píšeš), připojené nástroje, **pravidla schválení: nic neodejde bez ano**, rutiny na opakovanou práci. Potvrzuje náš model (fronta ke schválení, rutiny); nic nového.
-- **itskevinhood, workspace** https://www.threads.com/@itskevinhood/post/DgXP2TIm8qQ · „složky a markdown“: `_media`, `.claude`, `00_workspace`, `01_clients`, `02_brand`, `03_code`, `AGENTS.md`, `CLAUDE.md`, `CONTEXT.md`. Totéž, co máme v `~/ja/git`; potvrzení, ne novinka.
+- **itskevinhood, workspace** https://www.threads.com/@itskevinhood/post/DgXP2TIm8qQ · „složky a markdown“: `_media`, `.claude`, `00_workspace`, `01_clients`, `02_brand`, `03_code`, `AGENTS.md`, `CLAUDE.md`, `CONTEXT.md`. Totéž, co máme v `<workspace>`; potvrzení, ne novinka.
 - **lennox_saint, Daily Learning skill** https://www.threads.com/@lennox_saint/post/DgfxsrlmeHV · nahrávat schůzky a skill „Daily Learning“, který z nich těží poučení; prompt v obrázcích (nečten). Blízko našeho harvesting-know-how a kalibrace.
 - **adocomplete, Advent of Claude 2026** https://www.threads.com/@adocomplete/post/DggOr5JD5fm · denní tipy na Claude ekosystém (den 3: plánované úlohy v cloudu bez zapnutého zařízení). Sledovat, sedí na naše rutiny.
 - **robonuggets, Claude SEO** https://www.threads.com/@robonuggets/post/DggwyVayNLh · open-source doplněk Claude Code, audit webu jedním příkazem. Kandidát pro weby klientů.

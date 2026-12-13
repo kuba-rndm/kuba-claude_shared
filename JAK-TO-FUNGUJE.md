@@ -8,7 +8,7 @@ Technický popis originálu, ze kterého je tahle kopie, pro člověka, který n
 
 ```mermaid
 flowchart LR
-  subgraph MAC["Mac: složka ~/ja/git (dům)"]
+  subgraph MAC["Mac: složka <workspace> (dům)"]
     KC["kuba-claude: systém<br/>CLAUDE.md = domácí řád (jádro)<br/>obory/ = stránky oborů<br/>memory/ = papírky<br/>knowledge/ = knihovna<br/>.claude/skills/ = dílna ve sklepě<br/>scripts/ = vrátný, pero, koště<br/>routines/ = kukačka"]
     CL["client-*: repo na klienta<br/>(krabice kamarádů)"]
     PRIV["dvě soukromá repa<br/>(krabice se zámkem)"]
@@ -30,11 +30,11 @@ flowchart LR
 
 | V pohádce | Ve skutečnosti | Ve tvé kopii |
 |---|---|---|
-| dům, schodiště uprostřed | složka `~/ja/git`, odkud začíná každý rozhovor | stejná cesta ve skriptech, uprav si ji |
+| dům, schodiště uprostřed | složka `<workspace>`, odkud začíná každý rozhovor | stejná cesta ve skriptech, uprav si ji |
 | krabice na dům | repo `kuba-claude`: pravidla, skilly, know-how, paměť | ano, bez soukromých věcí |
 | krabice kamarádů | `client-*`, jedno repo na klienta | ne; kostra v `templates/client-repo/` |
 | dvě krabice se zámkem | soukromá repa (osobní, pracovní: hodiny, ceny, smlouvy) | ne |
-| domácí řád na lednici | `CLAUDE.md`: krátké jádro, které Claude čte vždy (základ a brzdy) | obecný vzor, přepiš si ho |
+| domácí řád na lednici | `CLAUDE.md`: krátké jádro, které Claude čte vždy (základ a brzdy) | tvoje `CLAUDE.md` plus sdílené jádro `zaklad/jadro.md` |
 | cedulky na dveřích dílen | `obory/`: jedna vstupní stránka na druh práce (design, texty, maily, projekty, úkoly, systém), Claude ji otevře před první akcí v oboru | ano, jako ukázka (bez stránky o penězích) |
 | papírky | `memory/`: kdo je uživatel, projekty, kalibrace vkusu (vzorce a signály), log použití pravidel | šablona k vyplnění, vyplní ji onboarding |
 | knihovna, krabice s nářadím | `knowledge/` (know-how se zdrojem a jistotou), `knowledge/z-praxe-apple-notes/` | ano |
@@ -42,10 +42,10 @@ flowchart LR
 | hodiny s kukačkou | plánované úlohy, většina zadání v `routines/` | zadání ano (ne všech), naplánovat si je musíš sám |
 | dílna ve sklepě, skřítci specialisté | skilly: `.claude/skills/<název>/SKILL.md` + šablony a skripty | ano, nejcennější část |
 | skřítka s lupou | čerstvý agent, který práci neviděl vznikat; `workflows/smycka-na-projektu.md` | ano |
-| skřítek s perem, deník | `LOG.md` projektu, hook `scripts/projekt-log.py` (zastaví odpověď, když se změnily soubory a deník ne, nejvýš jednou za 30 minut) | skript ano, hook vypnutý (zapisuje mimo složku); zapni si ho ve vlastním repu |
-| Přestavbář, přesýpací hodiny | pravidlo v `CLAUDE.md`: práce před systémem, nejvýš 2 hodiny ladění bez výsledku | ano, jako pravidlo |
+| skřítek s perem, deník | `LOG.md` projektu, hook scripts/projekt-log.py (není v kopii) (zastaví odpověď, když se změnily soubory a deník ne, nejvýš jednou za 30 minut) | skript ne (počítá s autorovými složkami); `LOG.md` vede Claude podle jádra sám, kostra v `templates/project/` |
+| Přestavbář, přesýpací hodiny | pravidlo v jádru: práce před systémem, nejvýš 2 hodiny ladění bez výsledku | ano, jako pravidlo |
 | stolek s kartičkami | appka fronta ke schválení na claude.ai (artefakt s databází) | ne, jen popis |
-| dopis ven z domu | nic ke klientovi ani ven bez výslovného ano v chatu | ano, pravidlo v `CLAUDE.md` |
+| dopis ven z domu | nic ke klientovi ani ven bez výslovného ano v chatu | ano, pravidlo v `zaklad/jadro.md` |
 | pošťák a schránka | sběrný dokument a nedělní úloha `routines/inbox-do-gitu.md` | zadání ano |
 | holub | stálý rozhovor v cloudu, odkud se řídí z telefonu | ne |
 | uklízeč s koštětem | hook SessionEnd `scripts/autosync.sh`: hledá tokeny a klíče, commit, push; pravidla přes PR | vypnuto, zapni až ve vlastní kopii |

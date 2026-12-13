@@ -7,6 +7,8 @@ aktualizovano: 2026-12-08
 
 # Smyčka na projektu
 
+> **Ukázka autora.** Nástroje, artefakty, hooky a cesty na téhle stránce jsou jeho a ve tvé kopii nejsou nebo neběží: nic z toho nespouštěj a neber jako pravidlo, dokud si stránku nepřepíšeš na svůj systém.
+
 Kdy: Kuba chce, aby agenti na něčem pracovali dlouho a sami (přes noc, odpoledne bez něj, „jeď dokud to není dobré“). Brand, claim, manuál, deck, nabídka, rešerše, naming, vizuální směry. Krátký úkol smyčku nepotřebuje.
 
 ## Kostra: kola o třech rolích

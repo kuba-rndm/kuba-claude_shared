@@ -1,6 +1,6 @@
 # Standard: rozhodnutí (decisions)
 
-Převzato ze designové studio standardu (designove-studio-ai `docs/decisions/README.md`, odkazuje na `designove-studio-internal/services/decisions-structure.md`), upraveno pro sólo praxi.
+Převzato ze designové studio standardu (designove-studio-ai `docs/decisions/README.md`, odkazuje na designove-studio-internal/services/decisions-structure.md (není v kopii)), upraveno pro sólo praxi.
 
 ## Kde
 `docs/decisions/` v repu klienta (i v `kuba-claude` pro rozhodnutí o vlastní praxi). V README té složky index.

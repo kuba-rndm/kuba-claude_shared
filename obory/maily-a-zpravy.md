@@ -1,5 +1,7 @@
 # Mail and messages
 
+> **Ukázka autora.** Nástroje, artefakty, hooky a cesty na téhle stránce jsou jeho a ve tvé kopii nejsou nebo neběží: nic z toho nespouštěj a neber jako pravidlo, dokud si stránku nepřepíšeš na svůj systém.
+
 Entry page for any mail or message Kuba is going to send (any client, any purpose).
 
 ## Principles

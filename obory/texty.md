@@ -1,5 +1,7 @@
 # Texts and copy
 
+> **Ukázka autora.** Nástroje, artefakty, hooky a cesty na téhle stránce jsou jeho a ve tvé kopii nejsou nebo neběží: nic z toho nespouštěj a neber jako pravidlo, dokud si stránku nepřepíšeš na svůj systém.
+
 Entry page: principles first, then the key documents, then further sources. For a larger job run the skill `brief-z-podkladu`.
 
 ## Principles

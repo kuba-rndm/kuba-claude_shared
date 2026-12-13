@@ -7,6 +7,8 @@ aktualizovano: 2026-11-25
 
 # Dlouhý autonomní běh
 
+> **Ukázka autora.** Nástroje, artefakty, hooky a cesty na téhle stránce jsou jeho a ve tvé kopii nejsou nebo neběží: nic z toho nespouštěj a neber jako pravidlo, dokud si stránku nepřepíšeš na svůj systém.
+
 Tvorba a kritika na projektu ve smyčce (brand, claim, deck, manuál): `workflows/smycka-na-projektu.md`. Tady jsou pravidla stavového souboru, která platí pro každý dlouhý běh.
 
 Na začátku pracovní soubor s hlavičkou „If context was compressed: READ THIS FIRST, then continue at NEXT STEPS“ a sekcemi:
@@ -16,5 +18,5 @@ Na začátku pracovní soubor s hlavičkou „If context was compressed: READ TH
 - **Povinný poslední řádek** `Další: pokračuj | hotovo | blokováno | otázka`. Hotovo jen s odkazem na ověření.
 - **Strop opakování:** stejný krok selže dvakrát, dál se nezkouší. Zapíše se jako `### Na zítra` v logu nebo úkol s důkazem, otázkou a doporučením.
 - **Velké dávky** (tisíce fotek, souborů, řádků): seznam položek se stavem `čeká | hotovo | neprošlo`, pokračuje se od první čekající. Každé kolo malé a ohraničené.
-- **Plánovaná úloha** na konci zapíše lísteček `~/ja/git/.claude/routine-status/<název>`: `RRRR-MM-DD HH:MM OK|FAILED|BLOCKED <jedna věta>`. Hlídač při startu ohlásí selhání nebo rutinu, která neběžela.
+- **Plánovaná úloha** na konci zapíše lísteček `<workspace>/.claude/routine-status/<název>`: `RRRR-MM-DD HH:MM OK|FAILED|BLOCKED <jedna věta>`. Hlídač při startu ohlásí selhání nebo rutinu, která neběžela.
 - Konec: „co má udělat další běh, v pořadí“. Rozhodnutí číslovat, u novějšího souboru napsat „kde se liší, platí tohle“.

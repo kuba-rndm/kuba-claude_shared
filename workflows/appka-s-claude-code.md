@@ -6,6 +6,8 @@ aktualizovano: 2026-11-29
 
 # Vlastní appka s Claude Code (vibecoding)
 
+> **Ukázka autora.** Nástroje, artefakty, hooky a cesty na téhle stránce jsou jeho a ve tvé kopii nejsou nebo neběží: nic z toho nespouštěj a neber jako pravidlo, dokud si stránku nepřepíšeš na svůj systém.
+
 Postup z návrhu iOS appky pro nové zařízení. Prompt s designovými skilly: `../templates/prompts/claude-code-design-skills.md`. Pasti (gesto jako hlavní ovládání, UI bez skillů): `../knowledge/pasti.md`.
 
 ## 1. Nejdřív rešerše API, pak brainstorm [praxe]

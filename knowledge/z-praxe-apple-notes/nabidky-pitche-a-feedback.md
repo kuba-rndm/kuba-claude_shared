@@ -7,7 +7,7 @@ aktualizovano: 2026-12-04
 
 # Nabídky, pitche a feedback
 
-Bez částek a sazeb (ty jsou v `prace/`). Navazuje na `../branding/nabidky-a-prezentace.md` a `../../standards/oceneni.md`. Legenda v [README](README.md). Schválené jako nářadí jsou jen položky s „schváleno … jako nářadí“, zbytek je inspirace.
+Bez částek a sazeb (ty jsou v `prace/`). Navazuje na `../branding/nabidky-a-prezentace.md` a ../../standards/oceneni.md (není v kopii). Legenda v [README](README.md). Schválené jako nářadí jsou jen položky s „schváleno … jako nářadí“, zbytek je inspirace.
 
 ## Před pitchem a nabídka
 - **„hrozby za mě“.** Před pitchem sepsat, co neumíme, kdo by to měl dělat spíš, s čím to koliduje v kapacitě a jestli splníme kvalifikační podmínky, které ještě nikdo nečetl.

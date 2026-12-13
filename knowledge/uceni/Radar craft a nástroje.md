@@ -4,11 +4,31 @@ tema: radar, kampane, design, social, art
 datum: 2026-11-10
 zdroj: web (odkazy u polozek), tydenni Radar
 jistota: stredni
-aktualizovano: 2026-12-01
+aktualizovano: 2026-12-08
 ---
 # Radar craft a nástroje
 
 Týdenní poznatky z Radaru. Nejnovější týden nahoře. Původ: Vault inbox).
+
+## Týden 8. 12. 2026
+
+### Kampaně
+- [nástroje a trendy] Krea (4. 12.): drafty Seedance 2.5 vydrží 14 dní místo 7 a každý výstup nově nese podpis C2PA a vodoznak. Zkus: pošli klientovi tři drafty na výběr směru a finál renderuj až po jeho odpovědi, bez nového draftu. [Krea release notes](https://www.krea.ai/release-notes)
+- [inspirace] about95 (8. 12.), bývalé DDB Prague, představuje nové jméno direct mailem Chápadlo v limitce 80 kusů, vyrobeným celým in-house. Vezmi si: u rebrandu studia nebo malé agentury zvaž jeden fyzický předmět pro úzký seznam lidí místo kampaně na sítích. [mediaguru](https://www.mediaguru.cz/about95-predstavuje-svou-znacku-direct-mailem-chapadlo)
+- [nástroje a trendy] Coca-Cola (19. 11.) po dvou AI Vánocích točí hraný spot s lidmi a Creative Boom (7. 12.) sbírá předpovědi, že rok 2027 vyhraje řemeslo. Vezmi si: v nabídkách odděl, kde AI šetří výrobu a kde je ruční stopa součástí hodnoty, a ocen to zvlášť. [Marketing Dive](https://www.marketingdive.com/news/coca-cola-pivots-from-divisive-ai-generated-ads-for-holiday-campaign/875215) · [Creative Boom](https://www.creativeboom.com/insight/when-we-asked-creative-leaders-for-their-2027-predictions-they-all-came-up-with-the-same-answer/)
+
+### Design
+- [nástroje a trendy] Claude Design (1. 12.) běží přímo v Claudovi a samostatný claude.ai/design se 14. 12. zavírá. Zkus: do 14. 12. projdi staré projekty na claude.ai/design a co chceš držet, přesuň nebo stáhni. [Claude changelog](https://claude.com/changelog?feature=design)
+- [nástroje a trendy] Figma (3. 12.): Make a Edit Image pustí až 3 modely na jedno zadání nebo vrátí víc variant, Motion má fyzikální pružiny a náhled exportu do Lottie. Zkus: jeden key visual zadej třem modelům najednou a vybírej vedle sebe na plátně. [Createwith](https://createwith.com/tool/figma/updates/what-figma-shipped-in-early-december)
+- [nástroje a trendy] Kling Image 4.0 (2. 12.): až 10 souvisejících obrázků z jednoho promptu v 2K až 8K, prompt do 15 000 tokenů, s referencemi. Zkus: dlouhý prompt s celým popisem značky a referencemi, ať vznikne sada 10 záběrů jedné kampaně ve stejném vzhledu. [IT Brief](https://itbrief.co.uk/story/kling-launches-image-4-0-with-native-8k-generation)
+- [inspirace] Casa Macha (7. 12., Saint-Urbain): wordmark vznikl vylitím chilli oleje na stůl, logo je doslova z produktu. Vezmi si: u potravinové značky zkus znak nejdřív vyrobit fyzicky z produktu a vektorizovat až potom. [Creative Boom](https://www.creativeboom.com/news/how-saint-urbain-made-a-logo-by-pouring-chilli-oil-onto-a-desk/)
+
+### Social media
+- [nástroje a trendy] Instagram (2. 12.): neoznačený realistický AI obsah vypadne z doporučování, Edits varuje předem a nový štítek Captured by Camera značí záběry bez AI úprav. Zkus: u postů s AI záběry nastav pravidlo, že štítek jde vždy, a ověř ho na jednom testovacím postu. Postup v [[Pravidlo původu obrazu v manuálu]]. [Social Media Today](https://www.socialmediatoday.com/news/instagram-expands-enforcement-of-ai-content-labels/876230/)
+- [nástroje a trendy] TikTok (7. 12.) testuje ve výsledcích hledání box s nejlajkovanějšími komentáři k tématu. Vezmi si: u značek hlídej, co se píše pod videi, protože to začne být vidět i při hledání jména značky. [Social Media Today](https://www.socialmediatoday.com/news/tiktok-tests-comment-search-feature/876631/)
+
+### Art
+- [nástroje a trendy] Zero 10 na Art Basel Miami Beach (2. 12.): 19 projektů od 21 galerií pod tématem autorství, Sarah Meyohas tvaruje ferrofluid AI agenty, Robert Alice staví srub s AI navrženými dlaždicemi. Vezmi si: AI v díle tu obstojí, když je jasně řečeno, co dělá stroj a co autor; stejnou větu přidej do každé prezentace s AI. [The Art Newspaper](https://www.theartnewspaper.com/2026/12/02/art-basels-zero-10-sector-takes-digital-art-back-to-the-future)
 
 ## Týden 1. 12. 2026
 

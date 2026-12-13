@@ -26,6 +26,6 @@ Stejné téma ve dvou souborech. Při sloučení nechat jeden, druhý smazat, od
 | `claude-workflow/Artefakty a nástroje, technické poznatky.md` | `claude-workflow/nastroje-a-prostredi.md` |
 | `claude-workflow/Skilly/Stavba a testování skillů, poučení.md` | `../standards/skilly.md` |
 | `nastroje/AI prompty/Prompt *.md` (5 promptů) | `../templates/prompts/` |
-| `vypisky/Spolupráce s Kubou, vzorce z projektů (k potvrzení).md` | `../standards/spoluprace-s-kubou.md` |
-| `uceni/Plán 30 dní a 8 agentů.md` | `../.claude/agents/README.md` |
+| vypisky/Spolupráce s Kubou, vzorce z projektů (k potvrzení).md (není v kopii) | `../standards/spoluprace-s-kubou.md` |
+| uceni/Plán 30 dní a 8 agentů.md (není v kopii) | `../.claude/agents/README.md` |
 | `branding/Rešerše branding design marketing 2026-10.md`, `claude-workflow/Claude pro brand design.md` | zdroj destilátů v `branding/` (nechat jako zdroj) |

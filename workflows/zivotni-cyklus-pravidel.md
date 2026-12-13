@@ -7,6 +7,8 @@ aktualizovano: 2026-12-10
 
 # Životní cyklus pravidel
 
+> **Ukázka autora.** Nástroje, artefakty, hooky a cesty na téhle stránce jsou jeho a ve tvé kopii nejsou nebo neběží: nic z toho nespouštěj a neber jako pravidlo, dokud si stránku nepřepíšeš na svůj systém.
+
 Cíl: sbírat hodně, ale nahoře držet jen to opravdu zásadní (odhad 5 až 10 % všech pravidel, pastí a vzorců). Zbytek zůstává dohledatelný v `knowledge/`, pastech a na stránkách oborů.
 
 ## Proč ne podle počtu

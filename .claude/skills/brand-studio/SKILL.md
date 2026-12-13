@@ -26,7 +26,7 @@ Kuba's bar for work is `standards/kvalita-prace.md`: pick explore or deliver by 
 7. **Ethical by default.** No misleading claims, no dark patterns, no fake reviews, no invented numbers.
 8. **Systems over outputs.** One solid anchor beats twenty disconnected assets.
 
-These are defaults from `references/kuba.md`. If a client world clearly differs, say so in one line and set them aside deliberately. Never silently impose them, and never carry one client's examples, palette, tone or manual size into another client's work.
+These are defaults from references/kuba.md (není v kopii). If a client world clearly differs, say so in one line and set them aside deliberately. Never silently impose them, and never carry one client's examples, palette, tone or manual size into another client's work.
 
 ## Step 1: Size the input and read the context
 
@@ -77,7 +77,7 @@ Run the competitor test on the sentence: put the nearest real competitor in the 
 | Physical making: print techniques, materials, 3D print, analog photo, artists and community | `references/craft.md` |
 | AI images or video, reference deconstruction, Brand Lock, prompts, AI disclosure | `references/ai-production.md` |
 | Reviewing, critiquing, approving any output | `references/review.md` |
-| Kuba's taste, patterns and the places to challenge him | `references/kuba.md` |
+| Kuba's taste, patterns and the places to challenge him | references/kuba.md (není v kopii) |
 | Precedents: people, studios, brands, AI practice, trends 2026 | `references/canon.md` |
 
 Most tasks need two modules. A packaging brief needs design + craft. A campaign needs campaign + wording + review. A brand manual needs context + strategy + wording + design + the section below.

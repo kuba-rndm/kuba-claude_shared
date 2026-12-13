@@ -1,6 +1,6 @@
 # Prompt: export podkladů z claude.ai projektu do gitu
 
-Pravidlo: `standards/podklady.md`. Spusť v nové konverzaci uvnitř claude.ai projektu (knowledgebase z Claude Code vidět není). Na konci dostaneš odkaz na Claude Doc: pošli ho do Claude Code session nad `~/ja/git` s větou "ulož podklady z exportu <projekt>".
+Pravidlo: `standards/podklady.md`. Spusť v nové konverzaci uvnitř claude.ai projektu (knowledgebase z Claude Code vidět není). Na konci dostaneš odkaz na Claude Doc: pošli ho do Claude Code session nad `<workspace>` s větou "ulož podklady z exportu <projekt>".
 
 ```
 Goal: make my git repo independent of this project. List every source this project has, and copy the main, still relevant text sources in full into one Claude Doc, so a Claude Code session can save them to git.

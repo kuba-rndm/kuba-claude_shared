@@ -2,7 +2,7 @@
 
 Tohle je moje pískoviště. Je v něm něco postaveného a nějaké nářadí: jak pracuju s Claudem jako designér a stratég na volné noze (značky, identita, komunikace). Postav si vlastní pískoviště na svojí zahradě. Okoukávej moje stavby, půjč si lopatky a hračky, které se ti hodí, a vlastní stavěj, bourej a přestavuj, jak chceš. Kdykoli se můžeš podívat, co jsem zrovna postavil a jaké mám nové hračky. A neboj, mně nic neukradneš ani nerozbiješ: co si vezmeš, je jen tvoje.
 
-**Co v něm je:** 18 skillů, 135 poznámek know-how (branding, řemeslo, práce s Claudem, zakázky), 19 postupů a 4 rutiny, které systém udržují. Přehled je i na https://git.kubanovak.cz (najeď na položky).
+**Co v něm je:** 23 skillů, 137 poznámek know-how (branding, řemeslo, práce s Claudem, zakázky), 19 postupů a 4 rutiny, které systém udržují. Přehled je i na https://git.kubanovak.cz (najeď na položky).
 
 **Jak začít (nemusíš nic klonovat):**
 1. **Dej svému Claudovi odkaz.** Zkopíruj text z https://git.kubanovak.cz a vlož ho do Coworku nebo Claude Code (nebo mu rovnou napiš „Projdi se mnou onboarding podle https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/PRO-CLAUDA.md“). Text vede na `PRO-CLAUDA.md`, rozcestník s přímými odkazy na každý soubor: Claude s přístupem na web si repo přečte sám (samotný odkaz na repo nestačí, GitHub složky automatickému čtení nepustí).
@@ -17,7 +17,7 @@ Podle toho, kde jsi:
 - **Máš vlastní repo a systém:** udělá posudek a konkrétní kusy převede do tvého repa (po tvém ano).
 - **Máš GitHub, systém zatím ne:** nabídne ti vlastní soukromé repo z kostry (CLAUDE.md, memory, vybrané skilly) a tohle repo jako `upstream`, ze kterého si kdykoli sáhneš pro novinky.
 
-**Nic se neposílá ven.** Repo zpracovává jen tvůj Claude. Zpětnou vazbu vybíráš a posíláš sám, jen když chceš: Claude se po týdnu jednou zeptá a když to sedí, jednou nabídne kontakt na autora, víc nic. Výjimka: některé skilly samy sahají ven, když je spustíš (`gemini-oponent` pošle zadání do Gemini, `strecha-fve` se ptá služby EU na výrobu z polohy střechy).
+**Nic se neposílá ven.** Repo zpracovává jen tvůj Claude. Zpětnou vazbu vybíráš a posíláš sám, jen když chceš: Claude se po týdnu jednou zeptá a když to sedí, jednou nabídne kontakt na autora, víc nic. Výjimka: některé skilly samy sahají ven, když je spustíš (`gemini-oponent` pošle zadání do Gemini, `modeling-sun-and-yield` se ptá služby EU na výrobu z polohy, `looking-up-cadastre` katastru na půdorys budovy).
 
 **Tvoje kopie je soukromá.** Onboarding zapisuje tvůj profil do `memory/`; když si repo kopíruješ nebo forkuješ, drž ho jako soukromé.
 
@@ -35,7 +35,7 @@ Co se s tím dá dělat: `USE-CASES.md`.
 Celý systém technicky, s diagramem ke každé kapitole, nebo jako ilustrovaná pohádka v kyanotypii: https://skritek.kubanovak.cz/technicky/ a https://skritek.kubanovak.cz. Technický popis s diagramem je i tady v repu: `JAK-TO-FUNGUJE.md`.
 
 - **Skilly** (`.claude/skills/`): skřítci s jednou specialitou. Claude si skill otevře sám, když úkol sedí na jeho popis. Nejcennější část, funguje i bez zbytku.
-- **CLAUDE.md**: krátké jádro (domácí řád), které Claude čte vždy: základ a brzdy. Tady je obecný vzor, přepiš si ho na sebe.
+- **CLAUDE.md** a **zaklad/jadro.md**: domácí řád, který Claude čte vždy. `CLAUDE.md` je tvoje (kdo jsi, jak mluvit, vlastní pravidla), jádro se základem a brzdami se s aktualizací obnoví samo. Nové verze ukázek oborů a paměti chodí do `zaklad/vzory/`.
 - **obory/**: jedna vstupní stránka na druh práce (design, texty, maily, projekty, úkoly, systém). Claude ji otevře před první akcí v oboru, takže jádro zůstane krátké. Jsou to moje stránky jako ukázka, přepiš si je na svoje obory.
 - **standards/**: laťka a pravidla spolupráce (jak mluvit, jak ověřovat fakta, jak nedělat polotovary). Soubor `spoluprace-s-kubou.md` je ukázka, jak vypadají pravidla psaná pro jednoho konkrétního člověka.
 - **knowledge/**: knihovna know-how (branding, řemeslo, práce s Claudem). Každá poznámka říká, odkud je a jak moc se jí dá věřit.
@@ -43,14 +43,13 @@ Celý systém technicky, s diagramem ke každé kapitole, nebo jako ilustrovaná
 - **routines/**, **scripts/**, **.claude/settings.json**: automatika, která systém drží při životě: večerní správce (doplní log, uklidí, zapíše poučení, z konverzací vytáhne úkoly a připomínky), autosync do gitu, hlídač logu projektu, kontrola odkazů, mapa.
 - **memory/**: prázdná kostra, vyplní se při onboardingu.
 - **onboarding/**: dotazník „jak spolu pracovat“ a čtyři vzhledy stránek (`vzhled/`), které Claude používá pro dashboardy a dokumenty.
-- `scripts/mapa.py`: vygeneruje složku `_mapa/`, mapu všech tvých rep; otevři složku s repy v Obsidianu a máš graf jako okno do gitu.
+- Mapa rep: autor má skript, který z rep udělá síť rozcestníků a Obsidian z ní graf jako okno do gitu. V kopii není (počítá s jeho složkami); Claude ti podobný postaví na požádání.
 - **.github/**: šablony issue pro zpětnou vazbu, posudek a sdílení skillů.
-- **ukazky/**: ukázky výstupů skillu na střechy FVE (izometrie, obrázky z prezentace), bez značky klienta.
 
 ## Jak vypadá moje pískoviště teď
 Originál se každý pátek přegeneruje z toho, co jsem se za týden naučil; co je nového, je nahoře v `CHANGELOG.md`. Nic se ti samo nemění. Kdykoli chceš, řekni Claudovi „co je nového u Kuby“ (v Claude Code `python3 scripts/start-ctenare.py stahni`, s vlastním repem `git fetch upstream`) a vyber si, co si vezmeš. Kontrolu při startu session si můžeš zapnout: `python3 scripts/start-ctenare.py nastav tydne|mesicne|vypnout`.
 
-Svoje úpravy dělej klidně přímo v souborech (přesuny a přejmenování přes `scripts/presun.py`, ať se nerozbijí odkazy); při konfliktu se aktualizace zastaví a Claude ti pomůže je sloučit. Chceš vlastní repo s vlastní historií? Udělej si soukromou kopii a originál přidej jako `upstream` (`git remote add upstream https://github.com/kuba-rndm/kuba-claude_shared`).
+Svoje úpravy dělej v `CLAUDE.md`, `memory/` a `obory/`: aktualizace na ně nesahají (přesuny a přejmenování přes `scripts/presun.py`, ať se nerozbijí odkazy). Aktualizace jsou podepsané a změny kódu (`.claude/`, `scripts/`) ti Claude ukáže, než je stáhne. Chceš vlastní repo s vlastní historií? Udělej si soukromou kopii a originál přidej jako `upstream` (`git remote add upstream https://github.com/kuba-rndm/kuba-claude_shared`).
 
 ## Tři rady, které ušetřily nejvíc času
 1. Fakta oddělit od domněnek. Neznámé číslo piš jako XY, ne odhad.

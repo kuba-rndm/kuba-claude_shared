@@ -7,6 +7,8 @@ aktualizovano: 2026-11-30
 
 # Vlastní produkt: stojí to za čas?
 
+> **Ukázka autora.** Nástroje, artefakty, hooky a cesty na téhle stránce jsou jeho a ve tvé kopii nejsou nebo neběží: nic z toho nespouštěj a neber jako pravidlo, dokud si stránku nepřepíšeš na svůj systém.
+
 Pro digitální produkty, nástroje, šablony, skilly na prodej a side projekty, kde má být výsledkem peníze nebo uživatelé. Kolej **Stavba** v `dilna-napady.md` (režim Prověř). Kolej **Radost** sem nepatří: tam se poptávka nezkoumá, jen čas a materiál.
 
 Proč: Kuba má málo času  a slabší dotahování. Každý rozjetý projekt bere čas jinému. Před startem vždy `project-graveyard`: nezačal už něco podobného, a proč to umřelo?

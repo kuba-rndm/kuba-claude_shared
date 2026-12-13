@@ -1,0 +1,12 @@
+# Paths kontrola-odkazu.py does not report: they live in a client repo, are created later by a script or a
+# skill, or are examples. One prefix or exact path per line; add your own.
+docs/
+podklady/
+project/
+claude/
+uploads/
+fotky/
+.claude-plugin/
+.first-reader/
+.claude/aktualizace.json
+@

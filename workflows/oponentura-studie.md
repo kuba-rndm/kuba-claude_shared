@@ -7,6 +7,8 @@ aktualizovano: 2026-11-24
 
 # Oponentura cizí studie
 
+> **Ukázka autora.** Nástroje, artefakty, hooky a cesty na téhle stránce jsou jeho a ve tvé kopii nejsou nebo neběží: nic z toho nespouštěj a neber jako pravidlo, dokud si stránku nepřepíšeš na svůj systém.
+
 Hledej:
 1. Stejnou veličinu s různými hodnotami v různých částech.
 2. Souhrnné vs dílčí ukazatele: dílčí vycházejí líp, protože vynechávají náklad.
