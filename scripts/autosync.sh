@@ -23,8 +23,14 @@ grep -qxF '.claude/sync-status' "$EXCL" 2>/dev/null || { mkdir -p "$(dirname "$E
 git remote get-url origin >/dev/null 2>&1 || { log "no remote yet, autosync skipped (local only)"; exit 0; }
 if [ -z "$(git status --porcelain)" ]; then
   AHEAD="$(git rev-list --count '@{u}..HEAD' 2>/dev/null || echo 0)"
-  [ "$AHEAD" -gt 0 ] && { log "FAILED: $AHEAD local commit(s) not pushed"; exit 2; }
-  log "nothing to sync"; exit 0
+  [ "$AHEAD" -eq 0 ] && { log "nothing to sync"; exit 0; }
+  # Commits another session made by hand (e.g. "Log ...") and had not pushed yet: push them too, do not
+  # only report. Reporting without trying gave "FAILED: 1 local commit(s) not pushed" while a manual push
+  # worked (osobni, 13. 12. 2026).
+  BRANCH="$(git rev-parse --abbrev-ref HEAD)"
+  if git pull -q --rebase 2>/dev/null && git push -q 2>/dev/null; then log "pushed $AHEAD earlier local commit(s) to $BRANCH"; exit 0; fi
+  git rebase --abort 2>/dev/null
+  log "FAILED: $AHEAD local commit(s) not pushed (pull or push failed)"; exit 2
 fi
 
 git add -A

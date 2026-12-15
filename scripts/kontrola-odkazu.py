@@ -37,6 +37,7 @@ def candidates(ref, fdir, repo):
 def looks_like_path(t):
     if PLACEHOLDER.search(t) or (" " in t.strip() and not re.search(r"\.(md|pdf|png|jpg)$", t)) or t.startswith(("npx ", "git ", "python")): return False
     if t.startswith(("http", "mailto:", "www.")): return False
+    if "|" in t: return False  # shorthand for alternatives (`img/pytliky-a|b|c.jpg`), not one path
     first = t.split("/")[0]
     if first in REPOS or first in ("..", "docs", "knowledge", "standards", "workflows", "templates", "routines", "scripts", "memory", "skills", "podklady"):
         return "/" in t

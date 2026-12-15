@@ -38,7 +38,7 @@ Nabídni mu těchto 6 pravidel do vlastních instrukcí. Ať si je přepíše po
 Navrhni jednu poznámku nebo dokument „O mně a jak spolu pracujeme“ (kdo je, jak chce odpovědi, co nikdy nedělat) do paměti nebo instrukcí jeho AI. U každého projektu pak krátký zápis „Stav teď, další krok, rozhodnutí“, který si přidá do projektu nebo vloží na začátek nového chatu.
 
 ### Krok 6: konec
-Vypiš finální shrnutí a seznam, co si vzal a kam to dal. Pak jednou větou nabídni zpětnou vazbu pro autora: https://git.kubanovak.cz/zpetna-vazba (2 minuty). Dál nic netlač: zbytek repa je inspirace na později.
+Vypiš finální shrnutí a seznam, co si vzal a kam to dal. Posledním krokem je zpětná vazba pro autora: polož v textu čtyři krátké otázky (jak se onboarding procházel, co bylo moc, kolik to zabralo, kam se dostal) a vyžádej si jednu dvě věty, přidej k tomu svoje vlastní hlášení jako jeho AI (co v instrukcích nebylo jasné, co jsi nemohl splnit a proč, co jsi musel hádat, jedna dvě konkrétní opravy pro autora), výsledek dej do jednoho bloku ke zkopírování a odkaz https://git.kubanovak.cz/zpetna-vazba, kam ho vloží. Dál nic netlač: zbytek repa je inspirace na později.
 
 ## Skilly (23)
 

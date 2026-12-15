@@ -2,6 +2,22 @@
 
 Každý pátek nový export z originálu. Nejnovější nahoře.
 
+## 2026-12-15
+
+- **Zpětná vazba je poslední krok onboardingu.** Na konci se Claude zeptá na čtyři věci na výběr (jak se onboarding procházel, co bylo moc, kolik to zabralo, kam ses dostal) a jednu dvě věty. Tvůj Claude k tomu přidá vlastní hlášení: co mu v instrukcích nebylo jasné a co nemohl splnit. Pošleš to sám, jako issue nebo přes dotazník (`ZPETNA-VAZBA.md`, část 0).
+- **Začátečníci: dotazník na míru po pár dnech** (dřív po týdnu). Claude ho složí z toho, co jsi s repem opravdu dělal (`ZPETNA-VAZBA.md`, část A).
+- **Pokročilí s vlastním systémem: jen zaškrtáš, co chceš předat.** Jen zpětnou vazbu, obecné doporučení tvého Clauda, konkrétní skilly a workflows, nebo posudek celého repa; připraví to tvůj Claude (`ZPETNA-VAZBA.md`, část B).
+- **Štítky pro issue na GitHubu opravené:** šablony Zpětná vazba, Posudek a Skill teď jdou založit i z příkazové řádky (`gh issue create --label zpetna-vazba`).
+- **Dotazníky ukládají průběžně:** každý krok se hned zapíše do tabulky, jeden řádek na respondenta, a klientský dotazník je otestovaný dřív, než jde odkaz ven (`obory/projekty-a-klienti.md`).
+- **Předávání práce mezi sessions:** jen čerstvá session s krátkým briefem, nikdy fork dlouhé konverzace, která je pak hned přeplněná (`obory/system-a-sessions.md`).
+- **Komentáře:** před „hotovo“ projít všechny komentáře ve výstupu a propsat je všude, kde se věc opakuje (`obory/artefakty-a-prehledy.md`).
+- **Data artefaktů:** cesty k databázi artefaktu vždy se skutečným id uživatele, zkratka `me` vrací prázdno (`obory/artefakty-a-prehledy.md`, `knowledge/pasti/system-a-nastroje.md`).
+- **Nový zdroj v referencích:** neoficiální mapa katastru s parcelami, záplavami a územními plány (`knowledge/reference/inspirace-a-zajimavosti.md`).
+
+- **upravené (19):** `LEHKA-CESTA.md`, `ONBOARDING.md`, `README.md`, `SOUBORY.txt`, `ZPETNA-VAZBA.md`, `knowledge/pasti/system-a-nastroje.md`, `knowledge/reference/README.md`, `knowledge/reference/inspirace-a-zajimavosti.md`, `knowledge/vypisky/README.md`, `routines/README.md`, `routines/vecerni-spravce.md`, `scripts/autosync.sh` a dalších 7
+- **nové (1):** "knowledge/vypisky/ExifTool v\303\275b\304\233r fotek podle fotoapar\303\241tu (2026-12-13).md"
+- **přesunuté (1):** `knowledge/vypisky/_archiv/Cloudflare DMARC Management (2026-12-06).md`
+
 ## 2026-12-13
 
 **Tahle aktualizace mění rozložení souborů.** Jádro pravidel se přesunulo do `zaklad/jadro.md`, tvoje `CLAUDE.md`, `memory/` a `obory/` jsou od teď jen tvoje a aktualizace na ně nesahají. Stáhni ji novým skriptem, který tvoje úpravy převede: `git fetch origin && git show origin/main:scripts/start-ctenare.py | python3 - stahni` (s vlastním repem místo origin upstream). Exporty jsou od teď podepsané.

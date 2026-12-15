@@ -193,10 +193,10 @@ def hook():
             c["zacatek"] = today.isoformat()
             save(c)
         elif (not c.get("zpetna_vazba") and ja.exists() and "Úroveň: pokročilý" not in ja.read_text(encoding="utf-8")
-              and (today - dt.date.fromisoformat(c["zacatek"])).days >= 7):
+              and (today - dt.date.fromisoformat(c["zacatek"])).days >= 4):
             c["zpetna_vazba"] = "vyzva " + today.isoformat()
             save(c)
-            msgs.append("ZPETNA VAZBA: the user started with this system a week ago. At a natural pause "
+            msgs.append("ZPETNA VAZBA: the user started with this system a few days ago. At a natural pause "
                         "(not mid-task) ask them for feedback as ZPETNA-VAZBA.md part A says. Once; "
                         "if they say later, ask again in a few days.")
     every = DAYS.get(c.get("rytmus"))

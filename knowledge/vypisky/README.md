@@ -2,7 +2,7 @@
 tema: Rejstřík výpisků: výpisky z rešerší a záložek, kdy se který hodí
 zdroj: výpisky v této složce
 jistota: nízká až střední (nevyzkoušené, viz jednotlivé soubory)
-aktualizovano: 2026-12-03
+aktualizovano: 2026-12-13
 ---
 
 # Výpisky: rejstřík
@@ -14,7 +14,6 @@ Od 7. 12. 2026 jdou jednotlivé reference (portfolia, nástroje, inspirace) rovn
 | Soubor | Co v něm je | Kdy se hodí |
 |---|---|---|
 | `X JaroslavBeck, SOUL.md a výpisky (2026-12-10).md` | Jardův SOUL.md pro osobního agenta (core truths, hranice, „bold internally, careful externally“, soubor mění jen člověk) a výběr z ~40 postů (lokální AI, tempo, optimismus) | psaní nebo úprava `soul.md`, nastavení povahy agenta, lokální modely a třídění dat |
-| `Cloudflare DMARC Management (2026-12-06).md` | zdarma DMARC záznam a reporty v Cloudflare, jen hlavní doména, nejspíš potřebuje DNS na Cloudflare | úkol doména a pošta (SPF, DKIM, DMARC) |
 | `Obsidian repa od kepana (2026-11-30).md` | 6 rep (obsidian-skills 7 skillů, defuddle, clipper, jsoncanvas, plugin šablona, téma Minimal): verdikt per repo, co stojí za zkoušku (Bases pohled na výpisky, defuddle na odkazované články) | úprava `obsidian-vault`, rejstřík výpisků jako `.base`, rutina Strýček krok 6 |
 | `GitHub top repa o Claudovi a agentech (2026-11-30).md` | 30 nejhvězdičkovějších rep o Claudovi a agentech, 8 s verdiktem pro Kubu: diagram-design, open-design (brand-extract, creative-director), last30days, office-hours z gstacku, score zakázky z career-ops; zbytek proč ne; potvrzuje, že humanizer, impeccable a taste-skill už má | nový skill nebo vzorec k převzetí, diagram do decku v brandu klienta, hlas zákazníka pro rešerši, screening poptávky |
 | `X Riyvir, výpisky (2026-11-30).md` | brand projekt s agenty a kódem (asi 140 postů): šestikrokové workflow „systems over slot machines“, reference s popisem co brát, workshop o tom, čemu značka věří, předávka brandu jako živý systém s generátorem guilloché | brand projekt od diagnostiky po předání, nabídka „brand jako systém“ |
@@ -33,6 +32,8 @@ Od 7. 12. 2026 jdou jednotlivé reference (portfolia, nástroje, inspirace) rovn
 | `Anthropic repa na GitHubu (2026-11).md` | 7 rep Anthropicu, co z nich stojí za zkoušku (enterprise-search, small-business) | hledání v Gmailu a Drivu, nabídky, upomínky faktur, smlouvy |
 | `LongHorizon-Harness (AMAP-ML, 2026-11).md` | harness pro dlouhé běhy agentů | dlouhé běhy a smyčky |
 | `Třídění fotek přes Claude Code (LGA, 2026-11).md` | výběr a barvení fotek přes Claude Code | fotky, fotokniha |
+| `ExifTool výběr fotek podle fotoaparátu (2026-12-13).md` | filtr fotek podle EXIF modelu zařízení (`-if`, `-o`), přehled zařízení v archivu | výběr fotek jednoho autora nebo telefonu (kalendář, fotokniha) |
+| `zalozky-2026-12-10.md` | týdenní záložky a lajky do 10. 12. 2026 (X, Instagram, Threads, YouTube) | podle témat v souboru |
 | `zalozky-2026-12-03.md` | týdenní záložky X, IG, Threads, YouTube: design skilly, AI slop znaky, Kouřim, recept | podle témat v souboru |
 | `X lydiahallie, výpisky (2026-12-03).md` | Claude Code z první ruky: auto-compact 400k, idle compaction, hooky exit 2, ověřování, orchestrace | nastavení Claude Code, hooky, ztracený kontext |
 | `zalozky-2026-11-26.md` | první várka záložek z X a IG | podle témat v souboru |

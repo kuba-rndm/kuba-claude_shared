@@ -134,7 +134,7 @@ https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/uc
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/uceni/Radar%20craft%20a%20n%C3%A1stroje.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/vypisky/Anthropic%20repa%20na%20GitHubu%20%282026-11%29.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/vypisky/Awesome%20LLM%20Apps%2C%20agent%20skills%20%282026-11-30%29.md
-https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/vypisky/Cloudflare%20DMARC%20Management%20%282026-12-06%29.md
+https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/vypisky/ExifTool%20v%C3%BDb%C4%9Br%20fotek%20podle%20fotoapar%C3%A1tu%20%282026-12-13%29.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/vypisky/GitHub%20top%20repa%20o%20Claudovi%20a%20agentech%20%282026-11-30%29.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/vypisky/LongHorizon-Harness%20%28AMAP-ML%2C%202026-11%29.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/vypisky/Obsidian%20repa%20od%20kepana%20%282026-11-30%29.md
@@ -155,6 +155,7 @@ https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/vy
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/vypisky/X%20sledovan%C3%AD%20design%C3%A9%C5%99i%2C%20p%C5%99ehled%20%282026-11-30%29.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/vypisky/X%20trq212%2C%20v%C3%BDpisky%20%282026-11-30%29.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/vypisky/X%20z%C3%A1lo%C5%BEky%2C%20designov%C3%A9%20repozit%C3%A1%C5%99e%20a%20n%C3%A1stroje%20%282026-12-04%29.md
+https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/vypisky/_archiv/Cloudflare%20DMARC%20Management%20%282026-12-06%29.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/z-praxe-apple-notes/README.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/z-praxe-apple-notes/brief-a-debrief.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/z-praxe-apple-notes/good-enough.md

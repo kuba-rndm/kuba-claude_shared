@@ -14,7 +14,7 @@ Zápisník a krabice s nářadím z toho, co si Kuba ukládá a lajkuje. **Není
 |---|---|---|
 | [poznatky.md](poznatky.md) | 8 vzorců napříč referencemi (eyebrow jako AI znak, hodnota za komentářem, značka pro AI, agent vidí svůj výstup, mikronástroje, portfolio v jedné větě, AI účty jako šum, kontrasty z modelů) | nabídka, vlastní web, nastavení Strýčka, kontrola výstupu |
 | [ai-design-nastroje-a-postupy.md](ai-design-nastroje-a-postupy.md) | brand soubory pro AI (Baked, AmirMušić), postupy (Hewar, Ridd a Geoco, Elaya, Stageshow, Scenario, Gestalt), nástroje (obsidianui, doop, ARC, Saltline) | design s agenty, nový skill, motion, předávka značky |
-| [inspirace-a-zajimavosti.md](inspirace-a-zajimavosti.md) | umělci a weby, opakované účty v lajcích (signál vkusu), zajímavosti ze světa, výtah z Threads | moodboard, explorace mimo žánr, téma na post |
+| [inspirace-a-zajimavosti.md](inspirace-a-zajimavosti.md) | umělci a weby, opakované účty v lajcích (signál vkusu), zajímavosti ze světa, výtah z Threads, nástroje a data (katastr s cenami prodejů) | moodboard, explorace mimo žánr, téma na post, ceny nemovitostí v lokalitě |
 | `claude-design-videa.md` | 21 videí o Claude Design z playlistu ai, konsolidované triky | práce v Claude Design, učení |
 
 Starší výpisky stejného druhu: `../vypisky/README.md` (týdenní `zalozky-*.md` a autoři do hloubky). Blažkův checklist AI znaků: `../remeslo/ai-znaky-v-prispevcich.md`.
