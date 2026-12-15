@@ -1,6 +1,6 @@
 ---
 tema: Kickoff, první schůzka s novým klientem (příprava, dotazník, agenda, otázky, zápis)
-zdroj: syntéza z knowledge/branding/workshopy.md, diagnostika-a-vyzkum.md, nabidky-a-prezentace.md (otázky pro majitele, FVE klient 10/2026), workflows/start-spoluprace.md, standards/oceneni.md, skill zakladani-projektu (intake)
+zdroj: syntéza z knowledge/branding/workshopy.md, diagnostika-a-vyzkum.md, nabidky-a-prezentace.md (otázky pro majitele, klient 10/2026), workflows/start-spoluprace.md, standards/oceneni.md, skill zakladani-projektu (intake)
 jistota: střední (otázky pro majitele a start bez workshopu Kuba použil; agenda a dotazník jsou návrh Clauda, po prvním použití přepsat)
 aktualizovano: 2026-11-30
 ---

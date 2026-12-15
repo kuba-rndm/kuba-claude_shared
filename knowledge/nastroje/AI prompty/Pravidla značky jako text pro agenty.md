@@ -26,4 +26,4 @@ Z tohoto brand manuálu nebo knihovny [odkaz] sepiš pravidla pro agenta v markd
 
 ```
 
-Původ: Vault inbox), záznam 17. 11. 2026 · Radar.
+Původ: Vault inbox (soukromý artefakt), záznam 17. 11. 2026 · Radar.

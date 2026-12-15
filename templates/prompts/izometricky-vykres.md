@@ -1,6 +1,6 @@
 ---
 tema: Prompt pro generátor izometrických výkresů
-zdroj: Vault inbox, sběr 25. 11. 2026 (FVE klient, 20. 11. 2026)
+zdroj: Vault inbox, sběr 25. 11. 2026 (klient, 20. 11. 2026)
 jistota: nízká (výstup v generátoru neověřen)
 aktualizovano: 2026-11-25
 ---

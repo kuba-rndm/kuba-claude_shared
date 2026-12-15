@@ -8,7 +8,7 @@ aktualizovano: 2026-12-08
 ---
 # Radar craft a nástroje
 
-Týdenní poznatky z Radaru. Nejnovější týden nahoře. Původ: Vault inbox).
+Týdenní poznatky z Radaru. Nejnovější týden nahoře. Původ: Vault inbox (soukromý artefakt).
 
 ## Týden 8. 12. 2026
 

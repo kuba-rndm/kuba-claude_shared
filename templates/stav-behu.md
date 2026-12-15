@@ -6,7 +6,7 @@ Kostra stavového souboru pro dlouhý běh (noční běh, plánovaná úloha, d�
 <zadání beze změny, ať se při obnově neposune>
 
 ## Ověřený postup
-Jen kroky ověřené čtením souboru, renderem, výstupem skriptu nebo `git diff`. U každého: čas, co, jak ověřeno.
+Jen ověřené kroky (`CLAUDE.md`, Autonomy and quality 6). U každého: čas, co, jak ověřeno.
 - 
 
 ## Zbývá
@@ -14,7 +14,7 @@ Rozpočet: zbývá N kol nebo do HH:MM.
 1. 
 
 ## Důkazy selhání
-Co nevyšlo nebo neprošlo kontrolou. Nepočítá se jako hotové. Stejný krok selhal dvakrát: dál nezkoušet, zapsat do `### Na zítra` nebo jako úkol s otázkou a doporučením.
+Co nevyšlo nebo neprošlo kontrolou; nepočítá se jako hotové. Po druhém selhání téhož kroku: `### Na zítra` nebo úkol s otázkou a doporučením.
 - 
 
 ## Rozhodnutí běhu

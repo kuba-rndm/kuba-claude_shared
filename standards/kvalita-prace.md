@@ -2,7 +2,7 @@
 tema: Laťka kvality pro práci (značka, copy, vizuály, nabídky, výstupy), ne jen pro systém
 zdroj: Kuba, 26. 11. 2026 ("neprodukovat shit a zbytečné iterace je mnohem důležitější než jakou píšeš pomlčku"; "hlavně u práce jako takové")
 jistota: vysoká
-aktualizovano: 2026-12-09
+aktualizovano: 2026-12-15
 ---
 
 # Kvalita práce
@@ -20,8 +20,8 @@ Podle fáze projektu, toho, co se právě dělá, a povahy konkrétního problé
 
 Nevíš? Začni střílet, krátce řekni, že je to rychlé kolo, a podle reakce přepni. Body 2 a 3 níže platí plně pro režim Doladit; v režimu Střílet jen tolik, aby nápad šel přečíst.
 
-## 0b. Rozpočet práce: espresso, filtr, cold brew (Kuba, 3. 12. 2026)
-Kolik práce a tokenů úkolu dát. **Top výstup má přednost, šetření až potom** (Kuba, 3. 12. 2026: „primárně potřebuju top výstup, až pak šetřit“): rozpočet škrtá plýtvání, nikdy povinné čtení, kontext projektu, kontrolu, plátno ani varianty, které pravidlo žádá. Když rozpočet zhorší výstup, řekni to a udělej práci pořádně; nikdy kvůli rozpočtu neodbočit od pravidla ani nenechat práci nedokončenou (stalo se 2. a 3. 12.: náhledy místo plátna, Systém nedokončený kvůli 1 % týdne). Režim (střílet, doladit) říká jak, rozpočet říká kolik. Týdenní limit (Max) je odhadem asi 340 M vážených tokenů (`knowledge/claude-workflow/Modely, effort, prompty a kontext.md`).
+## 0b. Rozpočet práce: espresso, filtr, cold brew
+Kolik práce a tokenů úkolu dát. **Top výstup má přednost, šetření až potom:** rozpočet škrtá plýtvání, nikdy povinné čtení, kontext projektu, kontrolu, plátno ani varianty, které pravidlo žádá. Když rozpočet zhorší výstup, řekni to a udělej práci pořádně; nikdy kvůli rozpočtu neodbočit od pravidla ani nenechat práci nedokončenou. Režim (střílet, doladit) říká jak, rozpočet říká kolik. Týdenní limit (Max) je odhadem asi 340 M vážených tokenů (`knowledge/claude-workflow/Modely, effort, prompty a kontext.md`).
 
 | | Espresso | Filtr | Cold brew |
 |---|---|---|---|
@@ -38,7 +38,7 @@ Kolik práce a tokenů úkolu dát. **Top výstup má přednost, šetření až 
 - Rozpor mezi zadáním a rozhodnutím nebo fakty řekni hned, ne po třetím kole.
 
 ## 2. Odevzdej hotové, ne skicu
-- Skoro hotové varianty, ne popis toho, co by šlo udělat (vizuály 3 až 5 verzí, `standards/spoluprace-s-kubou.md` bod 1).
+- Skoro hotové varianty, ne popis toho, co by šlo udělat (vizuály 3 až 5 verzí, `obory/design.md`, Directions by context).
 - Žádné zástupné texty, šedé boxy ani „sem přijde“, pokud o to Kuba nežádal. Neznámé číslo = XY v seznamu k ověření (`standards/fakta-a-cisla.md`).
 
 ## 3. Zkontroluj sám, než to ukážeš

@@ -25,4 +25,4 @@ Brand manuály, social guidelines pro klienty, nabídky, kde AI zlevňuje výrob
 Tady je brand kit [značka] a seznam typů obrazů, které značka používá. Pro každý typ navrhni úroveň původu (jen kamera nebo ruka / AI s označením / AI volně) a jednou větou proč, podle toho, co značka slibuje. Pak napiš krátké pravidlo do manuálu, text štítku pro sociální sítě a ke každému typu jednu ukázku, co je v pořádku, a jednu, co ne. O produktu nic nevymýšlej, když chybí informace, zeptej se.
 ```
 
-Původ: Vault inbox), záznam 8. 12. 2026 · Radar. Viz [[Radar craft a nástroje]], související [[Filtr pro cizí obsah v identitě]].
+Původ: Vault inbox (soukromý artefakt), záznam 8. 12. 2026 · Radar. Viz [[Radar craft a nástroje]], související [[Filtr pro cizí obsah v identitě]].

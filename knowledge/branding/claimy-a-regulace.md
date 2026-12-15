@@ -1,6 +1,6 @@
 ---
 tema: Claimy, copy a regulace (fakta jako claimy, ekologická tvrzení, AI značení, financování)
-zdroj: Vault inbox (Branding 3. 11., FVE klient 16. a 22. 10. 2026); manuál food klienta (evaluace a kritik na potravinové právo, 10. a 11. 11. 2026); nařízení (ES) 1924/2006, směrnice (EU) 2024/825, nařízení (EU) 2024/1689 čl. 50, směrnice 98/6/ES čl. 6a (ve znění 2019/2161), nařízení (EU) 2018/848
+zdroj: Vault inbox (Branding 3. 11., klient 16. a 22. 10. 2026); manuál food klienta (evaluace a kritik na potravinové právo, 10. a 11. 11. 2026); nařízení (ES) 1924/2006, směrnice (EU) 2024/825, nařízení (EU) 2024/1689 čl. 50, směrnice 98/6/ES čl. 6a (ve znění 2019/2161), nařízení (EU) 2018/848
 jistota: vysoká (Kubova stanoviska, právní akty), střední (výklad pro konkrétní případ; není právní rada)
 aktualizovano: 2026-11-26
 ---

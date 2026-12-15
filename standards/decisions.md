@@ -1,6 +1,5 @@
 # Standard: rozhodnutí (decisions)
 
-Převzato ze designové studio standardu (designove-studio-ai `docs/decisions/README.md`, odkazuje na designove-studio-internal/services/decisions-structure.md (není v kopii)), upraveno pro sólo praxi.
 
 ## Kde
 `docs/decisions/` v repu klienta (i v `kuba-claude` pro rozhodnutí o vlastní praxi). V README té složky index.
@@ -23,7 +22,7 @@ Převzato ze designové studio standardu (designove-studio-ai `docs/decisions/RE
 - Když rozhodnutí nesou něčí přesná slova, cituj je v původním jazyce, s kým a kdy.
 - Co nikdo nepotvrdil, zůstává `proposed` a soubor to říká. Návrh od Clauda není rozhodnutí.
 - Rozhodnutí z Claude session: zdroj = session a datum, Kubova slova citovaná.
-- Postup, úkoly a termíny do repa nepatří (ty jsou v ClickUp nebo jinde). Repo drží trvalá rozhodnutí; soubory v `docs/schuzky/` jsou jen záznam toho dne.
+- Postup, úkoly a termíny do `docs/decisions/` nepatří: úkoly žijí v `osobni/`, postup v `LOG.md` projektu. Repo drží trvalá rozhodnutí; soubory v `docs/schuzky/` jsou jen záznam toho dne.
 
 ## Kategorie
 **brand** positioning, strategie, jméno · **design** identita, vizuál, typografie, layout · **communication** copy, slova, tón, claimy · **project** rozsah a proces.

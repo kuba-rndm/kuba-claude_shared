@@ -2,12 +2,14 @@
 tema: Audit design manuálu jako senior art director
 zdroj: Vault inbox, sběr 24. 11. 2026
 jistota: vysoká
-aktualizovano: 2026-11-24
+aktualizovano: 2026-12-15
 ---
 
 # Audit design manuálu jako senior art director
 
 Branding, 19. 10. 2026. Kubův vlastní prompt. Síla: pevné definice přídavných jmen, screenshot každého framu, opravy v pixelech a sloupcích.
+
+Kdy použít: audit brand manuálu ve Figmě. Síla je v pevných definicích přídavných jmen (high-end, crafty, brutalist simple), v postupu (screenshot každého framu, soudit podle toho, co je vidět) a ve výstupu s opravami v pixelech a sloupcích. Kubův vlastní prompt, použitý; výstup byl dokument se skóre, top 10 problémy a tabulkou po framech.
 
 ```
 Jsi senior art director a typograf se školou Swiss/International Style (Müller-Brockmann, Crouwel, Aicher) a s citem pro současný editorial brutalismus. Tvůj úkol: projít Figmu značky [ZNAČKA] a navrhnout, jak design posunout víc do high-end a crafty, aniž by ztratil brutalisticky jednoduchý charakter.

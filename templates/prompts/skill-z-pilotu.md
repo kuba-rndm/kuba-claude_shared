@@ -2,12 +2,14 @@
 tema: Ze zakázky (pilotu) postav obecný skill
 zdroj: Vault inbox, sběr 24. 11. 2026
 jistota: vysoká
-aktualizovano: 2026-11-24
+aktualizovano: 2026-12-15
 ---
 
 # Ze zakázky (pilotu) postav obecný skill
 
-FVE klient, 4. 11. 2026. Kuba použil a jednou opravil (skill nesmí záviset na datech pilotu). Skill vznikl a běží na dalších zakázkách.
+klient, 4. 11. 2026. Kuba použil a jednou opravil (skill nesmí záviset na datech pilotu). Skill vznikl a běží na dalších zakázkách.
+
+Kdy použít: z jedné odpilotované zakázky se staví obecný skill. Klíč je oddělit „z čeho se učíme“ od „na čem to stavíme“: pilot dodá jen poučení a referenční artefakty, skill nesmí záviset na jeho datech. Odstavec o obecnosti vznikl z Kubovy opravy („tohle by nemělo být závislé na vstupu konkrétních fotek“). Použito, skill funguje na dalších zakázkách.
 
 ```
 # Skill "<název>": from <vstupy> to <výstupy>

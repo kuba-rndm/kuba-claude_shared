@@ -38,7 +38,7 @@ Formát: `datum · pravidlo (soubor a krátké jméno) · co se stalo · výsled
    - **doloženost**: jeden výskyt, opakovaně, výsledek iterace nebo studie (`[důkaz]`, `[praxe]`, `[hypotéza]`).
 3. Rozhodni: nahoru o úroveň, nechat, dolů o úroveň, sloučit, smazat. Nahoru jen s vysokou cenou nebo širokou obecností, ne jen s počtem. Dolů: nic ho za poslední měsíc nespustilo a cena porušení je nízká, nebo je ve dvou místech zároveň. „Porušeno, nikdo si nevšiml“ opakovaně = kandidát dolů.
 4. Zapiš do `LOG.md` systému jeden blok: co šlo nahoru, dolů, proč (jedna věta na pravidlo). Změna jádra, `standards/` nebo `.claude/` přes PR (CLAUDE.md, How to work 7).
-5. Jednou měsíčně (první neděle, krok 5a správce) se podívá na celek: kolik pravidel je na úrovni 4 a 5 a jestli to pořád odpovídá zhruba 5 až 10 %.
+5. Jednou měsíčně (první neděle, krok 17 správce) se podívá na celek: kolik pravidel je na úrovni 4 a 5 a jestli to pořád odpovídá zhruba 5 až 10 %.
 
 ## Hranice
 - Brzdy (Safeguards) se nepovyšují ani nesnižují review; mění je jen Kuba.

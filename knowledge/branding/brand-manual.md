@@ -1,6 +1,6 @@
 ---
 tema: Brand manuál a design systém jako pracovní nástroj (struktura, kódy, škála, grid, layouty, fakta, jazyk, AI, art direction)
-zdroj: Vault inbox, sběr 25. 11. 2026 (FVE klient 23. 10. až 20. 11., Branding 21. 10. až 25. 11. 2026); sběr z food klienta 26. 11. 2026 (manuál 1.0 až 1.7.4, noční běhy 6., 9. a 10. 11., evaluace, experiment „z 8 na 12“, rozhodnutí 25. 10. až 23. 11.)
+zdroj: Vault inbox, sběr 25. 11. 2026 (klient 23. 10. až 20. 11., Branding 21. 10. až 25. 11. 2026); sběr z food klienta 26. 11. 2026 (manuál 1.0 až 1.7.4, noční běhy 6., 9. a 10. 11., evaluace, experiment „z 8 na 12“, rozhodnutí 25. 10. až 23. 11.)
 jistota: střední (u každého bodu zvlášť)
 aktualizovano: 2026-11-26
 ---
@@ -50,7 +50,7 @@ Každý layout jednou větou, kdy ho použít, a co je v něm zamčené. Ověře
 - [praxe] Monotonie je skutečný problém: v jedné verzi byla většina slidů nadpis 144 nad čtyřmi sloupci textu 24 px s prázdným středem. Opravovat tam, kde to láme vlastní art direction, ne všude.
 
 ## Struktura manuálu (střední)
-### Manuál, podle kterého se dá hned dělat, 17 slidů (FVE klient)
+### Manuál, podle kterého se dá hned dělat, 17 slidů (klient)
 Pořadí: titulka · umbrela (claim, tři pilíře) · persony (hypotézy označené) · umbrela × segmenty (komu, sdělení, důkaz, vstupní nabídka) · jak mluvíme · logo · barvy v poměru skutečných ploch · písmo (role × velikost na slidu a v dokumentu) · layout slidu jednou větou · výkres · sada ilustrací · pět opakovaných prvků s rozměry · kostra nabídky · symbol · „Nikdy“ · tři kroky práce · výstupy s odkazy · otevřené věci.
 - Každý nadpis je pravidlo, ne název kapitoly („Navy nese plochu, žlutá je jediný akcent“).
 - Strukturu jako celek Kuba nekomentoval, jednotlivosti opravoval.

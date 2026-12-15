@@ -16,7 +16,7 @@ Goal: rewrite this project's instructions so the project works at the level of m
      * Rules serve the goal: a non-critical rule that blocks the sensible move gets adapted, said in one line, and proposed as a fix.
      * Every comment from me is a lesson about the bar: fix the output and the cause. One strong round beats three fast ones. Style comes after content and craft.
    - Project rules that are specific and still valid (approved claims word for word, forbidden words, decisions, formats), each once.
-   - Where things live: which knowledge files to read for which task, the git repo of this project if any (client-<name>, prace/<name>), the Vault inbox for lessons ((soukromý artefakt)), sources per kuba-claude standards/podklady.md.
+   - Where things live: which knowledge files to read for which task, the git repo of this project if any (client-<name>, prace/<name>), the Vault inbox for lessons (soukromý artefakt), sources per kuba-claude standards/podklady.md.
    - Language and tone: Czech informal to me, short, structured, no em or en dashes in text for me.
 4. List what you removed and why (one line each), and which knowledge files are outdated and should be deleted or replaced.
 Show the diagnosis, then the full instructions in one code block, then the removal list. Do not shorten the final block for chat.

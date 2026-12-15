@@ -1,6 +1,6 @@
 ---
 tema: Kontrola výstupu, který jde ke klientovi (decky, nabídky, exporty)
-zdroj: Vault inbox (FVE klient 4. a 5. 11., Branding 7. a 12. 11. 2026)
+zdroj: Vault inbox (klient 4. a 5. 11., Branding 7. a 12. 11. 2026)
 jistota: vysoká až nízká (u každého bodu)
 aktualizovano: 2026-11-29
 ---
@@ -11,7 +11,7 @@ aktualizovano: 2026-11-29
 - Než to Kuba uvidí: kontrola proti zadání, rozhodnutím a řemeslu podle `standards/kvalita-prace.md` bod 3. Kubovi se nepředává kontrola, kterou zvládne Claude. (vysoká)
 - Poznámky řečníka ve sdíleném decku jsou veřejné. Interní věci (k ověření, zdroje, pochybnosti, marže, vyjednávací páky) mimo deck, případně dvě verze. (vysoká)
 - U každého klienta přehled dokumentů se sloupcem stav a „sdílet / nesdílet“. Klientovi jde dokument spolupráce (a příloha „co jsme slyšeli“, jen když v ní nejsou staré ceny); příprava na schůzku, ceník a odhad hodin jsou interní. Z interních podkladů se do klientských výstupů nic nepřenáší, dokud Kuba konkrétní cenu výslovně neschválí. Zápis ze schůzky, který jde ven, je bez nacenění. (Freelance kickoff, 24. 11. 2026, vysoká)
-- Před odesláním mailu s odkazy: artefakty nasdílené, v žádném sdíleném dokumentu interní ceny. (Freelance kickoff, 24. 11. 2026, střední)
+- Před odesláním mailu s odkazy: artefakty nasdílené (jinak je klient neotevře), v žádném sdíleném dokumentu interní ceny. (střední)
 - Nezávislá kontrola agenty jednou na verzi, ne na draft: `workflows/kontrola-agenty.md`. (vysoká)
 - Case study a ukázky na skutečných výstupech ze skutečné zakázky (se souhlasem), ne stylizace. Když jméno nejde, anonymizovat a překreslit ve stejném stylu, čísla označit jako ukázková. (vysoká)
 - Nadpis datového slidu je věta o důsledku pro zákazníka, kapitola je malý eyebrow nad ní. Pod grafem patička, co to je („model, ne měření“). Číslo v nadpisu jen spočítané. (střední, návrh Clauda, prošlo u klienta)

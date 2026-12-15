@@ -1,6 +1,6 @@
 ---
 tema: Průběh zakázky: podklady, rozsah, potvrzovací brána, paměť, hodiny
-zdroj: Vault inbox (FVE klient 16. 10. až 20. 11., Branding 12. 11. 2026)
+zdroj: Vault inbox (klient 16. 10. až 20. 11., Branding 12. 11. 2026)
 jistota: vysoká až střední
 aktualizovano: 2026-11-24
 ---

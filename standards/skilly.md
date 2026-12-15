@@ -1,8 +1,8 @@
 ---
-tema: Jak stavět, testovat, balit a udržovat skilly
-zdroj: Vault inbox (FVE klient 5., 6. a 20. 11., Branding 5. 11. 2026), skill making-skills
+tema: Jak stavět, testovat a udržovat skilly
+zdroj: Vault inbox (klient 5., 6. a 20. 11., Branding 5. 11. 2026), skill making-skills
 jistota: vysoká až střední
-aktualizovano: 2026-11-24
+aktualizovano: 2026-12-15
 ---
 
 # Standard: skilly
@@ -31,7 +31,5 @@ Stavět přes skill `making-skills`. Tohle jsou pravidla, která přidala praxe.
 - Skills feedback dokument: každý test = sekce s tabulkou (problém nebo návrh, priorita, stav), sekce Hotovo s datem a verzí. Spouštěč "hoď to do skills feedback". Po sérii testů triáž (`templates/prompts/triaz-skill-feedbacku.md`), testovací objekty se stávají regresní sadou.
 - [nápad, neotestováno] Review subagenti na konci skillu s personami podle oboru (odborník, laik zákazník, designér, marketér).
 
-## Balení a nahrávání (stav 11/2026, jistota střední)
-- Okno pro novou verzi bere `.skill` nebo samotný SKILL.md, zip ne. `.skill` je zip s jinou příponou.
-- Karta návrhu skillu umí jen SKILL.md, změněný skript se dodá jako soubor nebo celý `.skill`.
-- Master je tohle repo (`.claude/skills/`). Na claude.ai se skilly od 30. 11. 2026 nenahrávají (Kuba přechází na Claude Code); klientské skilly (klient z FVE `strecha-fve`) se načítají z klientského repa připojeného k session.
+## Instalace
+Politika (master v repu, symlinky v `~/.claude/skills`, nic na claude.ai): `obory/system-a-sessions.md`, Masters and installs. Klientské skilly (klient z FVE `strecha-fve`) se načítají z klientského repa připojeného k session.

@@ -184,7 +184,7 @@ For identity work that will feed AI tools or code, also maintain a `DESIGN.md` (
 
 ## Knowledge base
 
-The core canon is built into `references/canon.md`, so the skill works anywhere. Optional: if a fuller knowledge vault is reachable (a folder containing `00 Index.md`, planned at `~/Library/Mobile Documents/com~apple~CloudDocs/Branding`), use it for deeper precedents: people, studios, brands, craft techniques, trends. Cite the note name when you use it. Do not paste the vault into answers; pull one relevant precedent at a time.
+The core canon is built into `references/canon.md`, so the skill works anywhere. For deeper precedents (people, studios, brands, craft techniques, trends): in Kuba's git workspace start from `knowledge/branding/README.md` and open only the notes the task needs. Outside git only, fall back to the iCloud vault if reachable (a folder containing `00 Index.md` at `~/Library/Mobile Documents/com~apple~CloudDocs/Branding`). Cite the note name when you use it. Do not paste the vault into answers; pull one relevant precedent at a time.
 
 Dated facts (laws, trends, tools) live in `context.md`, `canon.md` and `ai-production.md` with their date. If a date is more than a year old, or the question is about what is in force now, search before relying on it.
 

@@ -1,8 +1,8 @@
 ---
 tema: Technické limity a postupy prostředí Claude (síť, artefakty, Figma MCP, render, minulé chaty, RÚIAN)
-zdroj: Vault inbox (FVE klient 2. až 20. 11., Branding 3. až 16. 11. 2026), vlastní zkušenost
+zdroj: Vault inbox (klient 2. až 20. 11., Branding 3. až 16. 11. 2026), vlastní zkušenost, Vault inbox sběr z projektu (25. 11. 2026)
 jistota: vysoká, ale stárne rychle (stav 11/2026)
-aktualizovano: 2026-12-04
+aktualizovano: 2026-12-15
 ---
 
 # Nástroje a prostředí
@@ -10,14 +10,19 @@ aktualizovano: 2026-12-04
 ## Síť ze shellu
 - Overpass API ani Nominatim ze shellu nejdou (reset, 403), i když je Kuba povolí: allowlist proxy to neodráží. Obchvat: Claude připraví Overpass QL, Kuba ho pustí na overpass-turbo.eu a pošle JSON.
 - Stahování assetů curlem (Figma, mapy) blokované. WebFetch často projde, kde curl ne.
+- Natural Earth je na měřítko města moc hrubá. [praxe]
 
 ## RÚIAN: obrys budovy
 - `https://ags.cuzk.gov.cz/arcgis/rest/services/RUIAN/MapServer/3/query` (vrstva 3 = StavebniObjekt), dotaz obálkou `geometry=minLon,minLat,maxLon,maxLat&geometryType=esriGeometryEnvelope&inSR=4326`, `outSR=5514` pro metry.
 - Přes WebFetch, ne curl. Ve WebFetch promptu chtít "raw, unrounded" souřadnice. Spolehlivější je po prvním dotazu dotáhnout geometrii přes `objectIds`.
+- WebFetch velká data shrnuje: zúžit dotaz na jeden objekt, snížit přesnost (`maxAllowableOffset`) a chtít výpis doslova. Hotový postup ve skillu `looking-up-cadastre`.
 - GPS a ohnisko z dronu: EXIF a XMP (`drone-dji:`).
 
 ## Artefakty
-- Obrázky z typovaných artefaktů (Slides, Design, canvas) nejdou přečíst ani zkopírovat (readable false, copy_asset odmítne). Přenáší se jen text a kód. Hned říct a požádat o export.
+- Vlastní artefakty (Kubovy) jdou přečíst: `list_files` a `read_file` s paths vrátí artboardy Design plátna (`project/*.dc.html`, HTML s inline styly) a `canvas.json` (názvy boardů, poznámky, pořadí); `list_assets` a `read_asset` vrátí nahrané obrázky (JPG, PNG, SVG). Na prohlédnutí: lokálně v Playwrightu odstranit `<x-dc>`, `<helmet>` a skripty, vykreslit každý board v jeho rozměru a složit kontaktní arch (Google Fonts tam spadnou na náhradní písmo, zalomení nesedí). [praxe, ověřeno 25. 11. 2026]
+- U cizích artefaktů nebo když čtení selže: hned říct a požádat o export, žádné obchvaty přes screenshoty v prohlížeči (Kuba: „plýtvali jsme drahým modelem“).
+- Soubory pro typy Slides a Design zapisovat nástrojem Write nebo Edit; soubor vygenerovaný skriptem publikace odmítne. Soubory ze složky skillu (logo) nejdou nahrát jako asset přímo, nejdřív kopie do pracovní složky. [praxe]
+- SVG z vlastních skriptů vždy s `xmlns`, `width` a `height`, jinak převod do PNG vyrenderuje XML jako text nebo obří obrázek, na kterém PIL spadne (decompression bomb). [praxe]
 - Odkaz na artefakt vede vždy na nejnovější verzi, starší stav nejde otevřít. Před ruční úpravou udělat v1 duplikát.
 - Ilustrace držet jako skript a jeho parametry.
 

@@ -9,6 +9,6 @@ Měnící se fakta o tobě, projektech a lidech. V původním systému je tu pln
 | `kalibrace-signaly.md` | jednotlivé signály s citátem; podruhé potvrzený jde do vzorců |
 | `pravidla-pouziti.md` | log, kdy pravidlo pomohlo nebo překáželo (podklad pro hodnocení pravidel) |
 | `vkus.md`, `glosar.md` | tvůj vkus a slovníček tvých výrazů (vyplň, až budou potřeba) |
-| `projekty.md` | seznam projektů a rep (čte ho hlídač struktury) |
+| `projekty.md` | seznam projektů a rep (u autora ho čte hlídač struktury) |
 
 Další soubory přidávej, až je budeš potřebovat, třeba lidé (jen pracovní role).

@@ -1,8 +1,8 @@
 ---
 tema: Pravidla backlogu AI a design nástrojů a rešerše kandidátů
-zdroj: projekt Second brain, claude/14 (10. a 11. 11. 2026); docs Krea; agregátory cen (říjen až listopad 2026)
+zdroj: projekt Second brain, claude/14 (10. a 11. 11. 2026); docs Krea; agregátory cen (říjen až listopad 2026); GitHub API a README rep Anthropicu (27. 11. 2026)
 jistota: vysoká (pravidla, Kuba), střední (ceny a stav nástrojů)
-aktualizovano: 2026-11-28
+aktualizovano: 2026-12-15
 ---
 
 # Backlog nástrojů
@@ -67,3 +67,9 @@ Tabulka: Claude Doc "Backlog nástrojů", (soukromý artefakt) (Nástroj, Co ře
 - **Rizika samoúpravy:** přeučení na šum (jedno kolo, malý vzorek), drift pravidel bez kontroly, metrika místo cíle (proklik na úkor značky).
 - **Co by šlo přidat, až bude use case:** u výstupů s měřitelným výsledkem (kampaň, mail, nabídka) zapsat výsledek do `LOG.md` projektu a po aspoň třech datových bodech, ne po jednom, navrhnout úpravu skillu přes PR. Teď nestavět, nemáme vlastní kanál s metrikami.
 
+## Anthropic repa na GitHubu (prověřeno 27. 11. 2026)
+- **Co:** virální post o 7 repech, kde tým Anthropicu „dal na GitHub svá nastavení Claude Code“. Repa existují (README čtené přes GitHub API), slib je skoro prázdný: `claude-code-playground` má zatím jen README a sami píšou, že to není best practice. Jistota vysoká (repa), střední (doporučení, nic nevyzkoušeno).
+- **Už máme nebo nepotřebujeme:** `skills` (oficiální skilly, vzor stavby pro `standards/skilly.md`), `claude-plugins-official` (odsud Figma a Slack, katalog přes SearchPlugins), `claude-quickstarts` (odsud vzor harnessu pro dlouhé běhy v `workflows/smycka-na-projektu.md`), `prompt-eng-interactive-tutorial` (pravidla máme v CLAUDE.md a `prompt-architect`), `launch-your-agent` (Managed Agent přes API; plánované úlohy na Macu dělají totéž bez API).
+- **Kandidát:** `enterprise-search` z `knowledge-work-plugins`: jeden dotaz prohledá připojené nástroje (Gmail, Drive) a složí odpověď se zdroji; řeší mezeru z knowledge/claude-workflow/Cíl systému.md (není v kopii) (maily a Drive se neindexují). [hypotéza: na našich datech nevyzkoušeno]
+- **Kandidát po částech:** ze `small-business` (44 skillů a router) neinstalovat celý (překrýval by úkoly a peníze), jen přečíst `proposal-builder` (nabídky), `invoice-chase` (upomínky faktur) a `contract-review` (smlouvy) a nápady vložit do našich postupů. `productivity` a `operations` ne, náš systém úkolů a logu dělá totéž.
+- **Poučení:** virální seznamy přehánějí (ze sedmi rep tři už máme, jedno prázdné, dvě pro vývojáře). Před instalací ověřit obsah, ne jen název.

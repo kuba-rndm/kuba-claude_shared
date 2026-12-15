@@ -2,12 +2,14 @@
 tema: Kreativní profil z projektu (sebereflexe, ne shrnutí)
 zdroj: Vault inbox, sběr 24. 11. 2026
 jistota: vysoká (Kubova verze), nízká (univerzální verze)
-aktualizovano: 2026-11-29
+aktualizovano: 2026-12-15
 ---
 
 # Kreativní profil z projektu (sebereflexe, ne shrnutí)
 
-FVE klient, 13. 10. 2026. Kubův vlastní prompt, výstup přijal. Sekce 4 až 7 nebyly dohledány doslova. Níže i univerzální Claudova verze (Branding, 17. 10.), neotestovaná.
+klient, 13. 10. 2026. Kubův vlastní prompt, výstup přijal. Sekce 4 až 7 nebyly dohledány doslova. Níže i univerzální Claudova verze (Branding, 17. 10.), neotestovaná.
+
+Kdy použít: vložit do libovolného projektu, aby z něj vytáhl, jak Kuba přemýšlí a rozhoduje (ne shrnutí projektu). Stejná struktura všude, aby šly výstupy sloučit do jednoho profilu; na konci dva dodatky (brandový a osobní projekt). Stav podle záznamů: tohle plné znění je vedené jako neotestovaný návrh Clauda na Kubovo zadání; jiný záznam uvádí, že kratší znění (sekce 0 až 3) Kuba použil v jednom projektu a výstup přijal.
 
 ```
 Potřebuju, abys z tohohle projektu vytáhl můj kreativní profil. Nejde o shrnutí projektu, jde o to, jak přemýšlím a rozhoduju. Připrav mi dokument.

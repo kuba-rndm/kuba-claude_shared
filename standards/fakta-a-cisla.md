@@ -1,8 +1,8 @@
 ---
 tema: Čísla, fakta a technické údaje ve výstupech
-zdroj: Vault inbox (Branding 5. 11., FVE klient 4. 11. 2026)
+zdroj: Vault inbox (Branding 5. 11., klient 4. 11. 2026)
 jistota: vysoká
-aktualizovano: 2026-11-29
+aktualizovano: 2026-12-15
 ---
 
 # Fakta a čísla
@@ -13,6 +13,5 @@ aktualizovano: 2026-11-29
 - **Výborný zdroj = projet i autora.** Když nějaký příspěvek, článek nebo video přinese hodně (postup, skill, workflow, silná vizuální inspirace, doložená data), projdi i autora: profil nebo kanál, posledních 30 až 50 příspěvků stejně do hloubky, výpisky do `knowledge/vypisky/`. (Kuba, 30. 11. 2026)
 - **Nové faktické claimy nesou [VERIFY]**, dokud nejsou potvrzené proti zdroji (obal, smlouva, data klienta).
 - **Technické postupy jen z dodaných podkladů.** Montážní kroky, momenty, odstupy jen z návodu nebo reportu od klienta, nikdy z rešerše nebo paměti. Co chybí, jde do otevřených bodů s konkrétním člověkem, ve výkresu "orientačně".
-- **Dvě nezávislé metody.** Rozměry (a obecně klíčová čísla) odhadni dvěma cestami: A z dat, B z proporcí nebo jiné metody s aspoň třemi referencemi. Do 4 % rozdílu průměr, nad to stop a tabulka rozdílů. Existuje-li ruční měření, srovnání hrana po hraně v %. (FVE klient, pilot ověřil geometrii do 3 %.)
+- **Dvě nezávislé metody.** Rozměry (a obecně klíčová čísla) odhadni dvěma cestami: A z dat, B z proporcí nebo jiné metody s aspoň třemi referencemi. Do 4 % rozdílu průměr, nad to stop a tabulka rozdílů. Existuje-li ruční měření, srovnání hrana po hraně v %. (klient, pilot ověřil geometrii do 3 %.)
 - **Po pozdní změně základu výstupy přepočítat, ne stavět znovu**: potvrzení zapsat jako data (JSON), přepočítat, přegenerovat obrázky, pak hledat stará čísla ve všech výstupech.
-- **U nového hardwaru nebo platformy nejdřív rešerše API, pak brainstorm.** Co zařízení a SDK opravdu umí, se zdroji; u každého směru, co ověřit na skutečném kusu. (Dílna, 20. 10. 2026, střední)

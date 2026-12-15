@@ -8,7 +8,7 @@ aktualizovano: 2026-12-08
 ---
 # Lessons learned Claude
 
-Co se pokazilo nebo zadrhlo při práci s Claudem a co příště jinak. Nejnovější týden nahoře. Původ: Vault inbox).
+Co se pokazilo nebo zadrhlo při práci s Claudem a co příště jinak. Nejnovější týden nahoře. Původ: Vault inbox (soukromý artefakt).
 
 ## Týden 8. 12. 2026
 - designové studio AI balíčky, rozcestník a landing page (vlákno 8. 12. u Asset Studia): Kuba chtěl vedle sebe tři jednotky (pěchota, střelec, jízda) v různých stylech, Claude nejdřív ukázal řadu epoch a srovnání sedlo až na druhý pokus. Příště: „ukaž panáčky vedle sebe“ znamená srovnat art direction (pixel art nebo ne, paleta, nálada, technika), ne obsah; u srovnávací řady se nejdřív ujasnit, co je proměnná.

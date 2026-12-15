@@ -25,4 +25,4 @@ Festivaly a akce s partnery, sociální sítě s UGC, identity, do kterých pote
 Tady je brand kit [značka] a 5 cizích fotek různé kvality. Navrhni jednu vizuální úpravu (filtr, rámování nebo barevnou transformaci), po které budou všechny vypadat jako jedna sada a zůstanou poznatelné. Nepřidávej nové prvky identity, použij jen paletu a tvary z kitu. Ukaž před a po u všech pěti a napiš pravidlo jednou větou, aby ho zopakoval kdokoli.
 ```
 
-Původ: Vault inbox), záznam 1. 12. 2026 · Radar. Viz [[Radar craft a nástroje]].
+Původ: Vault inbox (soukromý artefakt), záznam 1. 12. 2026 · Radar. Viz [[Radar craft a nástroje]].

@@ -26,4 +26,4 @@ Tady jsou 3 ručně vytvořené motivy značky. Zachovej přesně jejich tah, te
 
 ```
 
-Původ: Vault inbox), záznam 24. 11. 2026 · Radar.
+Původ: Vault inbox (soukromý artefakt), záznam 24. 11. 2026 · Radar.

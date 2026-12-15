@@ -6,7 +6,7 @@ Entry page for any mail or message Kuba is going to send (any client, any purpos
 
 ## Principles
 - **Never send.** Claude drafts, Kuba sends. Gmail drafts only when he asks in chat (then reply in the thread and attach what he named).
-- **Every text goes into the Claude Doc s maily** ((soukromý artefakt)) as a new section on top: heading (client, to whom, where), state, text. SMS, iMessage and WhatsApp texts go there too, as one copyable code block. Open the doc for him; he edits and comments there and you revise there, never only in chat. A git copy in the project (e.g. `mail-koncept.md`) stays as the source.
+- **Every text goes into the Claude Doc s maily** (soukromý artefakt) as a new section on top: heading (client, to whom, where), state, text. SMS, iMessage and WhatsApp texts go there too, as one copyable code block. Open the doc for him; he edits and comments there and you revise there, never only in chat. A git copy in the project (e.g. `mail-koncept.md`) stays as the source.
 - **Status emoji at the start of each section heading:** ✅ sent, 🟠 in progress (touched within 5 days), 🔴 not sent and untouched for more than 5 days. Set it when you create or update a section, flip it to ✅ when he sends; the evening steward ages them.
 - **His voice:** write per the section "Jak Kuba píše" at the bottom of dokument s maily.
 - **Contracts first:** in a deal that has a contract or terms (lease, client contract, offer, form to sign), review every such document saved in the project before drafting, and put all asks into that one mail. A contract note is a practical lever (what we need to be able to do), not a full legal analysis.

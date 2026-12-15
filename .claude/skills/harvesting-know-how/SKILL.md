@@ -38,7 +38,7 @@ Copy this checklist and tick it off:
 
 **2 Target.**
 - In Claude Code with `kuba-claude` attached: write directly into the repo following its `CLAUDE.md` ("Where things go"). Update an existing note instead of adding a contradicting one. Finish with `scripts/autosync.sh`.
-- In a chat project: write to the Vault inbox doc ((soukromý artefakt)), into the tab named after the project (create it if missing). One section, newest first. The weekly routine moves it to git.
+- In a chat project: write to the Vault inbox doc (soukromý artefakt), into the tab named after the project (create it if missing). One section, newest first. The weekly routine moves it to git.
 
 **3 Target map and duplicates.** Read `references/format.md` (entry format, types, git target map). In the repo, grep for the topic before writing. In the doc, scan your tab and the headings of other tabs. Duplicates are cheaper than gaps: if unsure, write and mark "možná duplicita s <title>".
 

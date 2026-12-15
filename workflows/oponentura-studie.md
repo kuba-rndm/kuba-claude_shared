@@ -1,6 +1,6 @@
 ---
 tema: Oponentura cizí studie nebo konkurenční nabídky
-zdroj: Vault inbox (FVE klient, 20. 11. 2026), použito v nabídce, Kuba přijal
+zdroj: Vault inbox (klient, 20. 11. 2026), použito v nabídce, Kuba přijal
 jistota: vysoká
 aktualizovano: 2026-11-24
 ---

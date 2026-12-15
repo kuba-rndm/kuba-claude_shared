@@ -24,4 +24,4 @@ Zadání (Kubova slova): „otázek ať je jen 5 a jsou lepší, ať je to troch
 - Cvičení typu „co o tobě řeknou na pohřbu“ funguje hravě a bez cringe, když se přeloží do světa značky (firma odchází do důchodu, zákazníci jí píšou rozlučkový vzkaz).
 - Kuba: „neřeš konkrétní značky, to se na ně radši zeptej“.
 
-Původ: Vault inbox), záznam z 2026-10-18.
+Původ: Vault inbox (soukromý artefakt), záznam z 2026-10-18.

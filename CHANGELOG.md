@@ -4,19 +4,23 @@ Každý pátek nový export z originálu. Nejnovější nahoře.
 
 ## 2026-12-15
 
-- **Zpětná vazba je poslední krok onboardingu.** Na konci se Claude zeptá na čtyři věci na výběr (jak se onboarding procházel, co bylo moc, kolik to zabralo, kam ses dostal) a jednu dvě věty. Tvůj Claude k tomu přidá vlastní hlášení: co mu v instrukcích nebylo jasné a co nemohl splnit. Pošleš to sám, jako issue nebo přes dotazník (`ZPETNA-VAZBA.md`, část 0).
-- **Začátečníci: dotazník na míru po pár dnech** (dřív po týdnu). Claude ho složí z toho, co jsi s repem opravdu dělal (`ZPETNA-VAZBA.md`, část A).
-- **Pokročilí s vlastním systémem: jen zaškrtáš, co chceš předat.** Jen zpětnou vazbu, obecné doporučení tvého Clauda, konkrétní skilly a workflows, nebo posudek celého repa; připraví to tvůj Claude (`ZPETNA-VAZBA.md`, část B).
-- **Štítky pro issue na GitHubu opravené:** šablony Zpětná vazba, Posudek a Skill teď jdou založit i z příkazové řádky (`gh issue create --label zpetna-vazba`).
-- **Dotazníky ukládají průběžně:** každý krok se hned zapíše do tabulky, jeden řádek na respondenta, a klientský dotazník je otestovaný dřív, než jde odkaz ven (`obory/projekty-a-klienti.md`).
-- **Předávání práce mezi sessions:** jen čerstvá session s krátkým briefem, nikdy fork dlouhé konverzace, která je pak hned přeplněná (`obory/system-a-sessions.md`).
-- **Komentáře:** před „hotovo“ projít všechny komentáře ve výstupu a propsat je všude, kde se věc opakuje (`obory/artefakty-a-prehledy.md`).
-- **Data artefaktů:** cesty k databázi artefaktu vždy se skutečným id uživatele, zkratka `me` vrací prázdno (`obory/artefakty-a-prehledy.md`, `knowledge/pasti/system-a-nastroje.md`).
-- **Nový zdroj v referencích:** neoficiální mapa katastru s parcelami, záplavami a územními plány (`knowledge/reference/inspirace-a-zajimavosti.md`).
+Úklid po auditu celého systému (15. 12.): méně duplicit, jasnější pravidla, spolehlivější rutiny.
 
-- **upravené (19):** `LEHKA-CESTA.md`, `ONBOARDING.md`, `README.md`, `SOUBORY.txt`, `ZPETNA-VAZBA.md`, `knowledge/pasti/system-a-nastroje.md`, `knowledge/reference/README.md`, `knowledge/reference/inspirace-a-zajimavosti.md`, `knowledge/vypisky/README.md`, `routines/README.md`, `routines/vecerni-spravce.md`, `scripts/autosync.sh` a dalších 7
-- **nové (1):** "knowledge/vypisky/ExifTool v\303\275b\304\233r fotek podle fotoapar\303\241tu (2026-12-13).md"
-- **přesunuté (1):** `knowledge/vypisky/_archiv/Cloudflare DMARC Management (2026-12-06).md`
+- **Pravidla na jednom místě.** `standards/spoluprace-s-kubou.md` drží jen body, které nemá jiná stránka; ostatní jsou jednořádkové odkazy na vlastníka (jádro, `obory/`). Stejně se sjednotilo pravidlo o penězích v projektech (`standards/penize-v-projektech.md`), umístění LOGů (`obory/system-a-sessions.md`, Logs) a datová cesta artefaktů.
+- **Pravidla bez příběhů.** Data a historky incidentů se z pravidel přesunuly do signálů (`memory/kalibrace-signaly.md`); pravidlo je jedna věta s důvodem.
+- **Předávání session.** Velká konverzace se předává jen čerstvou session s briefem, nikdy forkem.
+- **Skilly.** Jedna politika: skilly se čtou z repa přes symlink v `~/.claude/skills`, nic se nenahrává na claude.ai (`.claude/skills/README.md`, skill `making-skills` krok 6).
+- **Hooky.** Globální SessionEnd autosync pro všechna repa ve složce s gity; `templates/git-root/` zúžený na to, co patří do kořene.
+- **Kontrola rozcestníku** (`scripts/check-registry.sh`) hlásí denní rutiny, které přes 2 dny nezapsaly lístek, rozbité řádky v registru projektů a skilly bez symlinku.
+- **Večerní správce** (`routines/vecerni-spravce.md`) má kroky očíslované 1 až 23 bez duplicit.
+- **Knowledge.** Každá složka má README s řádkem na poznámku, duplicitní poznámky sloučené, zastaralé přehledy zkrácené na odkaz.
+- **Brand projekt** (`workflows/brand-projekt-faze.md`): brána strategie je po hypotézové schůzce, ne po workshopu.
+- **Šablona klientského repa** nezakládá LOG v repu (LOG žije v soukromých poznámkách).
+
+- **upravené (96):** `.claude/skills/README.md`, `.claude/skills/brand-studio/SKILL.md`, `.claude/skills/brief-z-podkladu/SKILL.md`, `.claude/skills/designing-visuals/SKILL.md`, `.claude/skills/harvesting-know-how/SKILL.md`, `.claude/skills/harvesting-know-how/references/format.md`, `.claude/skills/making-skills/SKILL.md`, `.claude/skills/running-projects/SKILL.md`, `ONBOARDING.md`, `README.md`, `SOUBORY.txt`, `knowledge/README.md` a dalších 84
+- **odebrané (25):** knowledge/claude-workflow/Artefakty a nástroje, technické poznatky.md, knowledge/claude-workflow/Skilly/Stavba a testování skillů, poučení.md, knowledge/nastroje/AI prompty/Prompt audit design manuálu.md, knowledge/nastroje/AI prompty/Prompt brief pro Critica.md, knowledge/nastroje/AI prompty/Prompt kreativní profil z projektu.md, knowledge/nastroje/AI prompty/Prompt skill z pilotu.md, knowledge/nastroje/AI prompty/Prompt triáž skill feedbacku.md, knowledge/prace/Nabídky a decky, pravidla a struktury.md, knowledge/prace/Pasti z AI práce na zakázkách.md, knowledge/prace/Workflow zakázky s AI, postupy a checklisty.md, knowledge/vypisky/Anthropic repa na GitHubu (2026-11).md, knowledge/vypisky/Awesome LLM Apps, agent skills (2026-11-30).md a dalších 13
+- **nové (11):** `knowledge/claude-workflow/README.md`, `knowledge/claude-workflow/Skilly/README.md`, `knowledge/nastroje/AI prompty/README.md`, `knowledge/nastroje/Design/README.md`, `knowledge/nastroje/Motion/README.md`, `knowledge/nastroje/Obsidian/README.md`, `knowledge/nastroje/README.md`, `knowledge/pasti/README.md`, `knowledge/prace/README.md`, `knowledge/prace/Reference kampaní/README.md`, `knowledge/uceni/README.md`
+- **přesunuté (2):** `knowledge/nastroje/Obsidian/Obsidian repa od kepana (2026-11-30).md`, `knowledge/nastroje/Třídění fotek přes Claude Code (LGA, 2026-11).md`
 
 ## 2026-12-13
 
@@ -37,7 +41,7 @@ Každý pátek nový export z originálu. Nejnovější nahoře.
 - README říká předem, co se při otevření složky spustí a které skilly sahají ven.
 - Rozcestník `PRO-CLAUDA.md` má přímé odkazy na všechny soubory skillů (u střech jich část chyběla).
 
-- **upravené (12):** `.claude/skills/kontrola-dokumentu/references/briefy.md`, `ONBOARDING.md`, `PRO-CLAUDA.md`, `README.md`, `ZPETNA-VAZBA.md`, `"knowledge/claude-workflow/Claude Code dokumentace, v\303\275pisky (2026-11).md"`, `knowledge/reference/ai-design-nastroje-a-postupy.md`, `knowledge/reference/inspirace-a-zajimavosti.md`, `knowledge/reference/poznatky.md`, `obory/system-a-sessions.md`, `templates/git-root/README.md`, `templates/global/CLAUDE.md`
+- **upravené (12):** `.claude/skills/kontrola-dokumentu/references/briefy.md`, `ONBOARDING.md`, `PRO-CLAUDA.md`, `README.md`, `ZPETNA-VAZBA.md`, `"knowledge/claude-workflow/Claude Code dokumentace, v\303\275pisky (2026-11).md"`, `knowledge/reference/ai-design-nastroje-a-postupy.md`, `knowledge/reference/inspirace-a-zajimavosti.md`, `knowledge/reference/poznatky.md`, `obory/system-a-sessions.md`, templates/git-root/README.md, templates/global/CLAUDE.md
 
 ## 2026-12-10
 

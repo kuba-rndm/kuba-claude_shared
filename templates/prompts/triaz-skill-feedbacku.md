@@ -2,12 +2,14 @@
 tema: Triáž skill feedbacku v konverzaci, kde skill vznikl
 zdroj: Vault inbox, sběr 24. 11. 2026
 jistota: vysoká
-aktualizovano: 2026-11-24
+aktualizovano: 2026-12-15
 ---
 
 # Triáž skill feedbacku v konverzaci, kde skill vznikl
 
 Branding, 5. 11. 2026, po čtyřech testech FVE skillu. Kuba iterativně dotáhl. Vysoká priorita se opravuje hned, Střední a Nízká po OK.
+
+Kdy použít: po sérii testů skillu, posílá se do konverzace, kde se skill stavěl, s odkazem na dokument se zjištěními. Klíčové: v1 výstupy jsou hlavní podklad, upravené verze ukazují, co skill neumí; Vysoká priorita se opravuje rovnou, Střední a Nízká až po OK. Schváleno Kubou (iterativně dotahoval, použito).
 
 ```
 Ahoj, máme za sebou [počet] testů skillu [název skillu]. Zjištění jsou v dokumentu Skills feedback: [odkaz]

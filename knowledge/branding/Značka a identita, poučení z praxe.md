@@ -8,7 +8,7 @@ aktualizovano: 2026-12-06
 ---
 # Značka a identita: poučení z praxe
 
-Strategie, tonalita, identita, craft. Zobecněno z klientských projektů. Plné znění záznamů je ve Vault inboxu). Jistota je u každé položky.
+Strategie, tonalita, identita, craft. Zobecněno z klientských projektů. Plné znění záznamů je ve Vault inboxu (soukromý artefakt). Jistota je u každé položky.
 
 ## Identita z nejviditelnějšího artefaktu, výroba jako filtr
 - Pravidla identity odvozovat z artefaktu, který lidé vidí nejčastěji (u instalační firmy dodávka, pak nabídka), ne z loga na bílém. Signature device může vzniknout z toho, co na takovém artefaktu už je.

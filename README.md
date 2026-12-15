@@ -2,7 +2,7 @@
 
 Tohle je moje pískoviště. Je v něm něco postaveného a nějaké nářadí: jak pracuju s Claudem jako designér a stratég na volné noze (značky, identita, komunikace). Postav si vlastní pískoviště na svojí zahradě. Okoukávej moje stavby, půjč si lopatky a hračky, které se ti hodí, a vlastní stavěj, bourej a přestavuj, jak chceš. Kdykoli se můžeš podívat, co jsem zrovna postavil a jaké mám nové hračky. A neboj, mně nic neukradneš ani nerozbiješ: co si vezmeš, je jen tvoje.
 
-**Co v něm je:** 23 skillů, 138 poznámek know-how (branding, řemeslo, práce s Claudem, zakázky), 19 postupů a 4 rutiny, které systém udržují. Přehled je i na https://git.kubanovak.cz (najeď na položky).
+**Co v něm je:** 23 skillů, 123 poznámek know-how (branding, řemeslo, práce s Claudem, zakázky), 19 postupů a 4 rutiny, které systém udržují. Přehled je i na https://git.kubanovak.cz (najeď na položky).
 
 **Jak začít (nemusíš nic klonovat):**
 1. **Dej svému Claudovi odkaz.** Zkopíruj text z https://git.kubanovak.cz a vlož ho do Coworku nebo Claude Code (nebo mu rovnou napiš „Projdi se mnou onboarding podle https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/PRO-CLAUDA.md“). Text vede na `PRO-CLAUDA.md`, rozcestník s přímými odkazy na každý soubor: Claude s přístupem na web si repo přečte sám (samotný odkaz na repo nestačí, GitHub složky automatickému čtení nepustí).
@@ -40,7 +40,7 @@ Celý systém technicky, s diagramem ke každé kapitole, nebo jako ilustrovaná
 - **standards/**: laťka a pravidla spolupráce (jak mluvit, jak ověřovat fakta, jak nedělat polotovary). Soubor `spoluprace-s-kubou.md` je ukázka, jak vypadají pravidla psaná pro jednoho konkrétního člověka.
 - **knowledge/**: knihovna know-how (branding, řemeslo, práce s Claudem). Každá poznámka říká, odkud je a jak moc se jí dá věřit.
 - **workflows/** a **templates/**: postupy a kostry (fáze brand projektu, první schůzka, dlouhé smyčky agentů, kostra repa pro klienta).
-- **routines/**, **scripts/**, **.claude/settings.json**: automatika, která systém drží při životě: večerní správce (doplní log, uklidí, zapíše poučení, z konverzací vytáhne úkoly a připomínky), autosync do gitu, hlídač logu projektu, kontrola odkazů, mapa.
+- **routines/**, **scripts/**, **.claude/settings.json**: automatika, která systém drží při životě: večerní správce (doplní log, uklidí, zapíše poučení, z konverzací vytáhne úkoly a připomínky), autosync do gitu a kontrola odkazů. Hlídač logu projektu, hlídač struktury a mapa běží jen u autora (počítají s jeho složkami), log projektu si vedeš ručně podle `templates/project/LOG.md`.
 - **memory/**: prázdná kostra, vyplní se při onboardingu.
 - **onboarding/**: dotazník „jak spolu pracovat“ a čtyři vzhledy stránek (`vzhled/`), které Claude používá pro dashboardy a dokumenty.
 - Mapa rep: autor má skript, který z rep udělá síť rozcestníků a Obsidian z ní graf jako okno do gitu. V kopii není (počítá s jeho složkami); Claude ti podobný postaví na požádání.

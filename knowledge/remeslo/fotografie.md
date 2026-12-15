@@ -111,7 +111,7 @@ Fyzika lesku, skla, gradientů a CGI cesta: `3d.md` §3 až §6. Tady jen focen�
 - **Produkt v lifestyle**: používaný, ne vystavený. Etiketa může být částečně vidět; čitelné logo v každém záběru je reklama, ne život.
 - **Portrét zakladatele**: ve vlastním prostředí (dílna, kancelář, sklad), s předmětem práce, 85 až 135 mm z odstupu, sada: hlavní portrét na výšku, širší environmentální, detail rukou při práci, 1 až 2 momentky. Brief: kdo to je jedním slovem (řemeslník, vizionář, soused) a podle toho světlo. Pleť retušovat jen dočasné věci (pupínek, otisk brýlí).
 - **Tým**: ne řada lidí u zdi; malé skupiny v práci, nebo jednotný portrétní setup (stejné světlo a pozadí, každý zvlášť), aby šlo přidávat nové lidi za rok.
-- **Casting a rozmanitost**: podle reálného publika a trhů (16 trhů = lokální casting, ne jeden „globální“ obličej), různá těla, věk, pleť bez retuše na jeden ideál.
+- **Casting a rozmanitost**: podle reálného publika a trhů (víc trhů = lokální casting, ne jeden „globální“ obličej), různá těla, věk, pleť bez retuše na jeden ideál.
 
 ## 9. Jídlo, místa, interiéry
 

@@ -10,7 +10,8 @@ cd "$ROOT" || exit 0
 # (8. 12. 2026: the root SessionEnd loop committed a half-built export there and opened PR #1 in the public repo.)
 case "$(git remote get-url origin 2>/dev/null)" in *kuba-claude_shared*) exit 0 ;; esac
 STATUS="$ROOT/.claude/sync-status"
-log() { mkdir -p "$ROOT/.claude"; echo "$(date '+%Y-%m-%d %H:%M') $1" > "$STATUS"; echo "$1" >&2; }
+WARN=""
+log() { mkdir -p "$ROOT/.claude"; echo "$(date '+%Y-%m-%d %H:%M') $1$WARN" > "$STATUS"; echo "$1$WARN" >&2; }
 PROTECTED='^(CLAUDE\.md|\.claude/|standards/|scripts/)'
 
 [ -f "$ROOT/.claude/sync-paused" ] && { log "paused"; exit 0; }
@@ -39,10 +40,32 @@ if git diff --cached | grep -E -q '(ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]
   log "BLOCKED: possible secret in diff, nothing committed"
   exit 2
 fi
+# NDA client name in kuba-claude knowledge or memory (audit 15. 12. 2026): only the one line in
+# memory/projekty.md may name it; paths like prace/klient B/ stay allowed.
+if [ "$(basename "$(git rev-parse --show-toplevel)")" = "kuba-claude" ] && \
+   git diff --cached -U0 -- memory knowledge ':!memory/projekty.md' | grep '^+' | grep -v '^+++' \
+   | grep -i -E -q '(^|[^/a-z_-])klient B([^/a-z_-]|$)'; then
+  git reset -q
+  log "BLOCKED: NDA client name in memory/ or knowledge/ (write 'klient B'), nothing committed"
+  exit 2
+fi
 
 BRANCH="$(git rev-parse --abbrev-ref HEAD)"
 STAMP="$(date '+%Y-%m-%d-%H%M')"
 REPO_URL="$(git remote get-url origin | sed -E 's#\.git$##; s#^git@github.com:#https://github.com/#')"
+
+# Switch branch even when other sessions left files modified in the meantime: park them in a stash,
+# switch, and put them back (Kuba 15. 12. 2026: twice stuck on auto/ branches, client-klient B and kuba-claude).
+switch_back() {
+  if git switch -q "$1" 2>/dev/null; then return 0; fi
+  git stash push -q -u -m "autosync $STAMP: other sessions' edits" 2>/dev/null || return 1
+  if ! git switch -q "$1"; then git stash pop -q 2>/dev/null; return 1; fi
+  if ! git stash pop -q 2>/dev/null; then
+    git reset -q --hard  # never leave conflict markers in another session's files; its edits stay in the stash
+    WARN=" (WARN: other sessions' edits left in git stash, pop conflicted: git stash pop)"
+  fi
+  return 0
+}
 
 # Rule changes on main go through a PR
 if [ "$BRANCH" = "main" ] && git diff --cached --name-only | grep -E -q "$PROTECTED"; then
@@ -58,7 +81,11 @@ if [ "$BRANCH" = "main" ] && git diff --cached --name-only | grep -E -q "$PROTEC
   if [ -n "$URL" ] && ! git diff --name-only main "$TARGET" | grep -qE '(^|/)\.claude/settings[^/]*\.json$|(^|/)scripts/autosync\.sh$'; then
     gh pr merge "$URL" --squash --delete-branch >/dev/null 2>&1 && MERGED=1
   fi
-  git switch -q main || { log "FAILED: stuck on $TARGET, could not switch back to main (${URL:-no PR})"; exit 2; }
+  # Merged: move local main to the merged commit first, so its tree already matches and edits carry over.
+  if [ -n "$MERGED" ] && git fetch -q origin main 2>/dev/null && git merge-base --is-ancestor main origin/main 2>/dev/null; then
+    git update-ref refs/heads/main origin/main
+  fi
+  switch_back main || { log "FAILED: stuck on $TARGET, could not switch back to main (${URL:-no PR})"; exit 2; }
   if [ -n "$MERGED" ]; then git pull -q --rebase 2>/dev/null; log "rule changes merged: $URL"; exit 0; fi
   log "rule changes on $TARGET for review: ${URL:-$REPO_URL/compare/main...$TARGET}"
   exit 0
@@ -71,7 +98,7 @@ if ! git pull -q --rebase origin "$BRANCH" 2>/dev/null; then
   TARGET="auto/$STAMP-conflict"
   git switch -q -c "$TARGET" && git push -q -u origin "$TARGET" 2>/dev/null
   PUSHED=$?
-  git switch -q "$BRANCH"
+  switch_back "$BRANCH" || { log "FAILED: stuck on $TARGET, could not switch back to $BRANCH"; exit 2; }
   [ "$PUSHED" -ne 0 ] && { log "FAILED: conflict with remote, work only local on $TARGET"; exit 2; }
   log "FAILED: conflict with remote, work parked on $TARGET: $REPO_URL/compare/$BRANCH...$TARGET"
   exit 2

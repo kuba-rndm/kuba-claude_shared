@@ -8,7 +8,7 @@ aktualizovano: 2026-11-25
 ---
 # Ilustrace a motion: poučení z praxe
 
-Kresba objektů, ilustrace, animace a explainer video. Plné znění záznamů je ve Vault inboxu). Jistota je u každé položky.
+Kresba objektů, ilustrace, animace a explainer video. Plné znění záznamů je ve Vault inboxu (soukromý artefakt). Jistota je u každé položky.
 
 ## Obecné ilustrace generovat stejným enginem jako zakázkové
 - Obecné ilustrace do manuálu a modulů (typové objekty) nepsat ručně jako SVG, ale generovat stejným skriptem, který kreslí skutečné zakázky.

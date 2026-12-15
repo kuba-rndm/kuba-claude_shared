@@ -37,7 +37,7 @@ Kuba's bar for work is `standards/kvalita-prace.md`: pick explore or deliver by 
 | Unknown | `open-questions.md` | when found, removed when answered |
 | Rules for use | `DESIGN.md`, design system, manual | topic stage 3, after approval |
 | Reusable output: template, skill, workflow, app, print data | project folder or account, linked in `LINKS.md` | topic stage 4 |
-| General lesson | `knowledge/`, trap in `pasti.md`, no client data | topic stage 5 |
+| General lesson | `knowledge/`, trap in `knowledge/pasti/<obor>.md` (general ones in `pasti.md`), no client data | topic stage 5 |
 
 ## Adapting to the project
 A client project uses all homes. An own project starts with only `CLAUDE.md` and `LOG.md`; another document appears when its trigger in the table happens. "Client" below means whoever the thing is for: reader, listener, customer, family. Stages stay the same, only the output changes:
@@ -53,12 +53,12 @@ A client project uses all homes. An own project starts with only `CLAUDE.md` and
 Real-world work with law, safety or money (house, contracts) needs a professional; write who, do not decide it.
 
 ## Log
-`LOG.md` is how the next context window knows what this one knew. A client repo that is shared with the client keeps its log in `prace/<client>/LOG.md`, never in the shared repo. Each entry also gets one line in `osobni/`. A project without its own repo keeps its log in `osobni/` (own and side projects: games, photo book, website) or `prace/<client>/LOG.md` (a client without a repo); it moves into the repo once there is one. Template: `templates/project/LOG.md`. In `<workspace>` the path is never guessed: the project's `LOG.md` in its folder (template `templates/project/LOG.md`) prints it or creates the log from the template; run it at the first step of any session that changes the project.
+`LOG.md` is how the next context window knows what this one knew. Where it lives is never guessed: copy `templates/project/LOG.md` into the project folder as `LOG.md` when it is missing; run it at the first step of any session that changes the project. Location rules: `obory/system-a-sessions.md` (Logs).
 - **Read:** first thing in a session and after context was summarised. Trust the log and files over the summary; if they disagree, check the source and log the correction.
 - **Write immediately** after: a decision or rejection (with the reason), a correction from Kuba, a finding that changes the plan, something published or sent, a failure and its fix, a topic change. Do not wait for the end, the window can run out without warning.
 - **Entry:** context, Kuba's words when they matter, decision and who made it, why, what was rejected and why, what was done and verified, what follows. Skip empty fields. 3 to 8 lines. Reason unknown: write "neuvedeno", never invent one.
 - **Append only.** Newest on top, corrections are new entries. Only "Stav teď" is overwritten, at every write.
-- **Split:** the log holds everything that mattered, small decisions too. A lasting decision also gets a file in `docs/decisions/` and the log links it. Next steps live in Zápis (or in "Stav teď" when there is no Zápis). Over 300 lines: move the oldest to `docs/log/YYYY-MM.md`.
+- **Split:** the log holds everything that mattered, small decisions too. A lasting decision also gets a file in `docs/decisions/` and the log links it. Next steps live in Zápis (or in "Stav teď" when there is no Zápis). Over 300 lines: move the oldest to `log/YYYY-MM.md` next to the LOG (`docs/log/` at a repo root).
 - **Leave out:** chatter, step-by-step work, prices, personal data. Internal, never shared.
 - No folder for the project yet: ask once where, meanwhile put the entry in the reply.
 
@@ -114,7 +114,7 @@ A first meeting with a new client uses `workflows/kickoff.md` (prep, questionnai
 Max 5 short lines, the rest only on request: the one topic to push, owner, next step, deadline, what is blocked and by whom.
 
 ## End of session
-If the project has a status note in `memory/projekty/`, update its stage and next step (no internal client data). Update "Stav teď" and `LINKS.md`, name uncommitted changes, commit. Push by the rule in the project `CLAUDE.md`; unclear: ask.
+Update the project row in `memory/projekty.md` (notes in `memory/projekty/` hold background only; no internal client data). Update "Stav teď" and `LINKS.md`, name uncommitted changes, commit. Push by the rule in the project `CLAUDE.md`; unclear: ask.
 
 ## Gotchas
 - A heading like "na čem jsme se shodli" overstated notes that only recorded opinions. Use "závěry z poznámek" unless agreement is explicit.

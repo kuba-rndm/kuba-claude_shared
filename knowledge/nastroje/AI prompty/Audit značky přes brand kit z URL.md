@@ -24,4 +24,4 @@ Krea Ad Studio sestaví z URL webu brand kit (logo, barvy, písma, tón, cílovk
 Projdi web [URL] a sepiš z něj brand kit: logo (popis), barvy (hex), písma, tón hlasu ve 3 přívlastcích se dvěma příkladovými větami z webu, cílovou skupinu, 3 hlavní prodejní argumenty a seznam produktů. U každé položky uveď, kde na webu jsi ji našel, a označ, co jsi musel odhadnout. Na konci napiš 3 věci, které jsou na webu nejasné nebo si odporují.
 ```
 
-Původ: Vault inbox), záznam 10. 11. 2026 · Radar.
+Původ: Vault inbox (soukromý artefakt), záznam 10. 11. 2026 · Radar.

@@ -27,7 +27,7 @@ aktualizovano: 2026-11-28
 Značky: **nepoužíváme** (funkce, kterou Kuba nemá zapojenou), **používáme, jde lépe** (máme, ale jinak nebo slaběji), **limit** (omezení, které může rozbít to, co jsme postavili). Měřítko: `Cíl systému.md` (náhodná věta, dokumentace na pozadí, najdu cokoli, upozornění den předem).
 
 ## Projekty
-- **limit, ověřit:** nový Claude (chat a Cowork v jednom) uvádí v omezeních "Add from GitHub isn't supported". Nejasné, jestli se týká i project knowledge; náš řádek v `templates/instrukce-pro-chatove-projekty.md` stojí na připojeném repu. https://support.claude.com/en/articles/16761823
+- **limit, ověřit:** nový Claude (chat a Cowork v jednom) uvádí v omezeních "Add from GitHub isn't supported". Nejasné, jestli se týká i project knowledge; náš řádek v templates/_archiv/instrukce-pro-chatove-projekty.md (není v kopii) stojí na připojeném repu. https://support.claude.com/en/articles/16761823
 - **používáme, jde lépe:** GitHub v projektu se synchronizuje jen ručně ("Sync now"), bez historie commitů. Po větší změně repa kliknout Sync, jinak projekt čte staré CLAUDE.md. Repo se musí vejít do kontextu, vybírat jen potřebné složky. https://support.claude.com/en/articles/10167454-use-the-github-integration
 - **limit:** nad hranicí kontextu se projekt sám přepne do RAG (až 10x kapacita), Claude pak hledá úryvky a nemusí vidět celé CLAUDE.md. Malé jádro souborů drží projekt v kontextovém režimu. https://support.claude.com/en/articles/11473015-retrieval-augmented-generation-rag-for-projects
 - **nepoužíváme:** soubory z Google Drive jdou přidat do Files soukromého projektu (ne sdíleného). https://support.claude.com/en/articles/10166901-use-google-workspace-connectors

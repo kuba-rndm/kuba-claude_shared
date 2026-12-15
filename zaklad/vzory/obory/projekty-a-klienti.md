@@ -11,7 +11,7 @@ Entry page for brand projects, new clients and leads, meetings, project sources 
 - **Sources** follow `standards/podklady.md`: main text sources saved verbatim as dated snapshots in `podklady/`; interactive artifacts, Docs, Figma and binaries only linked. Kotlíky and AI research are inspiration, not truth.
 - **Meetings:** when a meeting comes up, even in passing, set up prep and the follow-up reminder (`obory/ukoly-kalendar-pripominky.md`); the session that gets the notes processes decisions, tasks, waiting-ons and the next step.
 - **State stays in sync:** the project's row in `memory/projekty.md` and the repo's `CLAUDE.md` (phase, next step, date) say the same.
-- **A questionnaire for a client saves answers online before its link exists for Kuba.** Answers go to a table automatically and continuously (each answered step saved, one row per respondent updated in place, no send button needed; Apps Script and a sheet, results view with a key), one test run end to end, test row deleted; a questionnaire that keeps answers only in the browser is not deliverable. Pilot (14. 12.) went out without it, klient C and klient B had it.
+- **A questionnaire for a client saves answers online before its link exists for Kuba.** Answers go to a table automatically and continuously (each answered step saved, one row per respondent updated in place, no send button needed; Apps Script and a sheet, results view with a key), one test run end to end, test row deleted; a questionnaire that keeps answers only in the browser is not deliverable.
 - **Approved stays locked.** What Kuba approved or praised is locked in briefs for critics; they fix inside it.
 
 ## Key documents
@@ -33,3 +33,4 @@ Entry page for brand projects, new clients and leads, meetings, project sources 
 | `standards/vystupy-ke-klientovi.md` | client deliverables | before delivery |
 | `memory/projekty.md` | registry of projects and repos | to find a project |
 | `workflows/git-root-router.md` | routing a dump from `<workspace>` | sessions opened at the root |
+| `workflows/dilna-napady.md`, `workflows/je-to-hodne-casu.md` | Kuba's own ideas and products (apps, side projects) | sparring an idea; before starting a product, the six questions go / park / stop |

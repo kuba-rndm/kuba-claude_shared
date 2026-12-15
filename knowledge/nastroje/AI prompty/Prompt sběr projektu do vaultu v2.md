@@ -35,4 +35,4 @@ Rules:
 At the end reply in Czech: entries by type, the 3 most valuable (one line each), what is risky (public links, ownership, open rules), what you could not reach and why.
 ```
 
-Původ: Vault inbox), záznam z 2026-11-25.
+Původ: Vault inbox (soukromý artefakt), záznam z 2026-11-25.

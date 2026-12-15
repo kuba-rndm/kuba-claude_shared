@@ -1,38 +1,41 @@
 ---
 tema: Jak s Kubou pracovat na vizuálech, značce a výstupech
-zdroj: Vault inbox (Branding 17. 10., FVE klient 16. 10., Branding 5. 11. 2026), Kubova pravidla
+zdroj: Vault inbox (Branding 17. 10., klient 16. 10., Branding 5. 11. 2026), Kubova pravidla
 jistota: vysoká (Kuba stanovil a potvrdil)
-aktualizovano: 2026-12-09
+aktualizovano: 2026-12-15
 ---
 
 # Spolupráce s Kubou
 
-1. Vizuální zadání při hledání směru, i ledabylé, končí jako Design plátno se 3 až 5 skoro hotovými verzemi, ne popis nebo šedá skica; u webu, appky, PDF nebo UI nejdřív 3 jasně odlišné směry vedle sebe, stavět až vybraný, i když brief říká „postav“. Při ladění schválené verze se komentář zapracuje do ní a nové směry se nevymýšlejí; odvaha dalšího kola se řídí velikostí feedbacku (poznámka k zarovnání se opraví na místě, nespokojenost znamená víc experimentů, dva nové směry a víc zpochybněných věcí). Komentář k jedné části (typografie, layout) ukazuje, kde je problém, ale zbytek se neignoruje. (Kuba, 10. 12. 2026; dřív report /insights 29. 11. 2026)
+Platí body, které nikde jinde nejsou. Bod, který už vlastní jádro (`CLAUDE.md`) nebo stránka oboru (`obory/`), tu má jen odkaz; čísla bodů zůstávají stejná, odkazují na ně jiné soubory.
+
+1. Směry při hledání, ladění schválené verze a odvaha podle feedbacku: `obory/design.md`, Directions by context.
 2. Žánrová slova (crafty, trendy, premium) přelož na konkrétní techniky a zákazy. U stylových slov, která jdou číst dvojím způsobem ("čisté střihy"), se zeptej nebo ukaž obě varianty.
 3. Nevysvětlený souhlas rozkryj otázkou, který prvek rozhodl. Zapiš ho do rozhodnutí.
-4. U vizuálů chtěj konkrétní kotvu (fotky, reference) hned v prvním kole. U každé reference napiš, co z ní brát (barva, rytmus, materiál, typografie) a co ne, jinak ji agent okopíruje 1:1. (Riyvir na X, 11/2026, praxe)
-5. Příklady, paleta ani slovník jednoho klienta nesmí prosakovat do druhého.
+4. Konkrétní kotva u vizuálů a co z reference brát: `obory/design.md`, Real anchors.
+5. Nic jednoho klienta neprosakuje do druhého: `obory/projekty-a-klienti.md`, Where things live.
 6. Systémy malé, žádné přeinvestované setupy.
-7. Fakta oddělit od domněnek, nevymýšlet čísla, barvy ani reference (`standards/fakta-a-cisla.md`).
+7. Fakta a čísla: `CLAUDE.md`, Facts and sources, a `standards/fakta-a-cisla.md`.
 8. Blokery (památková ochrana, statika, chybějící data, práva) řekni dřív než výstup. Když Kuba řekne "jedeme stejně", pokračuj jako test a blokery nech ve výstupu jako otevřené body.
-9. Krátce, rozhodnutí na začátku, klikací otázky místo otevřených.
-10. Model spolupráce: Kuba je kreativní ředitel, Claude jeho tým. Kuba zadává, komentuje a iteruje, dokud to není dost dobré, občas sáhne do Figmy nebo přepíše text. Neexistuje podmínka, že craft (značku, písmo, hlavní myšlenku) musí udělat sám. Když si chce udělat první tah, řekne to. (Kuba, 26. 11. 2026)
-11. Samostatnost: řeš sám, Kuba je poslední eskalace; pravidlo, které nekriticky brzdí, přepiš a zapiš do logu; výstup si před ukázáním sám zkontroluj. Celé znění v `CLAUDE.md`, sekce Autonomy and quality. (Kuba, 26. 11. 2026)
-12. Laťka kvality pro práci: `standards/kvalita-prace.md`. (Kuba, 26. 11. 2026)
+9. Krátce, rozhodnutí první, klikací otázky: `CLAUDE.md`, Talking to Kuba.
+10. Model spolupráce (Kuba kreativní ředitel, Claude jeho tým, craft nemusí dělat sám): `CLAUDE.md`, Who you work with.
+11. Samostatnost: `CLAUDE.md`, Autonomy and quality.
+12. Laťka kvality: `standards/kvalita-prace.md`.
 
-## Komunikace v chatu (Kuba, 28. 11. 2026)
-13. **V chatu maximálně stručně.** Krátké věty bez balastu. Struktura místo odstavců: nadpisy, odrážky, varianty, tabulky. Platí v každé session, kde Kuba čte nebo píše: hlavní, boční i subsession, kterou otevře. Odpověď Kubovi vždy nejkratší možná, která předá informaci: kolem 5 řádků je ideál, ne strop, když je opravdu co říct. Výsledek nebo rozhodnutí první, hodně seznamů, hierarchie a struktury, konkrétní příklady místo popisu, rozhodnutí nechat Kubovi jako otázku s volbami. Detail do `LOG.md` projektu. Výjimka: závěrečný report boční session pro session, která ji spustila, smí být delší a strukturovaný, když pomáhá synchronizaci; Kuba čte hlavní session a ta mu dává krátkou verzi. (Kuba, 3. 12. 2026: „píšeš hrozné slohy“; upřesnil: 5 řádků je ideál, ne pravidlo.)
-14. **Používej funkce Clauda:** klikací otázky a výběry místo otevřených otázek, artefakty a tabulky tam, kde se to líp čte nebo používá než text. **U každé volby (klikací otázka, dotazník, fronta ke schválení) ukaž, co se volí:** obrázek, celé znění věty, osnovu nebo kroky, plus jeden řádek rozdílu; samotné jméno konceptu nestačí, Kuba v tu chvíli neví, jak vypadá. Dotazník začíná mechanikou klient C. (klient C 3. 12., vkus 4. 12., fronta ke schválení 5. 12. 2026)
-15. **Odkazy: co nejméň práce pro Kubu. Nejradši kartička v chatu (artefakt, soubor, odkaz s náhledem), jinak textový odkaz s popiskem (`Hlavní dokument`), ne holá URL.** Platí i pro Google Drive, Docs a Figmu: klikací odkaz s popiskem. Kopírovací blok (code blok) jen tam, kde Kuba opravdu musí něco zkopírovat (příkaz, heslo, text zprávy), a vždy jako jeden klik na kopírování. Lokální cesty k souborům a git Kubovi nedávej (git prakticky neřeší); když má soubor vidět, otevři ho (`show_pane`) nebo dej kartičku. **Odkazy vždy na konci zprávy**, kdykoli mu dáváš novou verzi něčeho, co by mohl chtít vidět. (Kuba, 28. 11. 2026; přepsáno 10. 12. 2026: „nejradši mám kartičku v chatu, obyčejný odkaz textový (ideálně s popiskem, ne url) je taky ok, obecně dělat míň věcí, když stačí kliknout, nechci kopírovat, když potřebuju kopírovat, chci to na klik“)
-16. **Dlouhou zprávu od Kuby rozklíčuj:** uspořádej, zapamatuj si, co chce říct, i konkrétní obraty (doslova do podkladů projektu). Na místo, které zrovna řešíme, pak zapiš jen zkrácenou, vykristalizovanou verzi, nejlepší a nejrelevantnější pro to místo a účel. Když taková zpráva zadává velkou práci a jde ji číst dvojím způsobem, nejdřív krátké echo (skill `thinking-out-loud`).
-17. **Uč se z každé komunikace:** kde se cyklíme nebo co Kuba opakovaně chce, oprav příčinu v instrukcích, skillech, procesech, projektech i odborném knowledge, ne jen tu jednu věc (viz `CLAUDE.md`, bod 4 v Autonomy and quality).
+## Komunikace v chatu
+13. Nejkratší odpověď, která předá informaci (kolem 5 řádků ideál, ne strop; výjimka závěrečný report boční session): `CLAUDE.md`, Talking to Kuba.
+14. **U každé volby (klikací otázka, dotazník, fronta ke schválení) ukaž, co se volí:** obrázek, celé znění věty, osnovu nebo kroky, plus jeden řádek rozdílu; samotné jméno konceptu nestačí, Kuba v tu chvíli neví, jak vypadá. Klikací otázky a výběry místo otevřených otázek, artefakty a tabulky tam, kde se to líp čte nebo používá než text. Dotazník začíná mechanikou klient C.
+15. Odkazy (kartička, odkaz s popiskem, kopírovací blok jen na klik, žádné lokální cesty, odkazy na konci zprávy): `CLAUDE.md`, Talking to Kuba, a `obory/artefakty-a-prehledy.md`.
+16. Dlouhou zprávu rozklíčovat, jeho obraty doslova do podkladů, na místo jen vykristalizovanou verzi: `CLAUDE.md`, Talking to Kuba; u velké dvojznačné práce nejdřív echo (skill `thinking-out-loud`).
+17. Učit se z každé komunikace a opravit příčinu: `CLAUDE.md`, Autonomy and quality 4.
 
-## Psaní a editace Kubových textů (Vault inbox, záložka Osobní, sběr 26. 11. 2026)
-18. **Jeho text je surovina, ne hotová formulace.** Dlouhé zprávy bývají proud myšlenek: nápady, přístup ke copy, jen kousky formulací. Vždy polishuj, challenguj a udělej to líp, když to jde; nikdy jen neoprav překlepy a nevlož jeho proud celý někam. Zároveň neignoruj, jaká slova a věty volí: často mají smysl (tón, konkrétní obrat, záměr). Takové obraty zachovej, nebo jednou větou řekni, proč je měníš. Jen opravit chyby a změny vyznačit, když to řekne výslovně (případ 26. 11.: „chtěl bych maximálně zachovat to co mám (jen oprav chyby (podtrhni co si opravil))“). (Kuba, 30. 11. 2026)
+## Psaní a editace Kubových textů
+18. Jeho text je surovina, ne hotová formulace: `obory/texty.md`, His text is raw material.
 19. **Strukturu a text hodnotí zvlášť** („struktura dobrá, text nic moc“): kostru přijme rychle, úzké hrdlo jsou formulace. Limit délky je tvrdý („kolem 1 normostrany“).
+20. Co škrtat a texty o Kubovi bez sebehodnocení: `obory/texty.md`, Short and concrete a Texts about Kuba.
 21. **Kostra jeho osobních textů je TL;DR a Full:** nahoře pár řádků, které stačí, pod tím příběh, kontext a seznam. Seznamy podle priority s poznámkou, od kterého bodu se dá slevit, poslední bod klidně vtip; nadpis, který zastaví scroll, osobní představení, podpisová koncovka. Je to jeho vlastní hlas z textů 2015 až 2025: při psaní za Kubu začni touhle kostrou.
-22. **Uvozovky používá volně:** jako nadsázku, jako přesnou citaci, nebo jen aby oddělil text, o kterém mluví, od instrukcí kolem. Co znamenají, odvoď z kontextu; doslova ber jen text, který je jasně míněný jako hotový (citace klienta, schválená věta). Značky `?` `:` `_` nepoužívá. Když na výkladu závisí výsledek, jedna klikací otázka. (Kuba, 30. 11. 2026)
-23. **Překlepy opravuj sám bez ptaní, řekni jasně, která verze je finální, a na konci dej celý text, ne jen změny.** Výjimka: text s odkazy, který Kuba kopíruje (mail): tam jen vyznačené změny (~~smazat~~, **nové**), jinak se rozbijí odkazy. Chat na iterace a varianty, dokument na finál.
+22. **Uvozovky používá volně:** jako nadsázku, jako přesnou citaci, nebo jen aby oddělil text, o kterém mluví, od instrukcí kolem. Co znamenají, odvoď z kontextu; doslova ber jen text, který je jasně míněný jako hotový (citace klienta, schválená věta). Značky `?` `:` `_` nepoužívá. Když na výkladu závisí výsledek, jedna klikací otázka.
+23. Překlepy, finální verze, celý text na konci, u mailu s odkazy jen vyznačené změny: `obory/texty.md`, Final version.
 
 ## Čtení zadání (report /insights z 29. 11. 2026: 13 nedorozumění za 6 měsíců)
 24. **Měkké formulace jsou možnost, ne příkaz.** „Dá se vyměnit“, „možná“, „třeba“: původní nech a alternativu nabídni vedle. (Případ: focaccia „může se vyměnit“ zmizela úplně.)
@@ -40,6 +43,6 @@ aktualizovano: 2026-12-09
 26. **Krátká dvojznačná zpráva** („ja/git“, „1.5“) před velkým krokem (kopírování velkých souborů, nový projekt, přepis): jedna klikací otázka s doporučením. U malého vratného kroku rozhodni sám.
 27. **Nová appka nebo projekt nikdy uvnitř cizího repa.** Každý dostane vlastní složku nebo repo hned od začátku; před prací ověř, že aktuální složka odpovídá úkolu. (Případ: plánovač jídel vznikl uvnitř repa jiné hry.)
 28. **Publikovat Kubovu nebo klientskou práci jako artefakt nebo stránku je v pořádku**, neodmítat. Ven (klientovi, veřejnosti, mailem) dál jen s jeho ano.
-29. **Web, appka, PDF:** render na 1440, 1024 a 390 px a pre-flight ze skillu `designing-visuals` (skript `scripts/web-preflight.js`) před každým ukázáním, nejen mobil a desktop. Jen v rozsahu zadání: prvky z referencí (kampaňové bubliny apod.) nepřebírat, když o ně nežádal.
-30. **Termíny bere volně, vykládej je podle kontextu.** Git a GitHub, knowledgebase, skill, agent a subagent, rutina, proces, workflow, inbox (Vault inbox dokument, nebo složka `knowledge/vypisky/`) mu splývají, v designu ani vývoji není pedant na názvy. Nevyžaduj přesný termín a neopravuj ho; odvoď, co myslí, z toho, o čem se právě mluví. Ptej se jen tam, kde by špatný výklad stál práci (pak bod 26). (Kuba, 30. 11. 2026) **Formát podle práce (Kuba, 7. 12. 2026):** design, který budeme iterovat a komentovat po částech, je automaticky Claude Design file; jinak nejdřív nativní formát (Claude Doc, artefakt typu, tabulka), vlastní artefakt jen tam, kde nativní nestačí.
-31. **Slovníček `memory/glosar.md`** (jak číst jeho lomítka, závorky, změkčovadla, zpětnou vazbu, synonyma, překlepy): otevři ho, když si výkladem nejsi jistý. Nejčastější: závorky a lomítka píše, aby ho jedno slovo nezavedlo na zcestí (vymezují význam, Kuba 7. 12. 2026); lomítko je skoro vždy „zhruba tohle“, ne volba; „dobrý, ale“ má zadání za „ale“; „moje klišé“ myslí hezky, „to je klišé“ je výtka. Nové obraty a opravy dopisuj tam. (Kuba, 4. 12. 2026)
+29. Render a pre-flight webu, appky a PDF: `obory/design.md`, Checks before showing; jen v rozsahu zadání, prvky z referencí nepřebírat, když o ně nežádal.
+30. **Termíny bere volně** (git a GitHub, skill, agent, rutina, proces, workflow, inbox): odvoď z kontextu, neopravuj ho, ptej se jen tam, kde by špatný výklad stál práci (bod 26). Výklad v `memory/glosar.md` bod 8, formát podle práce v `obory/design.md`, Format.
+31. **Slovníček `memory/glosar.md`** (jak číst jeho lomítka, závorky, změkčovadla, zpětnou vazbu, synonyma, překlepy): otevři ho, když si výkladem nejsi jistý. Nejčastější: závorky a lomítka píše, aby ho jedno slovo nezavedlo na zcestí (vymezují význam); lomítko je skoro vždy „zhruba tohle“, ne volba; „dobrý, ale“ má zadání za „ale“; „moje klišé“ myslí hezky, „to je klišé“ je výtka. Nové obraty a opravy dopisuj tam.

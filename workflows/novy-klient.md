@@ -11,4 +11,3 @@ První schůzka s klientem (příprava, otázky, co zapsat): `kickoff.md`. Bez r
 5. Řádek do `memory/projekty.md`: do Projekty i do tabulky Repozitáře (s tím, kdo repo vidí). Když se bude sdílet s klientem, složka `prace/<klient>/` pro interní věci. Celý seznam míst: `workflows/zmena-struktury.md`.
 6. První commit: "Set up client repo". Push hned.
 
-Pozor (`standards/penize-v-projektech.md`): Kubovy ceny, sazby a hodiny patří jen do `prace/<klient>/docs/ceny.md`; ceníky klienta, schválený rozpočet a výkazy práce do klientského repa; smlouvy (i citlivé) do `prace/<klient>/smlouvy/` (ke každé zápis v `prace/<klient>/smlouvy/README.md`). Do klientského repa nepatří Kubovy ceny, smlouvy ani osobní údaje lidí. Hesla do žádného repa.

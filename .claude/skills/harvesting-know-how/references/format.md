@@ -23,17 +23,18 @@ Cíl v gitu: path from the map below, or "nevím"
 
 ## Example (from a real harvest)
 ```
-### 2026-10-18 · FVE klient · Komentář k odrážce není pokyn rozepsat ji [past]
+### 2026-10-18 · klient · Komentář k odrážce není pokyn rozepsat ji [past]
 Co: Na Kubův komentář k jedné odrážce Claude odrážku rozepsal do dlouhého principu. Kuba: „tys to jenom hloupě přepsal, za mě je tohle spíš něco, co si obecně zapsat a zapracovat k brandu“. Pravidlo: rozsah úpravy odpovídá místu v dokumentu; obecný princip do brand-context, v dokumentu jedna věta.
 Kontext: vlákno 12 komentářů v dokumentu pro klienta, 18. 10. 2026. Kuba opravy přijal.
 Jistota: vysoká
-Cíl v gitu: knowledge/pasti.md
+Cíl v gitu: knowledge/pasti/texty-nabidky-a-dokumenty.md
 ```
 
 ## Git target map (kuba-claude)
 | Path | What goes there |
 |---|---|
-| `knowledge/pasti.md` | [past]: one line "co se pokazilo → pravidlo (zdroj, datum)" |
+| `knowledge/pasti/<obor>.md` | [past] tied to a domain: one line "co se pokazilo → pravidlo (zdroj, datum)"; files: `vizual-a-znacka.md`, `texty-nabidky-a-dokumenty.md`, `cisla-skilly-a-sablony.md`, `system-a-nastroje.md` |
+| `knowledge/pasti.md` | [past] that fits no domain (general), same one-line format |
 | `knowledge/branding/<téma>.md` | brand, identity, claims, offers, motion, research |
 | `knowledge/claude-workflow/<téma>.md` | tools, environment limits, how Claude and git work |
 | `knowledge/napady.md` | [nápad] |

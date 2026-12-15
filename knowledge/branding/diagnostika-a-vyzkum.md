@@ -2,7 +2,7 @@
 tema: Levná diagnostika značky pro sólo praxi
 zdroj: Keller (brand inventory), Ehrenberg-Bass 2025 (úsudek marketérů o aktivech), Romaniuk, Guest a kol. 2006, Hennink a Kaiser 2022, NN/g; rešerše claude/06
 jistota: vysoká až střední
-aktualizovano: 2026-11-24
+aktualizovano: 2026-12-15
 ---
 
 # Diagnostika a výzkum
@@ -32,3 +32,8 @@ Category entry points (CEPs): situace a potřeby, kdy lidé na kategorii myslí.
 - Preference test jen se 2 až 3 variantami s viditelnými rozdíly a náhodným pořadím (NN/g).
 - [hypotéza, střední] Test líbivosti staré vs nové identity je zavádějící: nová skoro vždy prohraje na známosti.
 - AI heatmapy pozornosti jen jako hrubý odhad (validita deklarovaná prodejci, nízká).
+
+## Mapa průchodu zákazníka (před automatizací procesu klienta)
+- [praxe, střední] Než se u klienta něco automatizuje, nakreslit průchod zákazníka od zvažování po servis (v původním případě deset kroků) se sloupci: kde zákazníci odpadávají, co jde zjednodušit, kde může pomoct AI. Průchod se na konci vrací na začátek: spokojený zákazník servisu je nejlevnější další zakázka.
+- Sloupec AI je jen mapa možností. Automatizovat jeden krok (v případě tvorbu nabídky), zbytek domluvit po pilotu.
+- Pro klienta jediný dokument: otázky pod každou částí, odpovědi heslovitě přímo pod ně nebo do komentáře, termín doplnění. (klient, 10/2026: strukturu Kuba schválil, klient doplňoval, pilot začal krokem nabídky.)

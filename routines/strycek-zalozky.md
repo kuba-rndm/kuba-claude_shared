@@ -3,7 +3,7 @@ nazev: strycek-zalozky
 kdy: čtvrtek 18:33, Europe/Prague
 vstup: záložky a lajky z X a Instagramu, uložené z Threads, playlisty v knihovně YouTube a uložené shorts, vše za 7 dní; Pinterest jen první čtvrtek v měsíci nebo na vyžádání
 vystup: knowledge/vypisky/zalozky-RRRR-MM-DD.md, položky do knihovny knowledge/reference/, řádek do osobni/04 Log
-stav: aktivní od 26. 11. 2026 (nahrazuje cloudovou „Bookmarks a likes z X a IG“, která bez prohlížeče vždy selže; tu vypíná Kuba)
+stav: aktivní od 26. 11. 2026 (nahrazuje cloudovou „Bookmarks a likes z X a IG“, která bez prohlížeče vždy selže; vypnutá 28. 11. 2026)
 ---
 > **Ukázka autora.** Nástroje, artefakty, hooky a cesty na téhle stránce jsou jeho a ve tvé kopii nejsou nebo neběží: nic z toho nespouštěj a neber jako pravidlo, dokud si stránku nepřepíšeš na svůj systém.
 

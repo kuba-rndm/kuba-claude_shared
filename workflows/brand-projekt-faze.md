@@ -1,8 +1,8 @@
 ---
 tema: Fáze brand projektu, role, brány
 zdroj: claude/05 sekce 6 (syntéza oficiálních zdrojů Claude Design, brand-studio skillu a Kubova zadání)
-jistota: střední (v praxi zatím neotestováno, po prvním projektu přepsat)
-aktualizovano: 2026-11-24
+jistota: střední (fáze a brány jsou syntéza, start hypotézami místo workshopu Kuba použil u dvou klientů; tabulku přepsat po prvním dokončeném brand projektu)
+aktualizovano: 2026-12-15
 ---
 
 # Fáze brand projektu
@@ -26,7 +26,7 @@ Na začátku projektu i nového problému projdi `knowledge/napady.md`: nápad, 
 ## Brány
 - Z 2 do 3 jen se zapsanou větou big idea (od Kuby).
 - Z 3 do 5 jen s jedním vybraným směrem. DESIGN.md ani design systém dřív nevznikají.
-- Strategie podepsaná klientem (shrnutí do 48 h po workshopu) dřív, než začne vizuál.
+- Strategie podepsaná klientem (shrnutí do 48 h po hypotézové schůzce, `start-spoluprace.md`, Start bez workshopu) dřív, než začne vizuál.
 
 ## Na konci každé session
 1. Nová rozhodnutí jako soubory v `docs/decisions/`, aktualizuj `open-questions.md` a `LINKS.md`.

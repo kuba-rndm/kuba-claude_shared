@@ -2,12 +2,14 @@
 tema: Brief pro nezávislého kritika se třemi čtenáři
 zdroj: Vault inbox, sběr 24. 11. 2026
 jistota: střední
-aktualizovano: 2026-11-24
+aktualizovano: 2026-12-15
 ---
 
 # Brief pro nezávislého kritika se třemi čtenáři
 
 Branding, 3. 11. 2026, pravidlové slidy brand manuálu. Kuba chtěl stejnou smyčku na dalších 13 slidů. Viz workflows/kontrola-agenty.md a past "kritik vymýšlí taky".
+
+Kdy použít: brief pro Critic subagenta, jeden čerstvý na každý výstup a kolo (např. pravidlové slidy brand manuálu). Pevný návratový formát nutí k verdiktu, testu porozumění a nejvýš třem námitkám vázaným na kritérium. Postup Kuba schválil (chtěl stejnou smyčku na další slidy); zkušenost z jednoho projektu a dvou kol, kritéria jsou zobecněná.
 
 ```
 You are the Critic. You only read, never edit. You see the criteria, the existing rules, a screenshot and the metadata of the output. You do not see the Creator's reasoning.

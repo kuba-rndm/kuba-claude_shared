@@ -24,8 +24,7 @@ Před odesláním pitche noční běh: agent „nejlepší designér“ vezme ex
 - Mail píše Kuba sám a osobně (proč to trvalo, co ho bavilo, konkrétní pochvala práce klienta), Claude ho jen opravuje.
 - Jeden hlavní dokument (návrh spolupráce: jak chápu zadání, kudy bych šel, kolik to stojí, souhrn explorace) ve třech podobách podle účelu: PDF v příloze, Google doc ke komentářům, živá verze; k tomu prototyp a obsáhlejší pracovní dokument („spíš si ho pošli svému AI“).
 - Věta „Všechno je pracovní, ber to jako podklad k debatě“ a konkrétní návrh dalšího kroku s termínem.
-- Korektura mailu s odkazy: změny vyznačit v textu (~~smazat~~, **nové**), nepřepisovat celé, jinak se při kopírování rozbijí odkazy.
-- Před odesláním: odkazy na artefakty nasdílené (jinak je klient neotevře) a v žádném sdíleném dokumentu nejsou interní ceny.
+- Korektura mailu s odkazy: `../obory/texty.md`, Final version. Kontrola před odesláním (nasdílené odkazy, žádné interní ceny): `../standards/vystupy-ke-klientovi.md`.
 
 ## Živý pracovní dokument klienta [vysoká: Kuba zadal]
 Vedle dokumentu pro klienta jeden pracovní dokument, který se doplňuje, nepřepisuje: brand core (aktuální stav značky), roadmapa projektů v pořadí (bez cen) a na konci backlog nápadů, poznámek a vět z explorací, které se zatím nepoužily. Po každém kole zkontrolovat, že nové věci z chatu a z plátna v něm jsou. Zahozený směr nezmizí, přesune se do backlogu. Kuba: „nechceme přicházet o věci prostě“. V klientském repu tomu odpovídá `brand-context.md`, `docs/decisions/` a backlog.

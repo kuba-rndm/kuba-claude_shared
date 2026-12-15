@@ -9,7 +9,7 @@ aktualizovano: 2026-11-26
 
 Aktuální kostra smyčky (kola, ověřený stav, kdy skončit): `workflows/smycka-na-projektu.md` a prompt `templates/prompts/dlouha-smycka.md`. Tahle poznámka drží podrobné praktiky z nočních běhů.
 
-Zobecněná kostra promptu pro dlouhý běh bez dozoru (přes noc), kde agent staví větší výstup a sám si ho nechává oponovat. Klientská specifika jsou vynechaná, plné znění je ve Vault inboxu) (záznam 9. 11. 2026, Brand manual 1.2, noční běh).
+Zobecněná kostra promptu pro dlouhý běh bez dozoru (přes noc), kde agent staví větší výstup a sám si ho nechává oponovat. Klientská specifika jsou vynechaná, plné znění je ve Vault inboxu (soukromý artefakt) (záznam 9. 11. 2026, Brand manual 1.2, noční běh).
 
 ## Kostra
 1. **Role a režim:** jeden agent jako tým (stratég, art director, copy) a zároveň orchestrátor panelu kritiků. Běží bez autora, na nic se neptá: rozhodne a každé rozhodnutí zaloguje (co, proč, alternativa). Výjimka: žádné nevratné kroky (mazání cizí práce, přepis starších verzí).

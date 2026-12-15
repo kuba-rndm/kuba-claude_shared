@@ -72,11 +72,11 @@ Run the three test inputs as if you had never seen this conversation (ideally a 
 
 Report a short pass/fail table. Fix, rerun the failed case, stop when all three pass. Then show Kuba one real output, not the skill text. He judges results, not instructions.
 
-## Step 6: Package and hand over
+## Step 6: Install and hand over
 
-- Folder name must equal the `name` field. Zip the folder (the folder itself at the zip root).
+- Folder name must equal the `name` field. The skill lives in `.claude/skills/<name>/`; install it with `ln -s .claude/skills/<name> ~/.claude/skills/<name>` and add its row to `.claude/skills/README.md`. No zip, nothing uploaded to claude.ai.
 - Run the em dash check and the frontmatter check (name format, description length).
-- Tell him in 3 lines: what it does, how it triggers, how to install (Customize > Skills > + > Create skill > Upload a skill, code execution on). Enabled skills sync to Claude Code on the same account.
+- Tell him in 3 lines: what it does, how it triggers, and that it is installed (symlink in place).
 
 ## Improving an existing skill
 

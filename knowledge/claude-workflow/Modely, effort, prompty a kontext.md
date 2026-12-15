@@ -5,7 +5,7 @@ zdroj: Anthropic docs (Effort, Prompting best practices), Anthropic Engineering 
 jistota: u každého tvrzení
 datum: 2026-10-20
 stav: platí do další verze modelů, ověřovat
-aktualizovano: 2026-12-08
+aktualizovano: 2026-12-15
 ---
 # Modely, effort, prompty a kontext pro branding a design
 
@@ -80,6 +80,7 @@ Měřeno skriptem `scripts/spotreba.py` (přepisy v `~/.claude/projects`) (váž
 - [důkaz] **Session přes několik dní** (hlavní pracovní, osobní projekt, klient B) nesou celou historii do každého dalšího úkolu. Nový úkol v nové session začíná na pevném základu asi 85 tisíc (nástroje, MCP, paměť, skilly, systémový prompt).
 - [důkaz] **Týden po změně (2. až 8. 12. proti 25. 11. až 1. 12. 2026):** denní rytmus s čerstvými bočními session a hlídač kontextu od 350k snížily průměrný kontext kroku hlavních session z 409k na 308k a podíl ceny z kroků nad 350k z 63 % na 38 %. Celková spotřeba přesto stoupla (69 → 88 M vážených za den), protože session bylo 128 místo 52 (víc práce, Fable běhy). Auto-compact 1M nechat, hlídač nechat jen jako připomínku logu. Měřeno `spotreba.py` a ad hoc skriptem po týdnech.
 - [důkaz] **Subagenti** nejsou zadarmo, ale levnější než totéž v hlavní session: u hry 47 %, u osobní projekt 38 % spotřeby session, protože každý začíná na malém kontextu.
+- [praxe] **Recenzní subagent nad deckem** (PNG slidů, data, povinné otázky, tabulka nálezů) stál 1 až 2 minuty a asi 110 tisíc tokenů; panel tří až čtyř rolí tedy 330 až 440 tisíc. Proto kontrola jednou na verzi, ne na draft (`workflows/kontrola-agenty.md`). Čtvrtá role (behaviorální psycholog) se ze dvou třetin kryla se zákazníkem, sloučit. (jeden případ, 5. 11. 2026)
 - [důkaz] Plánované úlohy na Macu (správce, ranní přehled, připomínky) dohromady pod 5 %. Cloudové rutiny (dashboard rozvoje, inbox) tímhle měřením nejsou vidět.
 - [důkaz] I malé vedlejší úkoly (mail kolega klienta, srovnání manuálu) četly průměrně přes 200 tisíc na krok: vedlejší session založené jako `fork` dědí celou rozjetou konverzaci. Čerstvá session s briefem začíná kolem 100 tisíc.
 - [praxe] Co pomáhá: jeden úkol = jedna session (vedlejší session na úkol, hlavní jen řídí), velké čtení a rešerše do subagenta, hotový úkol uzavřít a další začít čistě, u dlouhé práce stav v `LOG.md` a nová session místo pokračování ve staré. Komentáře posílat hromadně v jedné zprávě, ne po jednom.

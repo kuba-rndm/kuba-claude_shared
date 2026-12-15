@@ -24,7 +24,7 @@ Soubor „kdo jsi“ pro jeho agenta BoB (lokální cluster, ovládá ho z Teleg
 - `[hypotéza]` Krátký soubor hodnot může pomoct u rozhodnutí, která pravidla nepokrývají (taste calls, kdy porušit pravidlo). Ověřit po pár týdnech na signálech.
 
 ## Z posledních postů (výběr)
-- **Agent org a lokální AI:** kód „spec s Fable, většinu kódu lokální model, iterace lokálně“ (11. 8.); 400 tis. fotek z 6 disků roztříděno za 45 minut, prompt si bot napsal sám jako znovupoužitelný skill (25. 8.; srovnej `Třídění fotek přes Claude Code (LGA, 2026-11).md`); BoB navrhl a vymodeloval krabici pro sebe podle designů, které se Jardovi líbily (4. 9.).
+- **Agent org a lokální AI:** kód „spec s Fable, většinu kódu lokální model, iterace lokálně“ (11. 8.); 400 tis. fotek z 6 disků roztříděno za 45 minut, prompt si bot napsal sám jako znovupoužitelný skill (25. 8.; srovnej `../nastroje/Třídění fotek přes Claude Code (LGA, 2026-11).md`); BoB navrhl a vymodeloval krabici pro sebe podle designů, které se Jardovi líbily (4. 9.).
 - **Tempo:** tři releasy za tři dny a „rychlejší kadence neznamená horší kvalitu, spíš naopak“ (23. 10.).
 - **Optimismus a budoucnost:** „2027 is going to be crazy“ (RSI, nové architektury, roboti; 5. 12.); „Local models are the future“ (20. 9.); humanoid Jarmil sbírá vejce na chalupě a vypráví slepicím pohádky (2025), teď teleoperace (21. 11.).
 - **Lidskost a humor:** kostým „introvert friendly“ (26. 10., 107 tis. zhlédnutí); místo úklidu kuchyně čistí trénovací data pro robota (27. 9.); „Beyond grateful … barbecue with my family“ (2024).

@@ -31,7 +31,7 @@ Podle `standards/kvalita-prace.md` a `memory/kalibrace.md`:
 ## Kdy smyčka končí
 - **Hotovo:** splněná laťka a ověřená posledním auditem, ne jen tvrzení.
 - **Plató:** skóre se dvě kola nehne o víc než 0,5. Další kola by jen leštila, takže konec a zapsat, co by pohnulo.
-- **Dva pokusy:** stejná námitka nebo stejný krok neprojde dvakrát. Nezkoušet potřetí, zapsat jako otázku pro Kubu s doporučením.
+- **Dva pokusy:** `CLAUDE.md`, Autonomy and quality 6; ve smyčce to platí i pro stejnou námitku kritika, zapsat jako otázku pro Kubu s doporučením.
 - **Rozpočet:** strop kol (výchozí 6 v režimu Doladit, 3 v režimu Střílet) nebo čas. Před stropem uklidit a zapsat, kde pokračovat.
 - **Blokace:** chybí podklad, přístup nebo rozhodnutí, které je Kubovo. Zapsat a pokračovat na jiné větvi, pokud nějaká je.
 
