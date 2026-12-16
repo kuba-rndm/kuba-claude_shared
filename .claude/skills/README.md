@@ -20,6 +20,7 @@ Kubovy vlastní skilly. Master je tohle repo; Claude Code je načítá přes sym
 | harvesting-know-how | sběr know-how z projektu, konverzace a artefaktů do gitu nebo Vault inboxu |
 | nano-banana-prompting | prompty pro obraz, prop sheety v `nano-banana-prompting/references/prop-sheet.md` |
 | ai-video-prompting | prompty pro video, reference pro Kling a Seedance |
+| making-presentations | jakákoli prezentace: čtenář a argument, osnova s rozhodnutím na slide, srovnatelné koncepty, test škrtů, layouty, skript `kontrola-slidu.py` na hygienu, laťka vkusu (hodnocení čerstvým agentem), protokol kol komentářů, pipeline Slides a export; podklady `knowledge/remeslo/prezentace-podklady.md` |
 | building-offer-decks | nabídka nebo návrh jako HTML deck z potvrzených čísel: stálé a strukturované slidy, sloty, kontrola náhledu, čerství recenzenti |
 | drawing-isometric-illustrations | izometrie budov a objektů ze scény (JSON → SVG), stěny hlídá geom3d, charakter domu z fotek |
 | looking-up-cadastre | půdorys budovy z RÚIAN, vlastník, památková ochrana; veřejné registry ČÚZK |

@@ -2,7 +2,7 @@
 
 Tohle je moje pískoviště. Je v něm něco postaveného a nějaké nářadí: jak pracuju s Claudem jako designér a stratég na volné noze (značky, identita, komunikace). Postav si vlastní pískoviště na svojí zahradě. Okoukávej moje stavby, půjč si lopatky a hračky, které se ti hodí, a vlastní stavěj, bourej a přestavuj, jak chceš. Kdykoli se můžeš podívat, co jsem zrovna postavil a jaké mám nové hračky. A neboj, mně nic neukradneš ani nerozbiješ: co si vezmeš, je jen tvoje.
 
-**Co v něm je:** 23 skillů, 123 poznámek know-how (branding, řemeslo, práce s Claudem, zakázky), 19 postupů a 4 rutiny, které systém udržují. Přehled je i na https://git.kubanovak.cz (najeď na položky).
+**Co v něm je:** 24 skillů, 124 poznámek know-how (branding, řemeslo, práce s Claudem, zakázky), 19 postupů a 4 rutiny, které systém udržují. Přehled je i na https://git.kubanovak.cz (najeď na položky).
 
 **Jak začít (nemusíš nic klonovat):**
 1. **Dej svému Claudovi odkaz.** Zkopíruj text z https://git.kubanovak.cz a vlož ho do Coworku nebo Claude Code (nebo mu rovnou napiš „Projdi se mnou onboarding podle https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/PRO-CLAUDA.md“). Text vede na `PRO-CLAUDA.md`, rozcestník s přímými odkazy na každý soubor: Claude s přístupem na web si repo přečte sám (samotný odkaz na repo nestačí, GitHub složky automatickému čtení nepustí).

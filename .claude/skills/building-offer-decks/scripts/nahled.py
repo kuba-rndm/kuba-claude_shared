@@ -61,7 +61,7 @@ def check(name, s, rules):
 async def shots(pages, out, w, h):
     from playwright.async_api import async_playwright
     async with async_playwright() as p:
-        b = await p.chromium.launch()
+        b = await p.chromium.launch(headless=True, args=["--use-mock-keychain", "--password-store=basic"])  # never the keychain, never a visible window
         pg = await b.new_page(viewport={"width": w, "height": h})
         for name, path in pages:
             await pg.goto("file://" + path)

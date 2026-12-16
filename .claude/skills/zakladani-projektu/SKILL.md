@@ -80,7 +80,7 @@ Co chybí a nejde zjistit hned, zapiš jako XY a na seznam k ověření.
 ### 5 Rozsah a hranice
 - Rozděl práci do fází a kroků. U každého uveď výstup a (u klienta) rozsah hodin tak, aby součet sedl.
 - Napiš, co je v rozsahu a co ne. Nová věc mimo rozsah je změna rozsahu, ne tichý nárůst.
-- U pilotů a dlouhodobého směru (např. automatizace) odděl, co je v rozsahu, od směru. Pilot je brána: kritéria ověření a model další spolupráce se dohodnou před jeho spuštěním.
+- U pilotů a dlouhodobého směru (např. automatizace) odděl, co je v rozsahu, od směru. kavárna je brána: kritéria ověření a model další spolupráce se dohodnou před jeho spuštěním.
 - Vlastní projekt a osobní téma: místo cen odhadni čas a milníky a pojmenuj, co se může odložit.
 - Výzkum: místo hodin napiš otázky, zdroje a kritéria, kdy je hotovo.
 

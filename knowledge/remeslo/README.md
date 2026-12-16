@@ -38,6 +38,7 @@ aktualizovano: 2026-12-10
 | `svycarsky-grid-fotokniha.md` | švýcarský styl a modulární mřížka u fotoknihy: okraje, závěsné linky, měřítko, párování a sekvence fotek, co dělá layout monotónní |
 | `socialni-site.md` | formáty Instagramu (4:5, 3:4, profilová mřížka 3:4), karusely, bezpečné zóny Reels a Stories, LinkedIn, Threads, X, písmo na telefonu, šablonový systém značky, přístupnost, kontrola před publikací |
 | `minimalisticka-infografika.md` | minimalistická infografika a micrographics na tiskovině: odpočty a sbírání (Isotype), měřidla a stupnice, datové panely, 10 referencí (NASA manuál, Aicher, Tufte, Braun, SBB, OP-1…), principy a minimum velikostí v tisku |
+| `prezentace-podklady.md` | prezentace a decky: opakované Kubovy opravy s počty výskytů, struktury, které fungovaly, rozpory mezi pravidly; zdroj pro skill `making-presentations` |
 
 Související jinde: `../branding/Ilustrace a motion, poučení z praxe.md`, `../branding/motion-explainer.md`, `../branding/naive-design.md`, `../nastroje/Motion/Remotion skills.md`, skilly `designing-visuals`, `nano-banana-prompting`, `ai-video-prompting`.
 

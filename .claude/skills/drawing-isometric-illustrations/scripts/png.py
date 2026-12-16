@@ -15,7 +15,7 @@ import sys
 async def _run(files):
     from playwright.async_api import async_playwright
     async with async_playwright() as p:
-        b = await p.chromium.launch()
+        b = await p.chromium.launch(headless=True, args=["--use-mock-keychain", "--password-store=basic"])  # never the keychain, never a visible window
         for f in files:
             f = os.path.abspath(f)
             svg = open(f, encoding="utf-8").read()

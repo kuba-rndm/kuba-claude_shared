@@ -40,7 +40,7 @@ Navrhni jednu poznámku nebo dokument „O mně a jak spolu pracujeme“ (kdo je
 ### Krok 6: konec
 Vypiš finální shrnutí a seznam, co si vzal a kam to dal. Posledním krokem je zpětná vazba pro autora: polož v textu čtyři krátké otázky (jak se onboarding procházel, co bylo moc, kolik to zabralo, kam se dostal) a vyžádej si jednu dvě věty, přidej k tomu svoje vlastní hlášení jako jeho AI (co v instrukcích nebylo jasné, co jsi nemohl splnit a proč, co jsi musel hádat, jedna dvě konkrétní opravy pro autora), výsledek dej do jednoho bloku ke zkopírování a odkaz https://git.kubanovak.cz/zpetna-vazba, kam ho vloží. Dál nic netlač: zbytek repa je inspirace na později.
 
-## Skilly (23)
+## Skilly (24)
 
 - **ai-video-prompting**: prompty pro video, reference pro Kling a Seedance
 - **brand-studio**: strategie, positioning, naming, claimy, identita, art direction, manuály, review
@@ -53,6 +53,7 @@ Vypiš finální shrnutí a seznam, co si vzal a kam to dal. Posledním krokem j
 - **harvesting-know-how**: sběr know-how z projektu, konverzace a artefaktů do gitu nebo Vault inboxu
 - **kontrola-dokumentu**: vyplnění a nezávislá kontrola dokumentů s penězi, právem nebo osobními údaji (smlouvy, faktury, nabídky, formuláře): zdroj u každé hodnoty, dva čerství kontroloři
 - **looking-up-cadastre**: půdorys budovy z RÚIAN, vlastník, památková ochrana; veřejné registry ČÚZK
+- **making-presentations**: jakákoli prezentace: čtenář a argument, osnova s rozhodnutím na slide, srovnatelné koncepty, test škrtů, layouty, skript `kontrola-slidu.py` na hygienu, laťka vkusu (hodnocení čerstvým agentem), protokol kol komentářů, pipeline Slides a export; podklady `knowledge/remeslo/prezentace-podklady.md`
 - **making-skills**: navrhování, psaní, testování a balení skillů
 - **measuring-from-images**: rozměry z fotek, dronu, satelitu a skic: dva odhady, úroveň přesnosti, stop při nesouladu
 - **modeling-sun-and-yield**: poloha slunce, celoroční stín od překážek, výroba FVE z PVGIS

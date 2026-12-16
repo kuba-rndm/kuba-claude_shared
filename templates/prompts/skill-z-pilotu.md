@@ -16,7 +16,7 @@ Kdy použít: z jedné odpilotované zakázky se staví obecný skill. Klíč je
 
 Build a Claude skill that turns <vstupy> into <výstupy>. Use the making-skills skill to build it.
 
-The skill must be generic: it works for any <objekt> from whatever inputs the user uploads. <Pilot> is only the source of the lessons below and of the reference artifacts. Do not ask for the pilot inputs and do not make the build depend on them. In this conversation we build the skill, we do not process a specific case.
+The skill must be generic: it works for any <objekt> from whatever inputs the user uploads. <kavárna> is only the source of the lessons below and of the reference artifacts. Do not ask for the pilot inputs and do not make the build depend on them. In this conversation we build the skill, we do not process a specific case.
 
 Language: talk to me in Czech and write all outputs in Czech. This prompt is in English only for precision.
 

@@ -46,5 +46,5 @@ Zdroje: [paths read]
 [the six sections returned]
 ```
 
-## Pilot (10. 12. 2026, skritek /novy/)
+## kavárna (10. 12. 2026, skritek /novy/)
 The brief found the precise rules verbatim (title left of the radius, cut-outs without background, one picture once per page), the approved decisions and the open question that mattered most: whether the task was tuning the approved version or a new direction. Long project logs and the signals file were searched with grep; that is fine.

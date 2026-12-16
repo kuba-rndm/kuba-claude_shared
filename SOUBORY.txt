@@ -112,6 +112,7 @@ https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/re
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/remeslo/motion.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/remeslo/obalove-materialy.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/remeslo/pomery-a-hierarchie.md
+https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/remeslo/prezentace-podklady.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/remeslo/smery/README.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/remeslo/smery/drevoryt-digitalni.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/remeslo/smery/geometricky-bauhaus.md
@@ -189,6 +190,7 @@ https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/routines/rad
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/routines/strycek-zalozky.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/routines/vecerni-spravce.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/scripts/autosync.sh
+https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/scripts/headless.sh
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/scripts/kontext-start.sh
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/scripts/kontrola-odkazu.py
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/scripts/odkazy-vyjimky.txt

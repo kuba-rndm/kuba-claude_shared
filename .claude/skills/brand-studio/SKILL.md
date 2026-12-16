@@ -114,7 +114,7 @@ The bar for any structured output, big or small:
 - **Agree the structure first.** For anything longer than a page, send the outline as a checklist and let him edit it before writing.
 - **One idea per page or slide.** The headline states the rule or the claim, not the topic ("An egg beats our protein bar.", not "Better Scale"). Body: at most three short blocks. Everything else goes to notes.
 - **Hierarchy you can see.** Bold display headline, one regular supporting line, small body, clear columns and a footer. Scale jumps, not many styles.
-- **Notes carry the rest.** Sources, [verify] items, decisions with dates, internal examples (competitor names) live in speaker notes or a footer, never in the main text.
+- **Notes carry the rest, and they are public.** Sources and decisions with dates go to speaker notes or a footer, never the main text. Notes of a shared deck travel with it: [verify] items, doubts, internal examples (competitor names) and anything for Kuba stay outside the deck (`standards/vystupy-ke-klientovi.md`). Decks: skill `making-presentations`.
 - **One home per rule.** If the same rule or never list appears in two places, merge it. Audit for duplicates after every restructure.
 - **Uniqueness audit.** Before handing over, mark each section: unique to this brand, or there because manuals usually have it. Cut or shrink the second kind (generic values posters, empty "applications" placeholders). Add what only this brand has.
 - **Name the big idea.** A manual or system without a stated creative umbrella reads as a list. State it early, then let the proofs and benefits hang off it.

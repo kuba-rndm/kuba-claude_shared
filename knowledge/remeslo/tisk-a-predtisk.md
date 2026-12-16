@@ -1,5 +1,5 @@
 ---
-aktualizovano: 2026-12-10
+aktualizovano: 2026-12-15
 ---
 
 # Tisková data a předtisková příprava
@@ -138,7 +138,9 @@ Obecné pravidlo [specifikace tiskáren, shoda zdrojů]: každé zušlechtění 
 - [ ] Zušlechtění: každé jako samostatná vektorová maska ve 100 %, pojmenovaná, na přetisk, ve stejné poloze; odstupy od ořezu a minima podle §6; masky se nepřekrývají.
 - [ ] Výsek, big, perforace podle šablony tiskárny, netisknou se.
 - [ ] Brožura: násobek 4 stran, jednotlivé stránky v pořadí, rezerva na posun.
-- [ ] PDF/X-4 (nebo X-1a, když to tiskárna chce), výstupní profil vložený; ořezové značky podle tiskárny, mimo spadávku.
+- [ ] PDF/X-4 (nebo X-1a, když to tiskárna chce), výstupní profil vložený; ořezové značky podle tiskárny, mimo spadávku. Ověřit v souboru, ne podle nastavení: `GTS_PDFXVersion` v Info a `OutputIntents` v katalogu (PyMuPDF `xref_get_key(pdf_catalog(), "OutputIntents")`).
+- [ ] Číslovaná tiskovina (unikátní ruby): kromě líce a rubů zvlášť i jeden soubor pro oboustranný tisk (líc, rub 1, líc, rub 2 …); stránky ověřit z textu PDF před převodem do křivek.
+- [ ] Spad ověřit renderem (pruh mezi TrimBoxem a BleedBoxem plně pokrytý na všech hranách), ne jen podle boxů.
 - [ ] Texty vytažené z PDF a zkontrolované: překlepy, telefony a čísla číslici po číslici, ceny, data.
 - [ ] Náhled ořezaný podle TrimBoxu (200 dpi), líc i rub; nezávislá kontrola čerstvým subagentem.
 - [ ] Nátisk nebo zkušební výtisk u barevně kritických zakázek objednaný; do předávky napsat, co se má převést a co ne.
@@ -148,6 +150,12 @@ Obecné pravidlo [specifikace tiskáren, shoda zdrojů]: každé zušlechtění 
 - [praxe] **PDF boxy:** MediaBox = BleedBox = formát se spadávkou, TrimBox = přesný čistý formát vycentrovaný. Chromium zaokrouhluje stránku na celé body, proto TrimBox dopočítat a vycentrovat (PyMuPDF `set_trimbox`, `set_bleedbox`).
 - [praxe] Písma statická TTF s latin-ext, ověřit `pdffonts`.
 - [praxe] Okraje kontrolovat v kódu při každém buildu (vzdálenost prvků od ořezu a od sebe), ne jen okem.
+- [praxe] **Kubův preset jako specifikace:** jeho Illustrator joboptions „Tisk univerzal X-4_2026“ (PDF/X-4, PDF 1.6, Coated FOGRA39, obrázky 300 ppi bikubicky nad 450 ppi, ořezové a spadové značky 0,25 pt, info o stránce) a „Tisk univerzal X1-a“ jsou v `~/Library/Application Support/Adobe/Adobe PDF/Settings/`. Bez šablony tiskárny exportovat podle X-4 presetu, X-1a jen jako zálohu.
+- [praxe] **Písma do křivek:** Ghostscript `-dNoOutputFonts` (ověřit `pdffonts` = žádné písmo). Pozor: na PDF 1.3 dělá z některých glyfů bitmapové masky 720 ppi; X-1a proto stavět z už převedeného X-4 souboru. Ghostscript na PDF 1.3 zahodí TrimBox a BleedBox: vrátit je PyMuPDF po převodu.
+- [praxe] **Malý text a černá po převodu:** převod z RGB udělá z tmavého textu sytou čtyřbarvu a ze šedé směs CMYK; ve streamu přepsat na čistou K (a šedé popisky na K tón) a 100 % K text a linky nastavit na přetisk (ExtGState `/op true /OPM 1`), ostatní barvy výslovně bez přetisku.
+- [praxe] **Stránka se značkami vypadá jako špatný formát:** 210 × 99 se značkami a okrajem má MediaBox 230 × 119; správně je to, když TrimBox = čistý formát. Do předávky napsat formát a spad slovy.
+- [praxe] **Výsek samolepky bez Illustratoru:** vektorové PDF jde napsat ručně (Python): výplň v DeviceCMYK, výsek jako `/Separation /CutContour` s alternativou 100 M, linka 0,25 pt, ExtGState přetisk; ověřit Ghostscriptem `-sDEVICE=tiffsep` (vznikne samostatný plát CutContour). Vzor `build_samolepka.py` v témže klientském repu.
+- [praxe] **Kontrola nezávislým agentem** (Sonnet, jen čte) našla shodu na všech bodech; pro obrovské soubory (duplex 300 str.) stačí kontrola skriptem plus render vybraných stran.
 - [praxe] Figma neumí CMYK, přímé barvy ani PDF/X: z Figmy jen podklad, finální tisková data přes InDesign nebo Illustrator, nebo dodat jako RGB s domluvou s tiskárnou. Zušlechtění exportovat jako samostatné stránky s maskou ve 100 % černé.
 
 ## Neověřeno a otevřené

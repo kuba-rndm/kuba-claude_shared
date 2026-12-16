@@ -2,6 +2,11 @@
 
 Každý pátek nový export z originálu. Nejnovější nahoře.
 
+## 2026-12-16
+
+- **upravené (16):** `.claude/skills/README.md`, `.claude/skills/brand-studio/SKILL.md`, `.claude/skills/brief-z-podkladu/SKILL.md`, `.claude/skills/building-offer-decks/scripts/nahled.py`, `.claude/skills/drawing-isometric-illustrations/scripts/png.py`, `.claude/skills/zakladani-projektu/SKILL.md`, `LEHKA-CESTA.md`, `PRO-CLAUDA.md`, `README.md`, `SOUBORY.txt`, `knowledge/remeslo/README.md`, `knowledge/remeslo/tisk-a-predtisk.md` a dalších 4
+- **nové (32):** `.claude/skills/making-presentations/SKILL.md`, `.claude/skills/making-presentations/references/layouts.md`, `.claude/skills/making-presentations/references/narrative.md`, `.claude/skills/making-presentations/references/pipeline.md`, `.claude/skills/making-presentations/references/quality.md`, `.claude/skills/making-presentations/scripts/fixtures/img/foto-1.svg`, `.claude/skills/making-presentations/scripts/fixtures/img/foto-2.svg`, `.claude/skills/making-presentations/scripts/fixtures/img/jiny.svg`, `.claude/skills/making-presentations/scripts/fixtures/render/cisty.html`, `.claude/skills/making-presentations/scripts/fixtures/render/deformace.html`, `.claude/skills/making-presentations/scripts/fixtures/render/mimo.html`, `.claude/skills/making-presentations/scripts/fixtures/render/mrizka-nadpisy.html` a dalších 20
+
 ## 2026-12-15
 
 Úklid po auditu celého systému (15. 12.): méně duplicit, jasnější pravidla, spolehlivější rutiny.
@@ -9,9 +14,9 @@ Každý pátek nový export z originálu. Nejnovější nahoře.
 - **Pravidla na jednom místě.** `standards/spoluprace-s-kubou.md` drží jen body, které nemá jiná stránka; ostatní jsou jednořádkové odkazy na vlastníka (jádro, `obory/`). Stejně se sjednotilo pravidlo o penězích v projektech (`standards/penize-v-projektech.md`), umístění LOGů (`obory/system-a-sessions.md`, Logs) a datová cesta artefaktů.
 - **Pravidla bez příběhů.** Data a historky incidentů se z pravidel přesunuly do signálů (`memory/kalibrace-signaly.md`); pravidlo je jedna věta s důvodem.
 - **Předávání session.** Velká konverzace se předává jen čerstvou session s briefem, nikdy forkem.
-- **Skilly.** Jedna politika: skilly se čtou z repa přes symlink v `~/.claude/skills`, nic se nenahrává na claude.ai (`.claude/skills/README.md`, skill `making-skills` krok 6).
-- **Hooky.** Globální SessionEnd autosync pro všechna repa ve složce s gity; `templates/git-root/` zúžený na to, co patří do kořene.
-- **Kontrola rozcestníku** (`scripts/check-registry.sh`) hlásí denní rutiny, které přes 2 dny nezapsaly lístek, rozbité řádky v registru projektů a skilly bez symlinku.
+- **Skilly.** Jedna politika: skilly se čtou z repa přes symlink v ~/.claude/skills, nic se nenahrává na claude.ai (`.claude/skills/README.md`, skill `making-skills` krok 6).
+- **Hooky.** Globální SessionEnd autosync pro všechna repa ve složce s gity; templates/git-root/ zúžený na to, co patří do kořene.
+- **Kontrola rozcestníku** (scripts/check-registry.sh) hlásí denní rutiny, které přes 2 dny nezapsaly lístek, rozbité řádky v registru projektů a skilly bez symlinku.
 - **Večerní správce** (`routines/vecerni-spravce.md`) má kroky očíslované 1 až 23 bez duplicit.
 - **Knowledge.** Každá složka má README s řádkem na poznámku, duplicitní poznámky sloučené, zastaralé přehledy zkrácené na odkaz.
 - **Brand projekt** (`workflows/brand-projekt-faze.md`): brána strategie je po hypotézové schůzce, ne po workshopu.

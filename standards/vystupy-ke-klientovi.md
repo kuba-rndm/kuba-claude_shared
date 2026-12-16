@@ -2,7 +2,7 @@
 tema: Kontrola výstupu, který jde ke klientovi (decky, nabídky, exporty)
 zdroj: Vault inbox (klient 4. a 5. 11., Branding 7. a 12. 11. 2026)
 jistota: vysoká až nízká (u každého bodu)
-aktualizovano: 2026-11-29
+aktualizovano: 2026-12-15
 ---
 
 # Výstupy ke klientovi
