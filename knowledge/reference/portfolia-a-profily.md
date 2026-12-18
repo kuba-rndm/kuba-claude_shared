@@ -2,7 +2,7 @@
 tema: Portfolia, designéři a studia jako reference (jak se prezentují, co z toho brát)
 zdroj: "Kubovy záložky a lajky na X, IG a Threads, procházeno 7. 12. 2026 (vestavěný prohlížeč, jen čtení); weby otevřené a přečtené"
 jistota: nízká až střední (výběr a úsudek Claude, ne Kubův)
-aktualizovano: 2026-12-08
+aktualizovano: 2026-12-17
 ---
 
 # Portfolia a profily
@@ -57,3 +57,7 @@ https://x.com/yahyavision/status/2129603018081579435 · 536 odpovědí; 8. 12. s
 - **Stephen Kelman** https://x.com/stephenkelman/status/2122629408536031566 (X, 17. 11. 2026) · `#grid #layout` · Video: čtyři barevné layouty na jedné mřížce, mřížka vidět pod nimi. **Vzít:** ukázat klientovi grid pod variantami vysvětlí systém líp než slova; přímo k `../remeslo/svycarsky-grid-fotokniha.md`.
 - **Kyle Anthony Miller (Brass Hands)** https://x.com/kyleanthony/status/2115500002349121831 (X, 28. 10. 2026) · `#identita #ai-firma` · Identita pro Particle (AI modely pro vývojáře). Case study na brasshands.com, neotevřeno. Reference na identitu technické firmy.
 - **Shujaat, littleKart; Riyvir; KraiG; Rik Oostenbroek** už v ../vypisky/zalozky-2026-12-03.md (není v kopii) a `../vypisky/X Riyvir, výpisky (2026-11-30).md`.
+
+## Z běhu 17. 12. 2026
+- **Oliver Hamrin, Mainly Graphics** https://mainlygraphics.com (X oliverhamrin, 16. 12., Kuba uložil) · `#portfolio #identita` · Šéf značky Quartr (160+ lidí) zakládá studio na plakáty, obaly, merch a nové grafické směry, u Quartru zůstává poradcem. Web: hromádka plakátů uprostřed, hodiny, tři tlačítka. **Vzít:** příběh in-house na studio a výběr zakázek jako veřejný postoj; portfolio jako jeden předmět. **Nebrat:** web skoro bez informací funguje jen se jménem.
+- **Baudouin Willemart, Studio Cayelle** https://www.instagram.com/p/Dgxnr73jCbN/ (IG mindsparklemagazine, 10. 12.) · `#identita #case-study #motion` · Jméno je nářeční „židle“, kresba židle stojí ve wordmarku jako písmeno a točí se v motionu i na webu. **Vzít:** značka z jednoho slova a jeden pohyblivý prvek přes všechno.

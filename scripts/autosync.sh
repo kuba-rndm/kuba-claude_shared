@@ -22,6 +22,15 @@ EXCL="$(git rev-parse --git-path info/exclude)"
 grep -qxF '.claude/sync-status' "$EXCL" 2>/dev/null || { mkdir -p "$(dirname "$EXCL")"; echo '.claude/sync-status' >> "$EXCL"; }
 # A new local-only repo (no origin yet) is left alone: no commits, no branches.
 git remote get-url origin >/dev/null 2>&1 || { log "no remote yet, autosync skipped (local only)"; exit 0; }
+# A session preparing a PR switched this shared checkout to its own feature branch: leave it alone.
+# Committing there put that session's unfinished work into "session notes" commits and parked it on
+# auto/*-conflict branches (kuba-claude, 18. 12. 2026, twice). The session commits and merges its PR itself.
+CUR="$(git rev-parse --abbrev-ref HEAD)"
+case "$CUR" in
+  main|master|auto/*|HEAD) ;;
+  *) log "SKIPPED: on feature branch $CUR (a session's PR in progress), nothing committed"; exit 0 ;;
+esac
+
 if [ -z "$(git status --porcelain)" ]; then
   AHEAD="$(git rev-list --count '@{u}..HEAD' 2>/dev/null || echo 0)"
   [ "$AHEAD" -eq 0 ] && { log "nothing to sync"; exit 0; }

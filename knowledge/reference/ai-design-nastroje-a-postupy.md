@@ -2,7 +2,7 @@
 tema: AI v designu, nástroje, skilly a postupy z Kubových záložek (co z nich brát a co ne)
 zdroj: "Kubovy záložky a lajky na X, IG, Threads a YouTube, procházeno 7. 12. 2026; odkazované weby a repa přečtené"
 jistota: nízká až střední (nevyzkoušené, pokud není řečeno jinak)
-aktualizovano: 2026-12-15
+aktualizovano: 2026-12-17
 ---
 
 # AI design: nástroje, skilly, postupy
@@ -39,3 +39,11 @@ Legenda a jak používat: [README](README.md). Starší položky (do 3. 12.) v .
 - **Anthropic, Unhobbling agent harnesses** https://claude.dev/blog/unhobbling-agent-harnesses/ (X, 8. 12., Kuba uložil) · `#workflow #skill` · Které instrukce a kontroly u nových modelů jen zdražují, s čísly z benchmarku. **Vzít:** cíl, důvod, hotovo; kontrola až hotové práce; `/doctor prompt-audit`. **Nebrat:** čísla jsou z jejich hračkového benchmarku.
 - **Pixel Point, postav si nástroj** https://www.youtube.com/watch?v=E4KV58Uz4Qw (YouTube Shorts, 5. 11.) · `#workflow #identita` · Studio si pro projekty staví vlastní appky (vizuální podpis, směry, shadery, assety). **Vzít:** nástroj jako výstup pro klienta. Souvisí s maxvoltar https://www.threads.com/@maxvoltar/post/Dgqa7T9PwRu .
 - **UI Collective, persony jako subagenti** https://www.youtube.com/watch?v=x3YGe8yJ7NE (YouTube, 9. 12.) · `#workflow` · Agenti projdou prototyp za persony a hledají slepé předpoklady. **Vzít:** oddělit doložené od domněnek. **Nebrat:** za výzkum to nevydávat.
+
+## Z běhu 17. 12. 2026
+- **Lovis Odin, motion2code** https://github.com/lovisdotio/motion2code (X OdinLovis, 12. 12., Kuba uložil Cloud Lab) · `#motion #skill #nastroj` · Skill pro Claude Code: z videa motion designu SVG a jedna GSAP timeline, smyčka, `compare.html` se zdrojem vedle po snímcích. **Vzít:** motion značky jako malý editovatelný soubor; video jako zadání pro kód. **Nebrat:** zdrojová videa z generativního modelu za hotovou animaci. Autor: `../vypisky/X OdinLovis, výpisky (2026-12-17).md`.
+- **Lovis Odin, Cloud Lab** https://github.com/lovisdotio/cloud-lab · `#web #nastroj` · Objemová mračna ve WebGL 2 bez závislostí, 8 typů mraků krát 7 světel. **Vzít:** atmosférické pozadí webu nebo kampaně z kódu.
+- **gabriel1, the master prompt** https://x.com/gabriel1/article/2130749150522114306 (X článek, 9. 12., Kuba uložil přes owengretzinger) · `#workflow #skill` · Prompt na zjednodušení rozjetého projektu: celá historie promptů, 10 % záměru, 10 variant, otázky, škrty 2 až 4krát, důkaz. **Vzít:** čtvrtletní úklid systému a projektů. **Nebrat:** Owenův skill za sdílecí bránou.
+- **Zdroje proti AI slopu** (Threads alex.dsgnr https://www.threads.com/@alex.dsgnr/post/Dg5H-53gCzv a samuelbushii https://www.threads.com/@samuelbushii/post/Dg4yPaYTOJV) · `#nastroj #ui` · AffectUI, HorizonX, One Design, libraries.dev, Board UI, Inspora, App Llama; Uizze, hue, icon-design. Nevyzkoušeno. **Vzít:** App Llama a AffectUI zmíněny dvakrát nezávisle.
+- **Lubos Volkov, 7 znaků AI designu** https://www.instagram.com/p/DhDI-7kiP2Y/ (IG, 17. 12.) · `#ai-look` · Karty všude, všechno zvýrazněné, přechody bez důvodu, stejné mezery, ikony ke všemu, kulaté rohy, žádný názor. **Vzít:** do checklistu `../remeslo/ai-znaky-v-prispevcich.md`.
+- **Waviboy, reference z jednoho hnutí** https://www.instagram.com/p/Dg04ebyo5p-/ (IG, 11. 12.) · `#plakat #workflow #brana-za-komentar` · Pět plakátových směrů a postup „reference, pravidla, stavba“. **Vzít:** čtvrtý hlas k poznatku 9.

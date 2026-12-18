@@ -2,6 +2,31 @@
 
 Každý pátek nový export z originálu. Nejnovější nahoře.
 
+## 2026-12-18
+
+Skill na prezentace dozrál a systém automatizací prošel auditem (16. až 18. 12.).
+
+**Prezentace**
+- **`making-presentations` už není v ladění.** Nová kostra příběhu: scéna, do 3. slidu odpověď a co od čtenáře chceš, slidy spojené přes „proto“ nebo „jenže“, oddech po 3 až 5 hutných slidech, poslední viditelný slide je rozhodnutí. Nejdřív „ghost deck“ (jen nadpisy nesou argument), pak teprve layout (`.claude/skills/making-presentations/SKILL.md`, `references/narrative.md`).
+- **Layouty a typografie podle výzkumu:** mřížka, škála písma (prezentovaný text 28 až 32 px, čtený 22 až 24 px na 1920), pravidla pro každý slide, pojmenované layouty; pravidla z výzkumu nesou značku [důkaz], [praxe] nebo [provisional] (`references/layouts.md`).
+- **Nové typy:** prezentace hotových směrů identity, hybrid (strategie postavená na průzkumu) bere kostru typu, který nese rozhodnutí; přehledový hub slide a stavový deck (`references/narrative.md`, `references/pipeline.md`).
+- Screenshoty v decku se berou od horního okraje na plnou šířku, ořezává se jen spodek.
+
+**Systém a skripty**
+- **Autosync nesahá na rozpracovanou PR větev.** Když jiná session přepne sdílenou složku na svou feature větev, autosync nic necommitne (dřív jí rozdělanou práci zabalil do „session notes“) (`scripts/autosync.sh`, past v `knowledge/pasti/system-a-nastroje.md`).
+- **Audit automatizací:** méně plánovaných úloh, ranní přípravu dělá hlavní session dne sama, `scripts/pripominky.py den-start` vypíše úlohy na dnes; dva radary sloučené na dva běhy týdně (`routines/README.md`, `templates/denni-session.md`).
+- Úlohy v prohlížeči (záložky z X a IG) spouští hlavní session dne, ne plánovač (`routines/strycek-zalozky.md`).
+- Odpovědi z dotazníků, které potřebují kontext projektu, jdou do session, která projekt vede, ne do levné Sonnet session.
+- Kontrola odkazů dekóduje všechny URL escapes (`scripts/kontrola-odkazu.py`); Stop hook už nebere čtení souboru s přesměrováním do /dev/null jako zápis (`scripts/projekt-log.py`).
+- Inventář Claude věcí mimo git ukazuje stav každé lokální plánované úlohy (`scripts/claude-inventar.py`).
+- Automatické rendery běží headless a mimo klíčenku; computer use se před invazivní akcí zeptá místo zákazu.
+
+**Knowledge**
+- Výpisky a reference z týdne: AI design nástroje a postupy, inspirace, švýcarský grid ve fotoknize (`knowledge/reference/`, `knowledge/remeslo/svycarsky-grid-fotokniha.md`, `knowledge/vypisky/`).
+
+- **upravené (23):** `.claude/skills/making-presentations/SKILL.md`, `.claude/skills/making-presentations/references/layouts.md`, `.claude/skills/making-presentations/references/narrative.md`, `.claude/skills/making-presentations/references/pipeline.md`, `.claude/skills/making-presentations/tests.md`, `README.md`, `SOUBORY.txt`, `knowledge/nastroje/Backlog nástrojů.md`, `knowledge/pasti/system-a-nastroje.md`, `knowledge/reference/README.md`, `knowledge/reference/ai-design-nastroje-a-postupy.md`, `knowledge/reference/inspirace-a-zajimavosti.md` a dalších 11
+- **nové (5):** `knowledge/remeslo/reference/swiss-plakaty-inspo-2026-12-16.webp`, `knowledge/vypisky/GitHub ontology-anything, výpisky (2026-12-18).md`, `knowledge/vypisky/X OdinLovis, výpisky (2026-12-17).md`, `knowledge/vypisky/profily-ke-sledovani.md`, `scripts/blokuj-prohlizece.py`
+
 ## 2026-12-16
 
 - **upravené (16):** `.claude/skills/README.md`, `.claude/skills/brand-studio/SKILL.md`, `.claude/skills/brief-z-podkladu/SKILL.md`, `.claude/skills/building-offer-decks/scripts/nahled.py`, `.claude/skills/drawing-isometric-illustrations/scripts/png.py`, `.claude/skills/zakladani-projektu/SKILL.md`, `LEHKA-CESTA.md`, `PRO-CLAUDA.md`, `README.md`, `SOUBORY.txt`, `knowledge/remeslo/README.md`, `knowledge/remeslo/tisk-a-predtisk.md` a dalších 4

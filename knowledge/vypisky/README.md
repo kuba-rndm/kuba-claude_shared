@@ -2,7 +2,7 @@
 tema: Rejstřík výpisků: výpisky z rešerší a záložek, kdy se který hodí
 zdroj: výpisky v této složce
 jistota: nízká až střední (nevyzkoušené, viz jednotlivé soubory)
-aktualizovano: 2026-12-15
+aktualizovano: 2026-12-17
 ---
 
 # Výpisky: rejstřík
@@ -13,6 +13,7 @@ Od 7. 12. 2026 jdou jednotlivé reference (portfolia, nástroje, inspirace) rovn
 
 | Soubor | Co v něm je | Kdy se hodí |
 |---|---|---|
+| `X OdinLovis, výpisky (2026-12-17).md` | Lovis Odin (creative engineer ve fal): skill motion2code (video na SVG a GSAP s kontrolou po snímcích), Cloud Lab, video-to-game, postup „video jako zadání pro kód“, 3D přes Nano Banana a Tripo | motion identity a animace loga v kódu, generativní pozadí webu, jak dát agentovi zadání na pohyb |
 | `X JaroslavBeck, SOUL.md a výpisky (2026-12-10).md` | Jardův SOUL.md pro osobního agenta (core truths, hranice, „bold internally, careful externally“, soubor mění jen člověk) a výběr z ~40 postů (lokální AI, tempo, optimismus) | psaní nebo úprava `soul.md`, nastavení povahy agenta, lokální modely a třídění dat |
 | `GitHub top repa o Claudovi a agentech (2026-11-30).md` | 30 nejhvězdičkovějších rep o Claudovi a agentech, 8 s verdiktem pro Kubu: diagram-design, open-design (brand-extract, creative-director), last30days, office-hours z gstacku, score zakázky z career-ops; zbytek proč ne; potvrzuje, že humanizer, impeccable a taste-skill už má | nový skill nebo vzorec k převzetí, diagram do decku v brandu klienta, hlas zákazníka pro rešerši, screening poptávky |
 | `X Riyvir, výpisky (2026-11-30).md` | brand projekt s agenty a kódem (asi 140 postů): šestikrokové workflow „systems over slot machines“, reference s popisem co brát, workshop o tom, čemu značka věří, předávka brandu jako živý systém s generátorem guilloché | brand projekt od diagnostiky po předání, nabídka „brand jako systém“ |
@@ -24,6 +25,8 @@ Od 7. 12. 2026 jdou jednotlivé reference (portfolia, nástroje, inspirace) rovn
 | `X shedsgns, výpisky (2026-11-30).md` | CSS a motion tipy, hybridní proces Figma, Paper, Midjourney, Opus | web a mikrointerakce |
 | `X 0xDesigner, výpisky (2026-11-30).md` | agent si „najme“ designéra přes MCP; rozbor UX z GTA 6 | nabídka lidského designu agentům, UX workshop |
 | `X sledovaní designéři, přehled (2026-11-30).md` | 55 designérů, které Kuba sleduje na X, s relevancí | hledání, koho projít do hloubky |
+| `profily-ke-sledovani.md` | průběžný seznam lidí a profilů na X a IG k pravidelnému procházení, vede strýček | koho projít, i když nic neukládáš |
+| `GitHub ontology-anything, výpisky (2026-12-18).md` | nástroj, který z dokumentů, tabulek a médií udělá graf lidí, firem a vztahů se zdrojem u každého faktu | souvislosti napříč repy, mapa klientských podkladů |
 | `X trq212, výpisky (2026-11-30).md` | ex Claude Code: html-plan, effort podle kroku, zahozené cesty, směry UI v jednom artefaktu | plán ke schválení, smyčka na projektu, prezentace směrů |
 | `Threads adamgrant a rpntohle, výpisky (2026-11-30).md` | Adam Grant (studie o kreativitě a AI, náročných lidech, psaní rukou), Roberto Nickson (motion v Claudovi, pravidla obsahu, rámec SANE) | homogenizace nápadů, hranice s klienty, motion bez After Effects, obsah a sociální sítě |
 | `Threads AI a digitální produkty, výpisky (2026-11-30).md` | 44 uložených AI postů (14 s obsahem, zbytek clickbait a šum) a 118 postů z tagu Digital Products: ceny 5 až 47 USD, Gumroad, Etsy, KDP, Pinterest; karima.digital (workshop zdarma a kit za 27 USD), repa na animace s Claude Code, knihovna DESIGN.md | vlastní digitální produkt (brand soubory pro AI, kit, šablony), motion v Claude Code, DESIGN.md |

@@ -2,7 +2,7 @@
 tema: Knihovna referencí, krabice s nářadím z Kubových záložek a lajků (portfolia, nástroje, inspirace, zajímavosti, poznatky)
 zdroj: "Kubovy záložky a lajky na X, IG, Threads, YouTube a Pinterestu, zpracovává rutina Strýček (routines/strycek-zalozky.md); první velký průchod 7. 12. 2026"
 jistota: nízká až střední (kurátorství a úsudek Claude; schválené jako nářadí jen to, co Kuba označí)
-aktualizovano: 2026-12-07
+aktualizovano: 2026-12-17
 ---
 
 # Knihovna referencí
@@ -12,7 +12,7 @@ Zápisník a krabice s nářadím z toho, co si Kuba ukládá a lajkuje. **Není
 ## Soubory
 | Soubor | Co v něm je | Kdy sáhnout |
 |---|---|---|
-| [poznatky.md](poznatky.md) | 8 vzorců napříč referencemi (eyebrow jako AI znak, hodnota za komentářem, značka pro AI, agent vidí svůj výstup, mikronástroje, portfolio v jedné větě, AI účty jako šum, kontrasty z modelů) | nabídka, vlastní web, nastavení Strýčka, kontrola výstupu |
+| [poznatky.md](poznatky.md) | 11 vzorců napříč referencemi (eyebrow jako AI znak, hodnota za komentářem, značka pro AI, agent vidí svůj výstup, mikronástroje, portfolio v jedné větě, AI účty jako šum, kontrasty z modelů, reference do čísel, portfolio vlákna, méně instrukcí a víc ověření) | nabídka, vlastní web, nastavení Strýčka, kontrola výstupu |
 | [ai-design-nastroje-a-postupy.md](ai-design-nastroje-a-postupy.md) | brand soubory pro AI (Baked, AmirMušić), postupy (Hewar, Ridd a Geoco, Elaya, Stageshow, Scenario, Gestalt), nástroje (obsidianui, doop, ARC, Saltline) | design s agenty, nový skill, motion, předávka značky |
 | [inspirace-a-zajimavosti.md](inspirace-a-zajimavosti.md) | umělci a weby, opakované účty v lajcích (signál vkusu), zajímavosti ze světa, výtah z Threads, nástroje a data (katastr s cenami prodejů) | moodboard, explorace mimo žánr, téma na post, ceny nemovitostí v lokalitě |
 | `claude-design-videa.md` | 21 videí o Claude Design z playlistu ai, konsolidované triky | práce v Claude Design, učení |

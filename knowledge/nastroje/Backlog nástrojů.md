@@ -2,7 +2,7 @@
 tema: Pravidla backlogu AI a design nástrojů a rešerše kandidátů
 zdroj: projekt Second brain, claude/14 (10. a 11. 11. 2026); docs Krea; agregátory cen (říjen až listopad 2026); GitHub API a README rep Anthropicu (27. 11. 2026)
 jistota: vysoká (pravidla, Kuba), střední (ceny a stav nástrojů)
-aktualizovano: 2026-12-15
+aktualizovano: 2026-12-18
 ---
 
 # Backlog nástrojů
@@ -14,6 +14,12 @@ Tabulka: Claude Doc "Backlog nástrojů", (soukromý artefakt) (Nástroj, Co ře
 - Zkouška: jeden výstup, strop 2 h, cizí skill nejdřív přečíst a instalovat do workspace.
 - Hodnocení 4 až 5 = poznámka do `knowledge/nastroje/`. 1 až 2 = Vyřazeno s důvodem.
 - Radar a záložky přidávají nové nástroje do backlogu jako Nápad, ne rovnou do knowledge.
+
+## Ontology Anything (prověřeno 18. 12. 2026)
+- **Co:** Rust CLI a server, ze souborů (PDF, Office, tabulky, kód, chaty, média) dělá graf entit a vztahů se zdrojem u každého faktu; fakt od modelu drží jen s citací ve zdroji. Výpisek: `knowledge/vypisky/GitHub ontology-anything, výpisky (2026-12-18).md`.
+- **Stav:** Nápad. Repo z 6. 12. 2026, první release 13. 12., jeden hlavní autor; čísla přesnosti jsou autorova. [hypotéza]
+- **Proč zatím ne:** na Macu není Rust, Docker ani lokální model; binárku z čerstvého neprověřeného repa nespouštět s přístupem ke všem repům. Markdown (naše LOGy, poznámky) bez modelu nepřečte, s hostovaným modelem by šly texty ven, u NDA klientů nikdy.
+- **Kdy sáhnout:** až budou souvislosti napříč projekty nebo klientské podklady opravdu brzdit práci. Test v izolovaném prostředí (cloud session nebo kontejner) na veřejných nebo vlastních necitlivých datech, s lokálním modelem, strop 2 h. Mezitím sledovat, jestli repo vydrží (releasy, issues, druhý přispěvatel).
 
 ## Krea MCP (rešerše 11. 11. 2026)
 - **Co:** hostovaný MCP (https://api.krea.ai/mcp), 60+ obrazových a video modelů, 3D, upscale, preflight ceny. Jistota vysoká (docs).

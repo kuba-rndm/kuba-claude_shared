@@ -2,7 +2,7 @@
 tema: Vizuální inspirace, weby, umělci a zajímavosti ze světa z Kubových uložených a lajků
 zdroj: "Instagram (126 uložených, 297 lajků), Threads (79 uložených), X lajky; procházeno 7. 12. 2026, jen čtení"
 jistota: nízká (kurátorství, ne fakta; tvrzení v postech neověřena, pokud není řečeno jinak)
-aktualizovano: 2026-12-07
+aktualizovano: 2026-12-17
 ---
 
 # Inspirace a zajímavosti
@@ -47,6 +47,12 @@ Threads jsou hlavně AI clickbait („BREAKING“, „Goodbye Canva“, „comme
 - **Chi Quach** https://chiquach.com (Threads, Kuba uložil) · `#portfolio #ai-look` · Serifové jméno a rentgen kabelky s předměty místo mřížky prací. **Vzít:** metafora z jiného oboru nese obsah. **Nebrat:** samotný rentgenový styl.
 - **Tiny Awards** https://tinyawards.net (IG deathtostock, 8. 12.) · `#web` · Cena za malé nekomerční ručně dělané weby od 2023. **Vzít:** zdroj inspirace mimo žánr.
 - **Anna Phillips, začerněné odmítnutí** https://www.instagram.com/p/DgOeddQicqW/ (IG contemporary100, 26. 11., lajk) · `#typo` · Báseň z odmítacího dopisu. **Vzít:** pracovat s existujícím dokumentem jako médiem.
+
+## Z běhu 17. 12. 2026
+- **yhhydesign, typografický jelen** https://www.instagram.com/p/DgWJUnFHwXb/ (IG, 29. 11., uloženo) · `#typo #umelci` · Fotka rozsekaná do bloků popsaných drobným textem jako datová mapa. **Vzít:** obraz jako index.
+- **soni.axion, brand jako web** https://www.threads.com/@soni.axion/post/Dg_SjxtCP9K (Threads, 16. 12.) · `#brand-soubory #web` · Studio předává značku jako web místo PDF manuálu. Video neviděno. **Vzít:** argument pro online manuál.
+- **Dazed, trendy 2027 přes richkuub** https://www.threads.com/@richkuub/post/Dg47bFKDZ3b · `#trend` · Joymaxxing, offline jako luxus, chaos místo leštěného, subkultury. Shrnutí shrnutí.
+- **Praha 3, světla podle dětských kreseb** https://www.instagram.com/p/Dg2fXnsAO5W/ (IG evolving.ai, 12. 12., lajk) · `#zajimavost` · Děti ze 7 školek kreslí, lidé vybírají, výrobci převedou do světelných ozdob (12 kusů). **Vzít:** téma na post o místní značce.
 
 ## Nástroje a data
 - **KatastrNemovitosti.cz** https://katastrnemovitosti.cz (Kuba v chatu, 13. 12. 2026) · `#nastroj #data` · Neoficiální mapa katastru (WWW.CESKAZEME.CZ s.r.o.): zdarma parcely, budovy, BPEJ, záplavy, územní plány, 3D a vrstva „Cenové údaje“ s místem a rokem prodeje od 2014. Placeně: kupní cena z vkladového řízení ČÚZK a výpis LV za drobný poplatek, kupní smlouva ze Sbírky listin podle stran, přehled vlastnictví za poplatek; nákup chce Bank iD. **Vzít:** rychlý odhad cen v lokalitě (dům, pozemek, klient z reality), podklad pro skill `looking-up-cadastre`. **Nebrat:** „oficiální výpisy“ v záhlaví (je to přeprodej ČÚZK); cena za více parcel naráz se nerozpočítává; data jen pro vlastní potřebu, ne do veřejného výstupu.

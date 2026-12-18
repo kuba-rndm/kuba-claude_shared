@@ -133,7 +133,8 @@ Rules:
 - **Clean copy:** notes are readable by anyone with the link, so the outgoing copy has no internal
   notes, no Archiv, no "pracovní verze" once the open list is empty.
 - **Sharing check** before any link leaves: who can open the artifact, and that linked outputs
-  (questionnaire, doc, Drive folder) open for the recipient. Nothing goes out without Kuba's yes.
+  (questionnaire, doc, Drive folder) open for the recipient. For linked artifacts read the mode with
+  `get_artifact` and list the private ones for Kuba (Claude cannot change sharing). Nothing goes out without Kuba's yes.
 - A questionnaire or doc built from the deck reuses the deck images (same files), and the deck
   links to it from the handover slide.
 

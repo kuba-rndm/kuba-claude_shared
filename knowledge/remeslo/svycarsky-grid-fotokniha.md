@@ -2,7 +2,7 @@
 tema: Švýcarský (mezinárodní) styl a modulární mřížka u fotoknihy
 zdroj: rešerše 4. 12. 2026 (Müller-Brockmann, Tschichold, Vignelli, Gerstner, Colberg a praktické zdroje; odkazy níže)
 jistota: střední (pravidla mřížky z knih autorů, párování fotek je praxe; empirické studie o účinku layoutu jsme nenašli)
-aktualizovano: 2026-12-07
+aktualizovano: 2026-12-16
 ---
 
 # Švýcarský grid u fotoknihy
@@ -29,6 +29,15 @@ Správně **Swiss Style** nebo **International Typographic Style**, nástroj je 
 
 ## Co dělá layout monotónní
 Stejné okraje; stejná velikost a pozice na každé straně; plachá malá fotka v mrtvé bílé; páry stejné váhy pořád dokola; vyplněné každé pole; čtvercové moduly pro fotky 3:2. [MB a praxe]
+
+## Z Kubových referencí (16. 12. 2026)
+Deska 14 plakátů: `reference/swiss-plakaty-inspo-2026-12-16.webp`. Tahy použité v kalendáři 2027 (P-S3), na jedné mřížce 7 sloupců × 14 řádků, okraj 18, žlab 6 px:
+- Velké písmo jako obraz, přisazené na hranu fotky nebo pole o jeden žlab (TUNED, Hot., hello/04). [praxe]
+- Fotky hodně různých velikostí na modulové mřížce: vypadá nepravidelně, ale každá hrana sedí v lince (Appropriation And Restraint, Shoot Point, WHERE ARE YOU GOING). [praxe]
+- Fotka jako tisk s bílým rámem na barevném nebo tmavém poli (We saved you a seat, recipe). [praxe]
+- Rejstřík: číslo, malý náhled, popisek v jednom sloupci (Ancient recipes); hodí se na přehledovou stranu. [praxe]
+- Typo blok se posouvá po řádcích mřížky (nahoře, uprostřed, dole) a tím mění kompozici, aniž by se měnily velikosti. [hypotéza]
+- Ořez mimo poměr kontrolovat na celém originálu s vyznačeným výřezem, ne na výsledné straně. [praxe]
 
 ## Zdroje
 - Müller-Brockmann, Grid Systems (neoficiální OCR sken): https://ia803105.us.archive.org/29/items/GridSystemsInGraphicDesignJosefMullerBrockmann/Grid%20systems%20in%20graphic%20design%20-%20Josef%20Muller-Brockmann_text.pdf

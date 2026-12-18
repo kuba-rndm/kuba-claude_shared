@@ -12,13 +12,13 @@ Presentations are Kuba's key output. The bar is a creative director's: the story
 is shown big and comparable, the basics are never his to comment on. Talk Czech to Kuba, slides in
 the audience's language, no em or en dashes. Client rules and decisions in the client repo, and a
 client's own brand system (eyebrows, separators, type), win over this skill.
-Status: in tuning (target Fri 18. 12. 2026). The rules are strong defaults from real decks, not a
-script: when the deck's context says otherwise, follow the context and say why in one line.
+The rules are strong defaults from real decks and research, not a script: when the deck's
+context says otherwise, follow the context and say why in one line.
 
 | Task | Read |
 |---|---|
-| Any new deck or a restructure | `references/narrative.md` (method, outline per type, sync, pairs) |
-| Building slides | `references/layouts.md` (named layouts, grid, margins) |
+| Any new deck or a restructure | `references/narrative.md` (method, spine and pacing, outline per type, sync, pairs, outline checks) |
+| Building slides | `references/layouts.md` (grid, type scale, rules for every slide, named layouts) |
 | Tool, source in git, images, render, export | `references/pipeline.md` |
 | Showing work, judging it, any comment round | `references/quality.md` (taste bar, pairs, ledger protocol) |
 | Offer from confirmed numbers | skill `building-offer-decks` (this skill still owns steps 4 to 7) |
@@ -37,19 +37,26 @@ script: when the deck's context says otherwise, follow the context and say why i
 ```
 
 ## 1. Pin the deck down (before any slide)
-- **Type:** exploration and direction choice, identity first round, strategy or pitch, survey
-  results, internal overview, workshop, offer. Offer from confirmed numbers: `building-offer-decks`.
+- **Type:** exploration and direction choice, identity first round, identity presentation of
+  finished directions, strategy or pitch, survey results, internal overview, workshop, offer. A
+  hybrid takes the spine of the type that carries the decision (strategy built on a survey:
+  strategy spine, findings become its proof section). Offer from confirmed numbers: `building-offer-decks`.
 - **Mode:** presented (someone talks over it) or read (sent, forwarded, read alone). Mode sets
-  density and type size: presented body 24 to 32 px at 1920, headings about 1.5x; read body from
-  20 px. A read deck answers the reader's questions without a speaker.
+  density and type size (`layouts.md` 1): presented body 28 to 32 px at 1920, read body 22 to
+  24 px (20 the floor). A read deck answers the reader's questions without a speaker.
 - **Reader and decision:** who opens it, in which tool, to decide what. One sentence.
-- **Length:** sales or offer 12 to 15 visible slides; others about 1 slide per 1 to 2 minutes
-  presented. Hidden archive slides do not count.
+- **Length:** sales or offer 12 to 15 visible slides; read decks 12 to 18; presented decks about
+  1 slide per 1 to 2 minutes. Hidden archive slides do not count.
 - **Tool:** decision table in `pipeline.md` 1 (Claude Slides artifact by default).
 
 ## 2. Story first (`narrative.md`)
 - One-line argument of the whole deck, then the outline as a checklist to Kuba before building:
-  one line per slide, headline as a claim plus what the reader decides or learns there.
+  one line per slide, headline as a claim plus what the reader decides or learns there. No layout
+  until the headlines alone carry the argument (ghost deck).
+- **Spine:** scene first, by slide 3 the answer and the ask (an exploration keeps the answer open
+  and states the question and the comparison rule instead), every slide linked by "proto" or
+  "jenže", one value turned per section, a breather after 3 to 5 dense slides, the peak late, the
+  last visible slide is the decision (`narrative.md` 8). Run the outline checks (`narrative.md` 5).
 - **Comparability:** every concept on the same applications, in the same order, on the same
   skeleton. Two different concepts never share a slide; variants of one thing (one interior, one
   application) go together on one slide with a caption of the difference.
@@ -134,11 +141,18 @@ looked at once and shown; the fresh-agent critique and the reader agents come be
 - "Pracovní verze" and date on the cover until the open list is empty.
 - Check the artifact's sharing before any link leaves; nothing goes outside without Kuba's yes.
 
+## Offer builder in an app
+This skill is the base of an offer-builder app: job data in,
+an offer deck out. Keep the split: `scripts/kontrola-slidu.py` and the slot lint of
+`building-offer-decks` are the blocking checks the app runs, the outline per type and the layouts are
+its templates, the taste and comment rules stay with a person or a reviewer agent. Write the
+interface once the app produces its first real offer.
+
 ## Gotchas
 - Claude Slides drops SVG `scale` (use CSS keyframes) and block-level links (use inline `<a>`);
   a local headless render may show `/_blob` images blank: map them with `--obrazky`.
 - A deck that lives only in the artifact has no history: mirror it into git before round two.
 - Decisions drift between deck, questionnaire and run sheet (kavárna, 16. 12.): sync from one list.
 - Missed comments come back as "zase jsi minul z minula": the audit agent is not optional.
-- Status: tuned on kavárna (klient), an NDA identity deck and klient z FVE (16. 12. 2026); remove this line
-  after three new decks pass without hygiene comments.
+- Research rules carry their mark ([důkaz], [praxe], [provisional]) in the references; a rule
+  marked provisional that a real deck confirms or breaks gets its mark changed there, with the deck.

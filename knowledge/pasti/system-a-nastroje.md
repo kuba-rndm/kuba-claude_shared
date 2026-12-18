@@ -9,6 +9,7 @@ aktualizovano: 2026-11-30
 
 Čti, když úkol spadá sem (autosync a git, plánované úlohy, Claude Design plátno, prohlížeč a agenti, přepisy session). Obecné pasti jsou v `../pasti.md` (povinné). Formát řádku: co se pokazilo → pravidlo (zdroj, datum). Nové na konec.
 
+- **Feature větev ve sdílené složce (18. 12. 2026, 2×):** session přepnula kuba-claude na svou PR větev a autosync jiné session do ní commitnul rozdělanou práci jako „session notes“ a zaparkoval ji na auto/*-conflict. Opraveno v `scripts/autosync.sh` (na cizí feature větvi nic necommitne, stav SKIPPED); PR větev drž krátce a hned mergni.
 - Dvě souběžné session psaly do jednoho Design canvasu a přepisovaly si boardy → těsně před každým zápisem znovu načíst `canvas.json` a aktuální verzi, slučovat, nikdy nepřepisovat celý index. (klient B, 6. 11. 2026)
 - Autosync běžel v klonu, který zůstal na staré PR větvi, a skončil konfliktem a zaparkovanou větví → před autosyncem a před prací v repu ověřit `git branch --show-current` = main. (kuba-claude, 26. 11. 2026)
 - 2026-11-29 · Nové repo založené na GitHubu pod jiným jménem, než měla lokální složka (hra-a vs game-a), a `scripts/presun.py` neumí přejmenovat celou složku repa v kořeni (padá na split cesty) → u nového projektu nejdřív domluvit jméno repa a lokální složku pojmenovat stejně; přejmenování repa zatím ručně `mv` + grep odkazů.

@@ -113,6 +113,7 @@ https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/re
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/remeslo/obalove-materialy.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/remeslo/pomery-a-hierarchie.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/remeslo/prezentace-podklady.md
+https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/remeslo/reference/swiss-plakaty-inspo-2026-12-16.webp
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/remeslo/smery/README.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/remeslo/smery/drevoryt-digitalni.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/remeslo/smery/geometricky-bauhaus.md
@@ -136,6 +137,7 @@ https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/uc
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/uceni/Lessons%20learned%20Claude.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/uceni/README.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/uceni/Radar%20craft%20a%20n%C3%A1stroje.md
+https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/vypisky/GitHub%20ontology-anything%2C%20v%C3%BDpisky%20%282026-12-18%29.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/vypisky/GitHub%20top%20repa%20o%20Claudovi%20a%20agentech%20%282026-11-30%29.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/vypisky/LongHorizon-Harness%20%28AMAP-ML%2C%202026-11%29.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/vypisky/README.md
@@ -144,6 +146,7 @@ https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/vy
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/vypisky/X%200xDesigner%2C%20v%C3%BDpisky%20%282026-11-30%29.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/vypisky/X%20JaroslavBeck%2C%20SOUL.md%20a%20v%C3%BDpisky%20%282026-12-10%29.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/vypisky/X%20JasonMarder%2C%20v%C3%BDpisky%20%282026-11-30%29.md
+https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/vypisky/X%20OdinLovis%2C%20v%C3%BDpisky%20%282026-12-17%29.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/vypisky/X%20PhilHedayatnia%2C%20v%C3%BDpisky%20%282026-11-30%29.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/vypisky/X%20Riyvir%2C%20v%C3%BDpisky%20%282026-11-30%29.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/vypisky/X%20andymadrick%2C%20v%C3%BDpisky%20%282026-11-30%29.md
@@ -153,6 +156,7 @@ https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/vy
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/vypisky/X%20shedsgns%2C%20v%C3%BDpisky%20%282026-11-30%29.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/vypisky/X%20sledovan%C3%AD%20design%C3%A9%C5%99i%2C%20p%C5%99ehled%20%282026-11-30%29.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/vypisky/X%20trq212%2C%20v%C3%BDpisky%20%282026-11-30%29.md
+https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/vypisky/profily-ke-sledovani.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/z-praxe-apple-notes/README.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/z-praxe-apple-notes/brief-a-debrief.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/knowledge/z-praxe-apple-notes/good-enough.md
@@ -190,6 +194,7 @@ https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/routines/rad
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/routines/strycek-zalozky.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/routines/vecerni-spravce.md
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/scripts/autosync.sh
+https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/scripts/blokuj-prohlizece.py
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/scripts/headless.sh
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/scripts/kontext-start.sh
 https://raw.githubusercontent.com/kuba-rndm/kuba-claude_shared/main/scripts/kontrola-odkazu.py

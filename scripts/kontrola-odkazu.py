@@ -9,6 +9,7 @@ Usage: python3 kuba-claude/scripts/kontrola-odkazu.py [--quiet]   (exit 0 always
 Writes the result to .claude/broken-links.txt for the evening steward.
 """
 import os, re, sys
+from urllib.parse import unquote
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # this repo only
 SKIP_DIRS = {".git", "node_modules", "_mapa", ".obsidian", "public", "Kuba von Git", "puvodni", "99 Archiv"}
@@ -69,7 +70,7 @@ for r, ds, fs in os.walk(ROOT):
             first = ref.split("/")[0]
             if first.startswith(("client-", "kuba-", "studio-", "private-")) and not os.path.isdir(os.path.join(ROOT, first)):
                 continue  # repo not cloned on this machine: check-registry.sh reports missing clones, links into it can't be judged here
-            if not any(os.path.exists(c) for c in candidates(ref.replace("%20", " "), r, repo)):
+            if not any(os.path.exists(c) for c in candidates(unquote(ref), r, repo)):
                 broken.append(f"{rp}: {kind} `{ref}`")
 
 out = os.path.join(ROOT, ".claude", "broken-links.txt")

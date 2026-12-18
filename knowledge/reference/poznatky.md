@@ -2,7 +2,7 @@
 tema: Obecné poznatky z knihovny referencí, vzorce, které se opakují napříč záložkami
 zdroj: "položky v této složce (X, IG, Threads, YouTube, 23. 10. až 7. 12. 2026) a starší výpisky v ../vypisky/"
 jistota: střední u vzorců s 3 a více nezávislými zdroji, jinak nízká (označeno)
-aktualizovano: 2026-12-07
+aktualizovano: 2026-12-17
 ---
 
 # Poznatky z referencí
@@ -28,3 +28,5 @@ Vzorec se sem dostane, až ho potvrdí víc nezávislých položek. U každého:
 10. **Portfolio vlákna na X jsou produktoví designéři a vývojáři, brand skoro chybí.** Z top 20 odpovědí pod „Drop your portfolio URL“ ani jeden web identity designéra (8. 12. 2026). Nejlépe sdělují ti, kdo dají ke každé případovce jednu větu s výsledkem, ideálně v čísle (aminatolatunji, jeissonabc, mimosa); „web jako předmět“ (Windows, 3D pokoj, stůl) se pamatuje, ale schovává práci. Pro Kubovo portfolio: věta s výsledkem u každé práce, práce hned nad ohybem. Detail: [portfolia-a-profily.md](portfolia-a-profily.md). **Jistota: nízká** (jedno vlákno).
 
 **Doplnění 10. 12. 2026, mikronástroje:** další dva nezávislé hlasy: [Pixel Point](https://www.youtube.com/watch?v=E4KV58Uz4Qw) a [maxvoltar](https://www.threads.com/@maxvoltar/post/Dgqa7T9PwRu); podrobnosti ve výpisku.
+
+11. **Méně instrukcí, víc ověření hotového.** Tři nezávislé zdroje za dva týdny: Anthropic Unhobbling (zesilovače a rituály kontroly zdražují, viz výpisek 10. 12.), gabriel1 „master prompt“ (každé tvrdé pravidlo ubírá, škrtat 2 až 4krát, dokázat, že to funguje) a odpovědi u toankhontech (nejvíc pomohlo „ověř, než řekneš hotovo“, jeden úkol a čerstvý agent, zákazy do hooků). U nás už platí (`CLAUDE.md`, Autonomy 2 a 6); co zbývá: pravidelný úklid pravidel a tvrdé zákazy přesouvat do hooků. Detail: ../vypisky/zalozky-2026-12-17.md. **Jistota: nízká až střední** (praxe, jediné čísla z benchmarku Anthropicu).
